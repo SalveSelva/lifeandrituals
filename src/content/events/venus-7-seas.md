@@ -276,25 +276,25 @@ sections:
   - name: Super early bird
     price: 1 188 € en un paiement
     details: |-
-      Jusqu’au 15 novembre 2026
+      Jusqu’au 6 décembre 2026
       ou 3 × 414 € · total : 1 242 €
     button_label: Je prends la mer
     button_url: ''
     promo_code: VEN7_S_EARLY
-    until: '2026-11-15'
+    until: '2026-12-06'
   - name: Early bird
     price: 1 449 € en un paiement
     details: |-
-      Jusqu’au 1er janvier 2027
+      Du 7 décembre 2026 au 4 janvier 2027
       ou 3 × 504 € · total : 1 512 €
     button_label: Je prends la mer
     button_url: ''
     promo_code: VEN7_EARLY
-    until: '2027-01-01'
+    until: '2027-01-04'
   - name: Tarif plein
     price: 1 899 € en un paiement
     details: |-
-      À partir du 2 janvier 2027
+      À partir du 5 janvier 2027
       ou 3 × 660 € · total : 1 980 €
     button_label: Je prends la mer
     button_url: ''
