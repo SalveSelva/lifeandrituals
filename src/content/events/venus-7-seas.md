@@ -121,7 +121,7 @@ sections:
     lettrine: false
     background: blanc
   - type: list
-    title: La lignée vénusienne
+    title: Vénus, un principe d'intelligence du vivant
     intro: "La lignée vénusienne est une voie de connaissance du féminin qui
       traverse les cultures, les civilisations et les médecines. Elle reconnaît
       Vénus comme un principe d'intelligence du vivant, une force
