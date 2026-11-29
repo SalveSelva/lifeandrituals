@@ -103,8 +103,8 @@ sections:
     body: "La lignée vénusienne est une voie de connaissance du féminin qui traverse
       les cultures, les civilisations et les médecines. Elle reconnaît Vénus
       comme un principe d'intelligence du vivant, une force d'harmonisation, de
-      cohésion, de réparation, de création et de relation. Dans cette école,
-      Vénus est étudiée et incarnée comme :"
+      cohésion, de dévotion, de création et de relation. Dans cette école, Vénus
+      est étudiée et incarnée comme :"
     lettrine: false
     button_label: Je prends la mer avec vous
     button_url: "#rejoindre"
