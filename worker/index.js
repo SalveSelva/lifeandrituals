@@ -11,6 +11,7 @@
 // Anti-robots : champ piège invisible + Cloudflare Turnstile si TURNSTILE_SECRET est défini.
 
 import { EmailMessage } from 'cloudflare:email';
+import { stripeWebhook } from './meta.js';
 
 const json = (data, status = 200) =>
   new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json; charset=utf-8' } });
@@ -107,6 +108,7 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname === '/api/contact') return contact(request, env);
+    if (url.pathname === '/api/stripe-webhook') return stripeWebhook(request, env);
     return env.ASSETS.fetch(request);
   },
 };

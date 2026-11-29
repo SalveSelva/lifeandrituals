@@ -40,6 +40,29 @@ Changer une variable en haut du fichier change tout le site.
   `https://www.lifeandrituals.com/events/venus-rising-merci?session_id={CHECKOUT_SESSION_ID}`
 - Mettre l'identifiant `GTM-…` dans « Réglages du site ».
 
+## API Conversions Meta (achats envoyés par le serveur)
+En plus du pixel (dans le navigateur, via Google Tag Manager), chaque paiement Stripe réussi est envoyé
+directement à Meta par le serveur (`worker/meta.js`). Meta reçoit ainsi l'achat même si le visiteur
+bloque les cookies ou ferme la page, avec son email chiffré, ce qui améliore le ciblage des pubs. Gratuit.
+
+**Pas de double comptage** : le pixel et le serveur envoient le même numéro (le `session_id` Stripe).
+Dans Google Tag Manager, la balise Meta « Purchase » de la page merci doit utiliser ce numéro comme
+`eventID` : `fbq('track', 'Purchase', {value, currency}, {eventID: <variable dataLayer transaction_id>})`.
+
+À configurer une fois :
+1. **Meta** → Events Manager → dataset du site → Paramètres → API Conversions → « Generate access token ».
+2. **Stripe** → Développeurs → Webhooks → Ajouter un endpoint :
+   `https://www.lifeandrituals.com/api/stripe-webhook`, événements `checkout.session.completed`
+   et `checkout.session.async_payment_succeeded`. Copier la « clé de signature » (`whsec_…`).
+3. **Cloudflare** (Workers & Pages → lifeandrituals → Settings → Variables and Secrets) :
+   - `META_PIXEL_ID` : le numéro du dataset (texte) ;
+   - `META_ACCESS_TOKEN` (secret) : le jeton Meta ;
+   - `STRIPE_WEBHOOK_SECRET` (secret) : la clé `whsec_…` ;
+   - `META_SITE_DOMAIN` : `lifeandrituals.com` (n'envoie que les paiements de ce site) ;
+   - `META_TEST_CODE` : facultatif, le code de l'outil « Test events » de Meta, à supprimer après le test.
+
+Tant que ces réglages manquent, le serveur ne fait rien et ne gêne pas les paiements.
+
 ## Formulaire de contact
 Le formulaire envoie le message à `/api/contact` (`worker/index.js`), qui l'envoie par email.
 L'adresse de réception n'apparaît ni sur le site ni dans GitHub : c'est un secret Cloudflare.
