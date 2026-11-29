@@ -551,6 +551,32 @@ sections:
   - type: bio
     short: false
   - type: text
+    anchor: manifestation
+    title: De l’étude à la manifestation
+    body: >
+      Venus Odyssée — In the Seven Seas est le fruit de douze années consacrées
+      à l’étude des mystères du féminin, à la pratique et à la transmission des
+      Arts du Temple Vénusien. J’y transmets une partie des connaissances que
+      mes maîtres, mes initiations et mes propres traversées m’ont permis
+      d’incorporer.
+
+
+      L’école prend aujourd’hui racine en Bahia, entre l’océan de Piracanga et
+      les terres médicinales de Salve Selva, au cœur de la Forêt Atlantique.
+      Elle se déploie en ligne sur treize lunes et se prolonge, pour celles qui
+      le souhaitent, par un mois d’immersion initiatique au Brésil, où les
+      enseignements prennent toute leur dimension charnelle, rituelle et
+      vivante.
+
+
+      Libre dans ma recherche, dévouée à mes maîtres et à mes lignées, gardienne
+      de ce qui m’a été confié et éternellement élève devant le grand Mystère.
+
+
+      Jana Yana
+    lettrine: false
+    background: clair
+  - type: text
     title: Qui prend la mer ?
     body: >-
       Venus Odyssée rassemble des femmes d’âges, de cultures et de chemins très
@@ -1482,30 +1508,4 @@ sections:
     title: Contactez-moi
     text: Pour toute question, écrivez-moi via ce formulaire, je vous répondrai dans
       les meilleurs délais.
-  - type: text
-    anchor: manifestation
-    title: De l’étude à la manifestation
-    body: >
-      Venus Odyssée — In the Seven Seas est le fruit de douze années consacrées
-      à l’étude des mystères du féminin, à la pratique et à la transmission des
-      Arts du Temple Vénusien. J’y transmets une partie des connaissances que
-      mes maîtres, mes initiations et mes propres traversées m’ont permis
-      d’incorporer.
-
-
-      L’école prend aujourd’hui racine en Bahia, entre l’océan de Piracanga et
-      les terres médicinales de Salve Selva, au cœur de la Forêt Atlantique.
-      Elle se déploie en ligne sur treize lunes et se prolonge, pour celles qui
-      le souhaitent, par un mois d’immersion initiatique au Brésil, où les
-      enseignements prennent toute leur dimension charnelle, rituelle et
-      vivante.
-
-
-      Libre dans ma recherche, dévouée à mes maîtres et à mes lignées, gardienne
-      de ce qui m’a été confié et éternellement élève devant le grand Mystère.
-
-
-      Jana Yana
-    lettrine: false
-    background: clair
 ---
