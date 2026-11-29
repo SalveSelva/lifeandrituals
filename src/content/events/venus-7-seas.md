@@ -687,7 +687,7 @@ sections:
   - type: text
     anchor: immersion
     eyebrow: Module optionnel · Immersion au Brésil
-    title: Vénus largue les amarres
+    title: Vénus pose l'ancre sur le rivage des origines
     subtitle: 28 jours de formation professionnelle en présentiel, en immersion
       totale à Cosmos Wave, dans l'éco-village de Piracanga, en bord de plage.
     body: >-
