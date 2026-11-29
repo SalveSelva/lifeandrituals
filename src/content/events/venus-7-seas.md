@@ -206,7 +206,8 @@ sections:
   - type: list
     anchor: a-qui
     eyebrow: À qui s'adresse cette école
-    title: Des femmes sérieuses, engagées, prêtes à travailler en profondeur
+    title: Aux femmes habitées par la soif de connaissance et le désir d’incarner
+      les sagesses du vivant
     intro: Pour celles qui souhaitent
     items:
       - enrichir leur pratique
