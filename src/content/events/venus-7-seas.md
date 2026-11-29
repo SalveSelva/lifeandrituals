@@ -278,21 +278,25 @@ sections:
     details: |-
       Jusqu’au 15 novembre 2026
       ou 3 × 414 € · total : 1 242 €
-    button_label: ''
+    button_label: Je prends la mer
     button_url: ''
+    promo_code: VEN7_S_EARLY
+    until: '2026-11-15'
   - name: Early bird
     price: 1 449 € en un paiement
     details: |-
-      Du 16 novembre 2026 au 1er janvier 2027
+      Jusqu’au 1er janvier 2027
       ou 3 × 504 € · total : 1 512 €
-    button_label: ''
+    button_label: Je prends la mer
     button_url: ''
+    promo_code: VEN7_EARLY
+    until: '2027-01-01'
   - name: Tarif plein
     price: 1 899 € en un paiement
     details: |-
       À partir du 2 janvier 2027
       ou 3 × 660 € · total : 1 980 €
-    button_label: ''
+    button_label: Je prends la mer
     button_url: ''
   notes_title: Paiement en plusieurs fois
   notes: |-
@@ -303,8 +307,8 @@ sections:
     Le léger supplément appliqué au paiement en plusieurs fois couvre les frais administratifs et de gestion liés à l’échelonnement.
 
     Début de Venus Odyssée : 28 février 2027
-  button_label: Je prends la mer
-  button_url: ''
+  button_label: ''
+  button_url: https://buy.stripe.com/aFa9AS5cS3iD2gvgtieIw0h
   background: blanc
 - type: text
   title: Possibilités exceptionnelles

@@ -1,6 +1,17 @@
 ---
 import { md } from '../../lib/md';
 const { b } = Astro.props;
+// Tarifs promotionnels : « until » = dernier jour du tarif. Le tarif disparaît automatiquement
+// le lendemain (au chargement de la page, et dès la reconstruction suivante du site).
+// « promo_code » : code promo Stripe déjà rempli dans le lien de paiement.
+const today = new Date().toISOString().slice(0, 10);
+const day = (d: any) => (d ? (d instanceof Date ? d.toISOString() : String(d)).slice(0, 10) : '');
+const payUrl = (t: any) => {
+  const url = t.button_url || b.button_url;
+  if (!url || !t.promo_code) return url;
+  return `${url}${url.includes('?') ? '&' : '?'}prefilled_promo_code=${encodeURIComponent(t.promo_code)}`;
+};
+const tiers = (b.tiers ?? []).filter((t: any) => !day(t.until) || day(t.until) >= today);
 ---
 <section id={b.anchor || undefined} class:list={['section', `fond-${b.background ?? 'blanc'}`]}>
   <div class="conteneur">
@@ -8,15 +19,21 @@ const { b } = Astro.props;
     {b.title && <h2 class="centre">{b.title}</h2>}
     {b.intro && <p class="centre intro">{b.intro}</p>}
     <div class="tarifs">
-      {b.tiers?.map((t: any) => (
-        <article class:list={[t.highlight && 'mis-en-avant']}>
+      {tiers.map((t: any) => (
+        <article class:list={[t.highlight && 'mis-en-avant']} data-until={day(t.until) || undefined}>
           <h3>{t.name}</h3>
           <p class="prix">{t.price}</p>
           {t.details && <div class="details" set:html={md(t.details)} />}
-          {t.button_label && t.button_url && <a class="bouton" href={t.button_url}>{t.button_label}</a>}
+          {t.button_label && payUrl(t) && <a class="bouton" href={payUrl(t)}>{t.button_label}</a>}
         </article>
       ))}
     </div>
+    <script is:inline>
+      (function () {
+        var d = new Date(), today = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+        document.querySelectorAll('.tarifs article[data-until]').forEach(function (a) { if (a.dataset.until < today) a.remove(); });
+      })();
+    </script>
     {b.facts?.length > 0 && <dl class="infos">{b.facts.map((f: any) => <div><dt>{f.label}</dt><dd set:html={md(f.value)} /></div>)}</dl>}
     {(b.notes_title || b.notes) && (
       <div class="etroit notes">
