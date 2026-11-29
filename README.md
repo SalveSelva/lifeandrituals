@@ -58,7 +58,7 @@ Dans Google Tag Manager, la balise Meta « Purchase » de la page merci doit uti
    - `META_PIXEL_ID` : le numéro du dataset (texte) ;
    - `META_ACCESS_TOKEN` (secret) : le jeton Meta ;
    - `STRIPE_WEBHOOK_SECRET` (secret) : la clé `whsec_…` ;
-   - `META_SITE_DOMAIN` : `lifeandrituals.com` (n'envoie que les paiements de ce site) ;
+   - `META_SITE_DOMAIN` : `lifeandrituals` (dans wrangler.jsonc ; couvre lifeandrituals.com et l'adresse de test workers.dev) (n'envoie que les paiements de ce site) ;
    - `META_TEST_CODE` : facultatif, le code de l'outil « Test events » de Meta, à supprimer après le test.
 
 Tant que ces réglages manquent, le serveur ne fait rien et ne gêne pas les paiements.
