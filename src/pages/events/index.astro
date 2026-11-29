@@ -1,7 +1,22 @@
 ---
+import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Events from '../../components/blocks/Events.astro';
+import Section from '../../components/Section.astro';
+import EventCard from '../../components/EventCard.astro';
+import { isUpcoming } from '../../lib/dates';
+// Les événements passés restent en ligne et apparaissent ici, sous les prochains.
+const past = (await getCollection('events', (e) => e.data.published && !isUpcoming(e.data)))
+  .sort((a, b) => +b.data.date_start - +a.data.date_start);
 ---
 <Base title="Événements">
   <Events b={{ eyebrow: 'Arts du Temple · École des Mystères Féminins', title: 'Prochains événements', background: 'clair' }} />
+  {past.length > 0 && (
+    <Section b={{ title: 'Traversées passées', background: 'blanc' }} wide>
+      <div class="liste">{past.map((e) => <EventCard e={e} />)}</div>
+    </Section>
+  )}
 </Base>
+<style>
+  .liste { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 32px; margin-top: 32px; }
+</style>
