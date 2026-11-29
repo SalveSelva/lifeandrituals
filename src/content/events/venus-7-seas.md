@@ -690,51 +690,11 @@ sections:
     title: Vénus pose l'ancre sur le rivage des origines
     subtitle: 28 jours de formation professionnelle en présentiel, en immersion
       totale à Cosmos Wave, dans l'éco-village de Piracanga, en bord de plage.
-    body: >-
-      Après avoir traversé les sept mers, après avoir plongé dans les
+    body: Après avoir traversé les sept mers, après avoir plongé dans les
       profondeurs de chaque portail, après avoir laissé le corps, l'âme et la
       conscience s'ouvrir au fil des cycles de Vénus… vient un moment où le
       voyage appelle la chair, la terre, le vent, la pluie, la sève et le sel de
       l'océan.
-
-
-      Car certaines connaissances ne peuvent pas être transmises uniquement à
-      distance. Certaines sagesses doivent être vécues. Respirées. Traversées.
-
-
-      Et alors… Vénus largue les amarres.
-
-
-      Le voyage quitte les écrans et les salons pour accoster sur une terre
-      ancienne, une terre rouge et fertile où les racines humaines et
-      spirituelles se mêlent depuis des siècles.
-
-
-      Le Brésil.
-
-      La côte du cacao.
-
-      Les forêts humides où les rivières serpentent sous les grands arbres.
-
-      Les plages infinies où l'Atlantique respire lentement sous le soleil.
-
-
-      C'est là, entre la rivière et l'océan, dans l'éco-village de Piracanga,
-      que se trouve Cosmos Wave. Un lieu rare, posé à l'endroit précis où la
-      forêt vient embrasser la mer.
-
-
-      Les journées commencent avec la lumière dorée qui traverse les palmiers.
-      Les nuits s'ouvrent sous des ciels saturés d'étoiles. Les chants des
-      insectes, le vent salé, le murmure de l'eau douce et le battement des
-      tambours rappellent à chaque instant que la vie ici n'est pas séparée de
-      la spiritualité… elle en est l'expression vivante.
-
-
-      Dans cette terre chargée d'histoires, d'ancêtres, de traditions
-      afro-brésiliennes, indigènes et mystiques, nous ouvrons un module
-      optionnel pour celles qui souhaitent aller plus loin dans leur parcours.
-      Une immersion totale.
     lettrine: false
     background: prune
   - type: items
