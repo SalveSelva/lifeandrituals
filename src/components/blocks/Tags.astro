@@ -1,0 +1,7 @@
+---
+const { b } = Astro.props;
+---
+<div class="bandeau">{b.items?.map((t: string) => <span>{t}</span>)}</div>
+<style>
+  .bandeau { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 40px; padding: 18px var(--marge-cote); background: var(--c-prune); color: var(--c-sable); font-family: var(--f-titre); font-size: 22px; letter-spacing: .06em; }
+</style>

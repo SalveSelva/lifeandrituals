@@ -1,0 +1,26 @@
+---
+import { md } from '../../lib/md';
+const { b } = Astro.props;
+---
+<section id={b.anchor || undefined} class:list={['section', `fond-${b.background ?? 'clair'}`]}>
+  <div class:list={[b.image ? 'conteneur avec-image' : 'etroit']}>
+    {b.image && <img class="illus" src={b.image} alt="" loading="lazy" />}
+    <div>
+      {b.eyebrow && <p class="surtitre">{b.eyebrow}</p>}
+      {b.title && <h2>{b.title}</h2>}
+      {b.intro && <div set:html={md(b.intro)} />}
+      <ul class="puces">{b.items?.map((i: string) => <li>{i}</li>)}</ul>
+      {b.outro && <div class="outro" set:html={md(b.outro)} />}
+      {b.button_label && b.button_url && <p><a class="bouton" href={b.button_url}>{b.button_label}</a></p>}
+    </div>
+  </div>
+</section>
+<style>
+  .avec-image { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 6vw, 72px); align-items: center; }
+  .illus { width: 100%; }
+  .puces { list-style: none; padding: 0; margin: 8px 0 20px; display: grid; gap: 10px; }
+  .puces li { padding-left: 28px; position: relative; }
+  .puces li::before { content: '°'; position: absolute; left: 6px; top: -6px; color: var(--c-or); font-size: 28px; }
+  .outro { font-family: var(--f-titre); font-size: 22px; font-style: italic; }
+  @media (max-width: 820px) { .avec-image { grid-template-columns: 1fr; } .illus { max-height: 60vh; object-fit: cover; } }
+</style>

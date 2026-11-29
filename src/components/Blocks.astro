@@ -1,0 +1,32 @@
+---
+// Affiche la liste de blocs d'une page dans l'ordre choisi dans l'éditeur.
+import Hero from './blocks/Hero.astro';
+import Tags from './blocks/Tags.astro';
+import Text from './blocks/Text.astro';
+import List from './blocks/List.astro';
+import Items from './blocks/Items.astro';
+import Cards from './blocks/Cards.astro';
+import Gallery from './blocks/Gallery.astro';
+import Stats from './blocks/Stats.astro';
+import Testimonials from './blocks/Testimonials.astro';
+import Bio from './blocks/Bio.astro';
+import People from './blocks/People.astro';
+import Pricing from './blocks/Pricing.astro';
+import Schedule from './blocks/Schedule.astro';
+import Faq from './blocks/Faq.astro';
+import Quotes from './blocks/Quotes.astro';
+import Events from './blocks/Events.astro';
+import Instagram from './blocks/Instagram.astro';
+import Contact from './blocks/Contact.astro';
+
+const map: Record<string, any> = {
+  hero: Hero, tags: Tags, text: Text, list: List, items: Items, cards: Cards, gallery: Gallery,
+  stats: Stats, testimonials: Testimonials, bio: Bio, people: People, pricing: Pricing,
+  schedule: Schedule, faq: Faq, quotes: Quotes, events: Events, instagram: Instagram, contact: Contact,
+};
+const { sections = [], event } = Astro.props;
+---
+{sections.map((b: any) => {
+  const C = map[b.type];
+  return C ? <C b={b} event={event} /> : null;
+})}

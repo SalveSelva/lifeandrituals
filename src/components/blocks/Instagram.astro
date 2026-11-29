@@ -1,0 +1,18 @@
+---
+// Fil Instagram via un widget Behold (gratuit). L'identifiant se met dans
+// « Réglages du site ». Tant qu'il est vide, ce bloc ne s'affiche pas.
+import site from '../../data/site.json';
+const { b = {} } = Astro.props;
+const id = site.instagram_widget_id;
+---
+{id && (
+  <section class="section fond-clair centre">
+    <div class="conteneur">
+      {b.title && <p class="surtitre">{b.title}</p>}
+      <h2><a href={site.socials.instagram} target="_blank" rel="noopener">@life.and.rituals</a></h2>
+      <behold-widget feed-id={id}></behold-widget>
+      <script is:inline type="module" src="https://w.behold.so/widget.js"></script>
+    </div>
+  </section>
+)}
+<style>h2 a { text-decoration: none; }</style>

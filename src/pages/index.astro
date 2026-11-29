@@ -1,4 +1,9 @@
 ---
-// Page d'accueil provisoire pendant le pilote : renvoie vers les événements.
+import { getEntry } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Blocks from '../components/Blocks.astro';
+const page = (await getEntry('pages', 'accueil'))!;
 ---
-<meta http-equiv="refresh" content="0; url=/events" />
+<Base title="Accueil" description={page.data.seo_description}>
+  <Blocks sections={page.data.sections} />
+</Base>

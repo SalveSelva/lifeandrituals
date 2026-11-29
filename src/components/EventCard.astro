@@ -1,0 +1,23 @@
+---
+import { dateRange } from '../lib/dates';
+const { e } = Astro.props;
+const d = e.data;
+---
+<a class="carte" href={`/events/${e.id}`}>
+  {d.card_image && <img src={d.card_image} alt="" loading="lazy" />}
+  <div>
+    <p class="quand">{dateRange(d.date_start, d.date_end)}{d.location && ` · ${d.location}`}</p>
+    <h3>{d.title} {d.title_line2}</h3>
+    {d.card_summary && <p>{d.card_summary}</p>}
+    <span class="lire">Découvrir →</span>
+  </div>
+</a>
+<style>
+  .carte { text-decoration: none; background: var(--c-blanc); display: flex; flex-direction: column; text-align: left; transition: transform .2s; }
+  .carte:hover { transform: translateY(-3px); }
+  img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; }
+  div { padding: 20px 22px 24px; }
+  h3 { margin: 4px 0 8px; }
+  .quand { margin: 0; font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: var(--c-or); font-weight: 600; }
+  .lire { color: var(--c-prune); font-size: 15px; letter-spacing: .05em; }
+</style>

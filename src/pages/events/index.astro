@@ -1,39 +1,7 @@
 ---
-import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import { dateRange } from '../../lib/format';
-
-// Les événements passés disparaissent automatiquement à la date de fin.
-const today = new Date(new Date().toISOString().slice(0, 10));
-const events = (await getCollection('events', (e) => e.data.published))
-  .filter((e) => (e.data.date_end ?? e.data.date_start) >= today)
-  .sort((a, b) => +a.data.date_start - +b.data.date_start);
+import Events from '../../components/blocks/Events.astro';
 ---
 <Base title="Événements">
-  <section class="list inner">
-    <h1>Prochains événements</h1>
-    {events.length === 0 && <p>Aucun événement à venir pour le moment.</p>}
-    <div class="cards">
-      {events.map((e) => (
-        <a class="card" href={`/events/${e.id}`}>
-          {e.data.hero_image && <img src={e.data.hero_image} alt="" loading="lazy" />}
-          <div>
-            <p class="when">{dateRange(e.data.date_start, e.data.date_end)}</p>
-            <h2>{e.data.title} {e.data.title_line2}</h2>
-            {e.data.card_summary && <p>{e.data.card_summary}</p>}
-          </div>
-        </a>
-      ))}
-    </div>
-  </section>
+  <Events b={{ eyebrow: 'Arts du Temple · École des Mystères Féminins', title: 'Prochains événements', background: 'clair' }} />
 </Base>
-<style>
-  .list { padding-block: 64px; }
-  h1 { font-size: 52px; margin-bottom: 32px; }
-  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 32px; }
-  .card { text-decoration: none; background: #fbf8f3; display: flex; flex-direction: column; }
-  .card img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; }
-  .card div { padding: 20px 22px 24px; }
-  .card h2 { font-size: 30px; margin: 4px 0 8px; }
-  .when { margin: 0; font-size: 14px; letter-spacing: .1em; text-transform: uppercase; color: var(--gold); font-weight: 600; }
-</style>

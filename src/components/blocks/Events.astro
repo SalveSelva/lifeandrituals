@@ -1,0 +1,17 @@
+---
+import { getCollection } from 'astro:content';
+import Section from '../Section.astro';
+import EventCard from '../EventCard.astro';
+import { isUpcoming } from '../../lib/dates';
+const { b } = Astro.props;
+const events = (await getCollection('events', (e) => e.data.published && isUpcoming(e.data)))
+  .sort((a, c) => +a.data.date_start - +c.data.date_start);
+---
+<Section b={b} wide>
+  {events.length === 0 ? <p>Aucun événement à venir pour le moment.</p> : (
+    <div class="liste">{events.map((e) => <EventCard e={e} />)}</div>
+  )}
+</Section>
+<style>
+  .liste { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 32px; margin-top: 32px; }
+</style>

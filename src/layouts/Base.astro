@@ -1,72 +1,52 @@
 ---
+import '../styles/theme.css';
 import site from '../data/site.json';
-const { title, description = '' } = Astro.props;
+interface Props { title: string; description?: string; noindex?: boolean; image?: string }
+const { title, description = site.description, noindex = false, image } = Astro.props;
+const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+const gtm = site.gtm_id;
+const fullTitle = title === 'Accueil' ? site.name : `${title} | ${site.name}`;
 ---
 <!doctype html>
 <html lang="fr">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>{title} | {site.name}</title>
-  <meta name="description" content={description} />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>{fullTitle}</title>
+  {description && <meta name="description" content={description} />}
+  {noindex && <meta name="robots" content="noindex, nofollow" />}
+  <meta property="og:title" content={fullTitle} />
+  {description && <meta property="og:description" content={description} />}
+  {image && <meta property="og:image" content={new URL(image, Astro.site).href} />}
+  <link rel="icon" href="/images/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Assistant:wght@300;400;600&display=swap" />
+  <slot name="head" />
+  {gtm && <script is:inline define:vars={{ gtm }}>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer',gtm);</script>}
 </head>
 <body>
-  <header class="site-header">
-    <div class="inner">
-      <a href="/" class="logo"><img src={site.logo} alt="Life & Rituals" width="160" /></a>
-      <nav>
-        <a href="/events">Événements</a>
-        {site.login_url && <a href={site.login_url} class="login">Se connecter</a>}
+  {gtm && <noscript><iframe src={`https://www.googletagmanager.com/ns.html?id=${gtm}`} height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>}
+  <header class="entete">
+    <div class="conteneur">
+      <a href="/" class="logo"><img src={site.logo} alt={site.name} width="150" height="56" /></a>
+      <nav class="menu" aria-label="Menu principal">
+        {site.menu.filter((m) => m.label && m.url).map((m) => <a href={m.url} aria-current={path === m.url ? 'page' : undefined}>{m.label}</a>)}
+        {site.login_url && <a href={site.login_url}>Se connecter</a>}
       </nav>
     </div>
   </header>
   <main><slot /></main>
-  <footer class="site-footer">
-    <div class="inner">
-      <div class="socials">
-        {site.socials.facebook && <a href={site.socials.facebook}>Facebook</a>}
-        {site.socials.instagram && <a href={site.socials.instagram}>Instagram</a>}
-        {site.socials.tiktok && <a href={site.socials.tiktok}>TikTok</a>}
+  <footer class="pied">
+    <div class="conteneur">
+      <div class="reseaux">
+        {site.socials.facebook && <a href={site.socials.facebook} target="_blank" rel="noopener">Facebook</a>}
+        {site.socials.instagram && <a href={site.socials.instagram} target="_blank" rel="noopener">Instagram</a>}
+        {site.socials.tiktok && <a href={site.socials.tiktok} target="_blank" rel="noopener">TikTok</a>}
+        <a href="/contact">Contact</a>
       </div>
-      {site.contact_email && <p><a href={`mailto:${site.contact_email}`}>{site.contact_email}</a></p>}
-      <p class="copy">{site.footer_text}</p>
+      <p>{site.footer_text}</p>
     </div>
   </footer>
 </body>
 </html>
-
-<style is:global>
-  :root {
-    --plum: #744b5d;
-    --plum-deep: #4f3140;
-    --ink: #3e2a33;
-    --cream: #f1ebe2;
-    --sand: #e4d8c2;
-    --gold: #b99a5b;
-    --display: 'Cormorant Garamond', 'Times New Roman', serif;
-    --body: 'Assistant', 'Helvetica Neue', Arial, sans-serif;
-  }
-  * { box-sizing: border-box; }
-  html, body { margin: 0; }
-  body { background: var(--cream); color: var(--ink); font-family: var(--body); font-size: 18px; line-height: 1.7; font-weight: 300; }
-  img { max-width: 100%; display: block; }
-  a { color: inherit; }
-  h1, h2, h3 { font-family: var(--display); font-weight: 400; color: var(--plum); line-height: 1.15; margin: 0; text-wrap: balance; }
-  .inner { max-width: 1120px; margin: 0 auto; padding-inline: max(20px, env(safe-area-inset-left, 0px)); }
-  .site-header { background: var(--plum); color: var(--cream); }
-  .site-header .inner { display: flex; align-items: center; justify-content: space-between; padding-block: 10px; gap: 16px; }
-  .site-header .logo img { width: 160px; height: auto; }
-  .site-header nav { display: flex; gap: 20px; font-size: 15px; letter-spacing: .04em; }
-  .site-header nav a { text-decoration: none; }
-  .site-header nav a:hover { text-decoration: underline; }
-  .site-footer { background: var(--plum-deep); color: var(--sand); padding-block: 40px; text-align: center; font-size: 15px; }
-  .site-footer .socials { display: flex; gap: 24px; justify-content: center; margin-bottom: 12px; }
-  .site-footer .copy { opacity: .8; margin: 0; }
-  .btn { display: inline-block; background: var(--plum); color: var(--cream); padding: 12px 26px; text-decoration: none; letter-spacing: .05em; font-size: 15px; font-weight: 400; border: 1px solid var(--plum); transition: background .2s; }
-  .btn:hover { background: var(--plum-deep); }
-  .btn.ghost { background: transparent; color: var(--plum); }
-  .btn.ghost:hover { background: var(--sand); }
-  .eyebrow { text-transform: uppercase; letter-spacing: .18em; font-size: 13px; color: var(--gold); font-weight: 600; margin: 0 0 12px; }
-</style>

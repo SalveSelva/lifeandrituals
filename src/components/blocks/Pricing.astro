@@ -1,0 +1,42 @@
+---
+import { md } from '../../lib/md';
+const { b } = Astro.props;
+---
+<section id={b.anchor || undefined} class:list={['section', `fond-${b.background ?? 'blanc'}`]}>
+  <div class="conteneur">
+    {b.eyebrow && <p class="surtitre centre">{b.eyebrow}</p>}
+    {b.title && <h2 class="centre">{b.title}</h2>}
+    {b.intro && <p class="centre intro">{b.intro}</p>}
+    <div class="tarifs">
+      {b.tiers?.map((t: any) => (
+        <article class:list={[t.highlight && 'mis-en-avant']}>
+          <h3>{t.name}</h3>
+          <p class="prix">{t.price}</p>
+          {t.details && <div class="details" set:html={md(t.details)} />}
+          {t.button_label && t.button_url && <a class="bouton" href={t.button_url}>{t.button_label}</a>}
+        </article>
+      ))}
+    </div>
+    {b.facts?.length > 0 && <dl class="infos">{b.facts.map((f: any) => <div><dt>{f.label}</dt><dd set:html={md(f.value)} /></div>)}</dl>}
+    {(b.notes_title || b.notes) && (
+      <div class="etroit notes">
+        {b.notes_title && <h3>{b.notes_title}</h3>}
+        <div set:html={md(b.notes)} />
+      </div>
+    )}
+    {b.button_label && b.button_url && <p class="centre"><a class="bouton" href={b.button_url}>{b.button_label}</a></p>}
+  </div>
+</section>
+<style>
+  .intro { max-width: var(--largeur-texte); margin-inline: auto; }
+  .tarifs { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; margin: 40px 0; }
+  article { background: var(--c-creme); padding: 32px 28px; text-align: center; border: 1px solid var(--c-sable); }
+  .mis-en-avant { border: 2px solid var(--c-prune); }
+  .prix { font-family: var(--f-titre); font-size: 38px; color: var(--c-prune); margin: 10px 0; line-height: 1.1; }
+  .details { font-size: 16px; margin-bottom: 18px; }
+  .infos { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px; text-align: center; margin: 0 0 40px; }
+  dt { text-transform: uppercase; letter-spacing: .1em; font-size: var(--t-petit); color: var(--c-or); font-weight: 600; }
+  dd { margin: 4px 0 0; }
+  .notes { margin-block: 24px 32px; padding-inline: 0; }
+  .notes h3 { margin-bottom: 10px; }
+</style>

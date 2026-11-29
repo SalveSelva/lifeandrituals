@@ -1,0 +1,9 @@
+---
+import ContactForm from '../ContactForm.astro';
+import Section from '../Section.astro';
+const { b } = Astro.props;
+---
+<Section b={{ ...b, anchor: b.anchor ?? 'contact', background: b.background ?? 'sable' }}>
+  {b.text && <p>{b.text}</p>}
+  <ContactForm />
+</Section>

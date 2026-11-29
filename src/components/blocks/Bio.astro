@@ -1,0 +1,26 @@
+---
+// Biographie de Jana : écrite une seule fois dans « Réglages → Biographie »
+// et réutilisée partout où ce bloc est placé.
+import bio from '../../data/bio.json';
+import { md } from '../../lib/md';
+const { b = {} } = Astro.props;
+const short = b.short === true;
+---
+<section class="section fond-blanc">
+  <div class="conteneur grille">
+    <img src={bio.image} alt={bio.name} loading="lazy" />
+    <div>
+      <p class="surtitre">{bio.eyebrow}</p>
+      <h2>{bio.title}</h2>
+      <p class="signature">{bio.name} <span>· {bio.role}</span></p>
+      {short ? <><p>{bio.short}</p><p><a class="bouton contour" href="/jana-yana">Lire la suite</a></p></> : <div set:html={md(bio.body)} />}
+    </div>
+  </div>
+</section>
+<style>
+  .grille { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: clamp(32px, 6vw, 64px); align-items: start; }
+  img { width: 100%; position: sticky; top: 100px; }
+  .signature { font-family: var(--f-titre); font-size: 28px; color: var(--c-prune); }
+  .signature span { font-size: 18px; font-style: italic; }
+  @media (max-width: 820px) { .grille { grid-template-columns: 1fr; } img { position: static; max-width: 420px; } }
+</style>

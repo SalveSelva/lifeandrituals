@@ -1,0 +1,24 @@
+---
+import { md } from '../../lib/md';
+import Section from '../Section.astro';
+const { b } = Astro.props;
+---
+<Section b={b}>
+  <div class="faq">
+    {b.items?.map((q: any) => (
+      <details>
+        <summary>{q.question}</summary>
+        <div set:html={md(q.answer)} />
+      </details>
+    ))}
+  </div>
+</Section>
+<style>
+  .faq { border-top: 1px solid var(--c-sable); margin-top: 24px; }
+  details { border-bottom: 1px solid var(--c-sable); padding: 16px 0; }
+  summary { cursor: pointer; font-family: var(--f-titre); font-size: 23px; color: var(--c-prune); list-style: none; padding-right: 32px; position: relative; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: '+'; position: absolute; right: 4px; top: 0; color: var(--c-or); font-size: 28px; line-height: 1; }
+  details[open] summary::after { content: '–'; }
+  details > div { padding-top: 12px; font-size: 17px; }
+</style>

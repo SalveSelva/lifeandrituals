@@ -1,0 +1,22 @@
+---
+import { md } from '../../lib/md';
+import Section from '../Section.astro';
+const { b } = Astro.props;
+---
+<Section b={b}>
+  {b.intro && <div set:html={md(b.intro)} />}
+  <div class="calendrier">
+    {b.groups?.map((g: any) => (
+      <div class="groupe">
+        <h3>{g.title}</h3>
+        <ul>{g.items?.map((i: string) => <li>{i}</li>)}</ul>
+      </div>
+    ))}
+  </div>
+</Section>
+<style>
+  .calendrier { display: grid; gap: 28px; margin-top: 32px; }
+  .groupe { border-left: 2px solid var(--c-or); padding-left: 20px; }
+  h3 { font-size: 24px; margin-bottom: 6px; }
+  ul { list-style: none; padding: 0; margin: 0; font-size: 16px; display: grid; gap: 4px; }
+</style>

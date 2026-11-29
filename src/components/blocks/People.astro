@@ -1,0 +1,25 @@
+---
+import { md } from '../../lib/md';
+const { b } = Astro.props;
+---
+<section class:list={['section', `fond-${b.background ?? 'clair'}`]}>
+  <div class="conteneur">
+    {b.eyebrow && <p class="surtitre centre">{b.eyebrow}</p>}
+    {b.title && <h2 class="centre">{b.title}</h2>}
+    <div class="personnes">
+      {b.items?.map((p: any) => (
+        <article>
+          {p.image && <img src={p.image} alt={p.name} loading="lazy" />}
+          <h3>{p.name}</h3>
+          {p.role && <p class="role">{p.role}</p>}
+          <div set:html={md(p.text)} />
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+<style>
+  .personnes { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 48px; margin-top: 40px; }
+  img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; margin-bottom: 18px; }
+  .role { font-family: var(--f-titre); font-style: italic; font-size: 20px; color: var(--c-or); margin-bottom: 10px; }
+</style>

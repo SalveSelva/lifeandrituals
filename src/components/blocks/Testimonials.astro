@@ -1,0 +1,15 @@
+---
+import site from '../../data/site.json';
+import Section from '../Section.astro';
+const { b } = Astro.props;
+---
+<Section b={{ ...b, background: b.background ?? 'blanc' }}>
+  {b.intro && <p>{b.intro}</p>}
+  {b.items?.map((t: any) => <blockquote><p>« {t.quote} »</p><cite>{t.author}</cite></blockquote>)}
+  {b.facebook_link_label && site.socials.facebook && <p><a href={site.socials.facebook} target="_blank" rel="noopener">{b.facebook_link_label}</a></p>}
+</Section>
+<style>
+  blockquote { margin: 32px 0; padding: 28px 32px; background: var(--c-sable); font-family: var(--f-titre); font-size: 24px; font-style: italic; line-height: 1.45; }
+  blockquote p { margin: 0 0 12px; }
+  cite { font-family: var(--f-texte); font-style: normal; font-size: 15px; letter-spacing: .1em; text-transform: uppercase; color: var(--c-prune); }
+</style>

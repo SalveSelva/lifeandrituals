@@ -1,0 +1,15 @@
+---
+import Section from '../Section.astro';
+const { b } = Astro.props;
+---
+<Section b={b} wide>
+  <div class="citations">
+    {b.items?.map((q: any) => <figure><blockquote>{q.text}</blockquote>{q.author && <figcaption>— {q.author}</figcaption>}</figure>)}
+  </div>
+</Section>
+<style>
+  .citations { columns: 3 280px; column-gap: 40px; }
+  figure { break-inside: avoid; margin: 0 0 32px; }
+  blockquote { margin: 0; font-family: var(--f-titre); font-style: italic; font-size: 21px; line-height: 1.45; }
+  figcaption { margin-top: 8px; font-size: var(--t-petit); letter-spacing: .08em; text-transform: uppercase; color: var(--c-prune); }
+</style>

@@ -1,13 +1,21 @@
 {
   "name": "Jana Yana - Life And Rituals",
+  "description": "Arts du Temple Vénusien et École des Mystères Féminins, avec Jana Yana.",
   "logo": "/images/logo.png",
-  "contact_email": "",
+  "menu": [
+    { "label": "Accueil", "url": "/" },
+    { "label": "Événements", "url": "/events" },
+    { "label": "Jana Yana", "url": "/jana-yana" },
+    { "label": "Contact", "url": "/contact" }
+  ],
   "login_url": "",
   "socials": {
     "facebook": "https://www.facebook.com/JanaYanaLifeAndRituals",
     "instagram": "https://www.instagram.com/life.and.rituals/",
     "tiktok": "https://www.tiktok.com/@lifeandrituals"
   },
+  "gtm_id": "",
   "instagram_widget_id": "",
+  "turnstile_site_key": "",
   "footer_text": "©2026 Jana Yana Life And Rituals"
 }

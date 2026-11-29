@@ -1,0 +1,14 @@
+---
+// Pages fixes (Jana Yana, Contact…) : une fiche par page dans src/content/pages/.
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Blocks from '../components/Blocks.astro';
+export async function getStaticPaths() {
+  const pages = await getCollection('pages', (p) => p.id !== 'accueil');
+  return pages.map((p) => ({ params: { page: p.id }, props: { p: p.data } }));
+}
+const { p } = Astro.props as { p: any };
+---
+<Base title={p.title} description={p.seo_description}>
+  <Blocks sections={p.sections} />
+</Base>

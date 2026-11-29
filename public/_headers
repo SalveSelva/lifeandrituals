@@ -1,0 +1,5 @@
+# Les pages « Merci » ne doivent jamais être indexées
+/events/*-merci
+  X-Robots-Tag: noindex, nofollow
+/events/*-merci/
+  X-Robots-Tag: noindex, nofollow

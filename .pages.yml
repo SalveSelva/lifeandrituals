@@ -1,114 +1,134 @@
-# Configuration de l'éditeur visuel Pages CMS (https://pagescms.org)
-# Laurent se connecte sur app.pagescms.org avec son compte GitHub
-# et modifie les champs ci-dessous dans des formulaires.
+# Éditeur visuel Pages CMS (https://app.pagescms.org)
+# Chaque page est une suite de blocs : on peut en ajouter, en retirer, les déplacer.
+# Le style (couleurs, polices) ne se règle pas ici mais dans src/styles/theme.css.
 
 media:
   input: public/images
   output: /images
 
-content:
-  - name: events
-    label: Événements
-    type: collection
-    path: src/content/events
-    filename: "{fields.title}.md"
-    view:
-      fields: [title, date_start, date_end, published]
-      primary: title
-      sort: [date_start]
-    fields:
-      # ── L'essentiel ──
-      - { name: title, label: "Titre", type: string, required: true }
-      - { name: title_line2, label: "Titre, 2e ligne (italique)", type: string }
-      - { name: published, label: "Visible sur le site", type: boolean, default: true }
-      - { name: date_start, label: "Date de début", type: date, required: true }
-      - { name: date_end, label: "Date de fin (vide si un seul jour)", type: date }
-      - { name: format, label: "Format (ex. Formation en ligne, Retraite…)", type: string }
-      - { name: duration, label: "Durée (ex. 13 Lunes, 3 jours)", type: string }
-      - { name: cta_label, label: "Texte du bouton d'inscription", type: string }
-      - { name: cta_url, label: "Lien du bouton (paiement Stripe ou page)", type: string }
-      - { name: card_summary, label: "Résumé pour la liste des événements", type: text }
-      # ── En-tête ──
-      - { name: kicker, label: "Surtitre", type: string }
-      - { name: kicker_text, label: "Phrase d'accroche", type: text }
-      - { name: eyebrow, label: "Petite ligne dorée", type: string }
-      - { name: subtitle, label: "Sous-titre", type: string }
-      - { name: hero_image, label: "Image principale", type: image }
-      - { name: tags, label: "Mots-clés du bandeau", type: string, list: true }
-      # ── Sections ──
-      - name: school
-        label: "Section : L'école"
-        type: object
+components:
+  fond:
+    label: "Fond de la section"
+    type: select
+    default: clair
+    options:
+      values: [clair, blanc, sable, prune]
+  sections:
+    label: "Contenu de la page (blocs)"
+    type: block
+    list:
+      collapsible:
+        collapsed: true
+        summary: "{type} · {title}"
+    blockKey: type
+    blocks:
+      - name: hero
+        label: "En-tête avec grande image"
         fields:
-          - { name: eyebrow, label: "Petite ligne", type: string }
+          - { name: kicker, label: "Surtitre", type: string }
+          - { name: intro, label: "Phrase d'accroche", type: text }
+          - { name: eyebrow, label: "Petite ligne dorée", type: string }
           - { name: title, label: "Titre", type: string }
-          - { name: body, label: "Texte (ligne vide = nouveau paragraphe)", type: text }
-      - name: corpus
-        label: "Section : Un corpus de vie"
-        type: object
-        fields:
-          - { name: title, label: "Titre", type: string }
-          - { name: body, label: "Texte", type: text }
-      - name: lineage
-        label: "Section : La lignée"
-        type: object
-        fields:
-          - { name: title, label: "Titre", type: string }
+          - { name: title_line2, label: "Titre, 2e ligne (italique)", type: string }
           - { name: subtitle, label: "Sous-titre", type: string }
-          - { name: body, label: "Texte", type: text }
-      - name: axes
-        label: "Section : Axes de formation"
-        type: object
-        fields:
-          - { name: title, label: "Titre", type: string }
-          - { name: intro, label: "Introduction", type: string }
-          - { name: items, label: "Axes", type: string, list: true }
-      - { name: gallery_1, label: "Galerie photos 1", type: image, list: true }
-      - name: temple
-        label: "Section : Le temple"
-        type: object
-        fields:
-          - { name: title, label: "Titre", type: string }
-          - { name: subtitle, label: "Sous-titre", type: string }
-          - { name: body, label: "Texte", type: text }
-      - name: seas
-        label: "Section : Les sept mers"
-        type: object
-        fields:
-          - { name: title, label: "Titre", type: string }
-          - { name: intro, label: "Introduction", type: text }
-          - name: items
-            label: "Mers"
+          - { name: image, label: "Image", type: image }
+          - { name: show_dates, label: "Afficher format, dates et lieu de l'événement", type: boolean, default: true }
+          - name: buttons
+            label: "Boutons"
             type: object
             list: true
             fields:
-              - { name: name, label: "Nom", type: string }
+              - { name: label, label: "Texte", type: string }
+              - { name: url, label: "Lien (ex. #offre, /contact, lien Stripe)", type: string }
+              - { name: style, label: "Style", type: select, options: { values: [plein, contour] } }
+          - { name: note, label: "Petite note en bas", type: text }
+      - name: tags
+        label: "Bandeau de mots-clés"
+        fields:
+          - { name: items, label: "Mots", type: string, list: true }
+      - name: text
+        label: "Texte (avec image facultative)"
+        fields:
+          - { name: anchor, label: "Ancre (pour un lien #…)", type: string }
+          - { name: eyebrow, label: "Petite ligne dorée", type: string }
+          - { name: title, label: "Titre", type: string }
+          - { name: subtitle, label: "Sous-titre", type: string }
+          - { name: body, label: "Texte (ligne vide = nouveau paragraphe)", type: text }
+          - { name: image, label: "Image", type: image }
+          - { name: image_position, label: "Position de l'image", type: select, options: { values: [gauche, droite] } }
+          - { name: lettrine, label: "Grande première lettre", type: boolean }
+          - { name: align, label: "Alignement", type: select, options: { values: [gauche, centre] } }
+          - { name: button_label, label: "Texte du bouton", type: string }
+          - { name: button_url, label: "Lien du bouton", type: string }
+          - { name: background, component: fond }
+      - name: list
+        label: "Liste à puces"
+        fields:
+          - { name: anchor, label: "Ancre", type: string }
+          - { name: eyebrow, label: "Petite ligne dorée", type: string }
+          - { name: title, label: "Titre", type: string }
+          - { name: intro, label: "Introduction", type: text }
+          - { name: items, label: "Éléments", type: string, list: true }
+          - { name: outro, label: "Phrase de fin", type: text }
+          - { name: image, label: "Image", type: image }
+          - { name: button_label, label: "Texte du bouton", type: string }
+          - { name: button_url, label: "Lien du bouton", type: string }
+          - { name: background, component: fond }
+      - name: items
+        label: "Grille de rubriques (ex. les sept mers)"
+        fields:
+          - { name: anchor, label: "Ancre", type: string }
+          - { name: eyebrow, label: "Petite ligne dorée", type: string }
+          - { name: title, label: "Titre", type: string }
+          - { name: intro, label: "Introduction", type: text }
+          - { name: image, label: "Image", type: image }
+          - { name: numbered, label: "Numéroter", type: boolean }
+          - name: items
+            label: "Rubriques"
+            type: object
+            list: true
+            fields:
+              - { name: title, label: "Titre", type: string }
               - { name: keywords, label: "Mots-clés", type: string }
               - { name: text, label: "Texte", type: text }
-      - { name: gallery_2, label: "Galerie photos 2", type: image, list: true }
-      - name: moons
-        label: "Section : Treize lunes"
-        type: object
+          - { name: outro, label: "Texte de fin", type: text }
+          - { name: background, component: fond }
+      - name: cards
+        label: "Cartes avec photo"
+        fields:
+          - { name: eyebrow, label: "Petite ligne dorée", type: string }
+          - { name: title, label: "Titre", type: string }
+          - name: items
+            label: "Cartes"
+            type: object
+            list: true
+            fields:
+              - { name: image, label: "Photo", type: image }
+              - { name: title, label: "Titre", type: string }
+              - { name: subtitle, label: "Sous-titre", type: string }
+              - { name: text, label: "Texte", type: text }
+          - { name: background, component: fond }
+      - name: gallery
+        label: "Galerie de photos"
+        fields:
+          - { name: images, label: "Photos", type: image, list: true }
+      - name: stats
+        label: "Chiffres clés"
         fields:
           - { name: title, label: "Titre", type: string }
-          - { name: body, label: "Texte", type: text }
-          - name: stats
+          - name: items
             label: "Chiffres"
             type: object
             list: true
             fields:
               - { name: value, label: "Chiffre", type: string }
               - { name: label, label: "Légende", type: string }
-          - { name: cta_label, label: "Texte du bouton", type: string }
-      - name: arts
-        label: "Section : Les arts de vivre"
-        type: object
-        fields:
-          - { name: title, label: "Titre", type: string }
-          - { name: body, label: "Texte", type: text }
+          - { name: outro, label: "Texte sous les chiffres", type: text }
+          - { name: button_label, label: "Texte du bouton", type: string }
+          - { name: button_url, label: "Lien du bouton", type: string }
+          - { name: background, component: fond }
       - name: testimonials
-        label: "Section : Témoignages"
-        type: object
+        label: "Témoignages"
         fields:
           - { name: title, label: "Titre", type: string }
           - { name: intro, label: "Introduction", type: text }
@@ -119,33 +139,177 @@ content:
             fields:
               - { name: quote, label: "Citation", type: text }
               - { name: author, label: "Auteur", type: string }
-          - { name: more_label, label: "Lien vers Facebook (texte)", type: string }
+          - { name: facebook_link_label, label: "Texte du lien vers Facebook", type: string }
       - name: bio
-        label: "Section : Biographie"
-        type: object
+        label: "Biographie de Jana (réglée une fois dans Réglages)"
         fields:
-          - { name: eyebrow, label: "Petite ligne", type: string }
+          - { name: short, label: "Version courte avec « Lire la suite »", type: boolean }
+      - name: people
+        label: "Personnes (intervenantes)"
+        fields:
+          - { name: eyebrow, label: "Petite ligne dorée", type: string }
           - { name: title, label: "Titre", type: string }
-          - { name: name, label: "Nom", type: string }
-          - { name: role, label: "Rôle", type: string }
-          - { name: image, label: "Portrait", type: image }
-          - { name: body, label: "Texte", type: text }
+          - name: items
+            label: "Personnes"
+            type: object
+            list: true
+            fields:
+              - { name: image, label: "Photo", type: image }
+              - { name: name, label: "Nom", type: string }
+              - { name: role, label: "Rôle", type: string }
+              - { name: text, label: "Texte", type: text }
+          - { name: background, component: fond }
+      - name: pricing
+        label: "Tarifs"
+        fields:
+          - { name: anchor, label: "Ancre", type: string }
+          - { name: eyebrow, label: "Petite ligne dorée", type: string }
+          - { name: title, label: "Titre", type: string }
+          - { name: intro, label: "Introduction", type: text }
+          - name: tiers
+            label: "Tarifs"
+            type: object
+            list: true
+            fields:
+              - { name: name, label: "Nom du tarif", type: string }
+              - { name: price, label: "Prix", type: string }
+              - { name: details, label: "Détails", type: text }
+              - { name: button_label, label: "Texte du bouton", type: string }
+              - { name: button_url, label: "Lien de paiement Stripe", type: string }
+              - { name: highlight, label: "Mettre en avant", type: boolean }
+          - name: facts
+            label: "Infos pratiques"
+            type: object
+            list: true
+            fields:
+              - { name: label, label: "Libellé", type: string }
+              - { name: value, label: "Valeur", type: text }
+          - { name: notes_title, label: "Titre des remarques", type: string }
+          - { name: notes, label: "Remarques", type: text }
+          - { name: button_label, label: "Texte du bouton général", type: string }
+          - { name: button_url, label: "Lien du bouton général", type: string }
+          - { name: background, component: fond }
+      - name: schedule
+        label: "Calendrier"
+        fields:
+          - { name: title, label: "Titre", type: string }
+          - { name: intro, label: "Introduction", type: text }
+          - name: groups
+            label: "Étapes"
+            type: object
+            list: true
+            fields:
+              - { name: title, label: "Titre de l'étape", type: string }
+              - { name: items, label: "Rendez-vous", type: string, list: true }
+          - { name: background, component: fond }
+      - name: faq
+        label: "Questions fréquentes"
+        fields:
+          - { name: title, label: "Titre", type: string }
+          - name: items
+            label: "Questions"
+            type: object
+            list: true
+            fields:
+              - { name: question, label: "Question", type: string }
+              - { name: answer, label: "Réponse", type: text }
+          - { name: background, component: fond }
+      - name: quotes
+        label: "Citations"
+        fields:
+          - { name: title, label: "Titre", type: string }
+          - name: items
+            label: "Citations"
+            type: object
+            list: true
+            fields:
+              - { name: text, label: "Citation", type: text }
+              - { name: author, label: "Auteur", type: string }
+          - { name: background, component: fond }
+      - name: events
+        label: "Liste des prochains événements (automatique)"
+        fields:
+          - { name: eyebrow, label: "Petite ligne dorée", type: string }
+          - { name: title, label: "Titre", type: string }
+          - { name: background, component: fond }
+      - name: instagram
+        label: "Fil Instagram"
+        fields:
+          - { name: title, label: "Petite ligne", type: string }
       - name: contact
-        label: "Section : Contact"
-        type: object
+        label: "Formulaire de contact"
         fields:
           - { name: title, label: "Titre", type: string }
-          - { name: body, label: "Texte", type: text }
+          - { name: text, label: "Texte", type: text }
+
+content:
+  - name: events
+    label: Événements
+    type: collection
+    path: src/content/events
+    filename: "{fields.title}-{fields.title_line2}.md"
+    view:
+      fields: [title, title_line2, date_start, published]
+      primary: title
+      sort: [date_start]
+    fields:
+      - { name: title, label: "Titre", type: string, required: true }
+      - { name: title_line2, label: "Titre, 2e ligne", type: string }
+      - { name: published, label: "Visible sur le site", type: boolean, default: true }
+      - { name: date_start, label: "Date de début", type: date, required: true }
+      - { name: date_end, label: "Date de fin (vide si un seul jour)", type: date }
+      - { name: time, label: "Horaires (ex. 9h00 — 18h30)", type: string }
+      - { name: location, label: "Lieu (ex. Bruxelles, ou En ligne)", type: string }
+      - { name: format, label: "Format (ex. Formation en ligne)", type: string }
+      - { name: duration, label: "Durée (ex. 13 Lunes)", type: string }
+      - { name: card_summary, label: "Résumé pour la liste des événements", type: text }
+      - { name: card_image, label: "Image pour la liste des événements", type: image }
+      - { name: seo_description, label: "Description pour Google", type: text }
+      - { name: sections, component: sections }
+
+  - name: pages
+    label: Pages
+    type: collection
+    path: src/content/pages
+    view:
+      fields: [title]
+    fields:
+      - { name: title, label: "Titre", type: string, required: true }
+      - { name: seo_description, label: "Description pour Google", type: text }
+      - { name: sections, component: sections }
+
+  - name: merci
+    label: "Pages Merci (cachées)"
+    type: collection
+    path: src/content/merci
+    view:
+      fields: [title, event]
+    fields:
+      - { name: event, label: "Événement concerné", type: string }
+      - { name: title, label: "Titre", type: string }
+      - { name: details, label: "Rappel date et lieu", type: string }
+      - { name: message, label: "Message", type: text }
+      - { name: image, label: "Image", type: image }
+      - { name: tracking_event, label: "Nom de l'événement envoyé à Google Tag Manager", type: string, default: purchase }
+      - { name: value, label: "Montant envoyé au suivi publicitaire", type: number }
+      - { name: currency, label: "Devise", type: string, default: EUR }
 
   - name: site
-    label: Réglages du site
+    label: "Réglages du site"
     type: file
     path: src/data/site.json
     format: json
     fields:
       - { name: name, label: "Nom du site", type: string }
+      - { name: description, label: "Description pour Google", type: text }
       - { name: logo, label: "Logo", type: image }
-      - { name: contact_email, label: "Email de contact", type: string }
+      - name: menu
+        label: "Menu"
+        type: object
+        list: true
+        fields:
+          - { name: label, label: "Texte", type: string }
+          - { name: url, label: "Lien", type: string }
       - { name: login_url, label: "Lien « Se connecter » (espace membre)", type: string }
       - name: socials
         label: "Réseaux sociaux"
@@ -154,5 +318,21 @@ content:
           - { name: facebook, label: "Facebook", type: string }
           - { name: instagram, label: "Instagram", type: string }
           - { name: tiktok, label: "TikTok", type: string }
+      - { name: gtm_id, label: "Identifiant Google Tag Manager (GTM-…)", type: string }
       - { name: instagram_widget_id, label: "Identifiant du widget Instagram (Behold)", type: string }
+      - { name: turnstile_site_key, label: "Clé de site Cloudflare Turnstile (anti-robots)", type: string }
       - { name: footer_text, label: "Texte du pied de page", type: string }
+
+  - name: bio
+    label: "Biographie de Jana"
+    type: file
+    path: src/data/bio.json
+    format: json
+    fields:
+      - { name: eyebrow, label: "Petite ligne dorée", type: string }
+      - { name: title, label: "Titre", type: string }
+      - { name: name, label: "Nom", type: string }
+      - { name: role, label: "Rôle", type: string }
+      - { name: image, label: "Portrait", type: image }
+      - { name: short, label: "Version courte (accueil)", type: text }
+      - { name: body, label: "Version complète", type: text }

@@ -1,0 +1,35 @@
+---
+import { dateRange } from '../../lib/dates';
+const { b, event } = Astro.props;
+const meta = b.show_dates && event
+  ? [event.format, event.duration, dateRange(event.date_start, event.date_end), event.time, event.location !== 'En ligne' ? event.location : null].filter(Boolean)
+  : [];
+---
+<section class="hero">
+  {b.image && <div class="hero-img"><img src={b.image} alt="" fetchpriority="high" /></div>}
+  <div class="hero-texte">
+    {b.kicker && <p class="kicker">{b.kicker}</p>}
+    {b.intro && <p class="intro">{b.intro}</p>}
+    {b.eyebrow && <p class="surtitre">{b.eyebrow}</p>}
+    <h1>{b.title}{b.title_line2 && <><br /><em>{b.title_line2}</em></>}</h1>
+    {b.subtitle && <p class="sous-titre">{b.subtitle}</p>}
+    {meta.length > 0 && <p class="meta">{meta.map((m, i) => <span>{i > 0 && <span class="sep">· </span>}{m}</span>)}</p>}
+    {b.buttons?.length > 0 && (
+      <div class="boutons">{b.buttons.filter((x: any) => x.label && x.url).map((x: any) => <a class:list={['bouton', x.style === 'contour' && 'contour']} href={x.url}>{x.label}</a>)}</div>
+    )}
+    {b.note && <p class="note">{b.note}</p>}
+  </div>
+</section>
+<style>
+  .hero { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); background: var(--c-sable); min-height: 620px; }
+  .hero-img img { width: 100%; height: 100%; object-fit: cover; }
+  .hero-texte { padding: 64px clamp(20px, 6vw, 80px); display: flex; flex-direction: column; justify-content: center; }
+  .kicker { font-family: var(--f-titre); font-size: 26px; color: var(--c-prune); margin: 0 0 4px; }
+  .intro { max-width: 46ch; margin-bottom: 24px; }
+  h1 em { font-style: italic; color: var(--c-prune-fonce); }
+  .sous-titre { margin-top: 12px; }
+  .meta { display: flex; flex-wrap: wrap; gap: 4px 10px; text-transform: uppercase; letter-spacing: .1em; font-size: var(--t-petit); font-weight: 600; color: var(--c-prune); margin: 0 0 26px; }
+  .sep { color: var(--c-or); }
+  .note { font-size: 13px; opacity: .7; margin: 24px 0 0; max-width: 52ch; }
+  @media (max-width: 820px) { .hero { grid-template-columns: 1fr; min-height: 0; } .hero-img img { max-height: 70vh; } }
+</style>

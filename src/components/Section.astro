@@ -1,0 +1,13 @@
+---
+// Enveloppe commune à toutes les sections : fond, ancre, largeur.
+const { b = {}, wide = false, class: cls = '' } = Astro.props;
+const bg = `fond-${b.background ?? 'clair'}`;
+---
+<section id={b.anchor || undefined} class:list={['section', bg, cls, b.align === 'centre' && 'centre']}>
+  <div class={wide ? 'conteneur' : 'etroit'}>
+    {b.eyebrow && <p class="surtitre">{b.eyebrow}</p>}
+    {b.title && <h2>{b.title}</h2>}
+    {b.subtitle && <p class="sous-titre">{b.subtitle}</p>}
+    <slot />
+  </div>
+</section>

@@ -1,67 +1,97 @@
 ---
-# ─── L'essentiel : ce que vous changerez le plus souvent ───
-title: "Venus Odyssée"
-title_line2: "In The 7 Seas"
+title: Venus Odyssée
+title_line2: In The 7 Seas
 published: true
-date_start: 2027-02-28
-date_end: 2028-01-26
-format: "Formation en ligne"
-duration: "13 Lunes"
-cta_label: "Je prends la mer avec vous"
-cta_url: "/events/venus-rising"
-card_summary: "Une année initiatique en ligne : 13 lunes pour traverser les sept mers de la lignée vénusienne."
-
-# ─── En-tête de la page ───
-kicker: "Cycle des Mystères du Temple Féminin"
-kicker_text: "Un voyage initiatique d'une année entière, rythmé par des cérémonies profondes et des rituels qui les intègrent."
-eyebrow: "Arts du Temple · École des Mystères Féminins"
-subtitle: "S’expanser, s'élever et s'alchimiser - Odyssée initiatique 2027-2028"
-hero_image: "/images/hero.jpg"
-tags: ["Féminin", "Médecine", "Corps", "Conscience", "Transmission"]
-
-# ─── Sections ───
-school:
-  eyebrow: "Arts du Temple"
-  title: "Une école pour former des femmes solides, incarnées, cultivées"
-  body: |
+date_start: '2027-02-28'
+date_end: '2028-01-26'
+format: Formation en ligne
+duration: 13 Lunes
+location: En ligne
+card_summary: Une odyssée initiatique de 13 lunes en ligne pour traverser les sept mers de la lignée vénusienne.
+card_image: /images/31c5dd1b.webp
+seo_description: Un voyage initiatique d'une année entière, rythmé par des cérémonies profondes et des rituels qui les intègrent.
+sections:
+- type: hero
+  kicker: Cycle des Mystères du Temple Féminin
+  intro: Un voyage initiatique d'une année entière, rythmé par des cérémonies profondes et des rituels qui les intègrent.
+  eyebrow: Arts du Temple · École des Mystères Féminins
+  title: Venus Odyssée
+  title_line2: In The 7 Seas
+  subtitle: S’expanser, s'élever et s'alchimiser - Odyssée initiatique 2027-2028
+  image: /images/31c5dd1b.webp
+  show_dates: true
+  buttons:
+  - label: Je prends la mer avec vous
+    url: '#rejoindre'
+    style: plein
+  - label: En savoir plus
+    url: '#ecole'
+    style: contour
+- type: tags
+  items:
+  - Féminin
+  - Médecine
+  - Corps
+  - Conscience
+  - Transmission
+- type: text
+  anchor: ecole
+  eyebrow: Arts du Temple
+  title: Une école pour former des femmes solides, incarnées, cultivées
+  body: |-
     Venus in the Seven Seas est une école de formation longue dédiée à la lignée vénusienne. Une école pensée pour former des femmes solides, incarnées, cultivées, capables de travailler avec l'humain dans toutes ses dimensions : corporelle, émotionnelle, énergétique, symbolique, relationnelle et spirituelle.
 
     Elle s'adresse à toutes les femmes qui souhaitent étudier et pratiquer pour leur vie personnelle, ainsi que se mettre au service. Elle s'adresse également aux thérapeutes, psychologues, médecins, nutritionnistes, artistes, accompagnantes, soignantes, chercheuses, femmes engagées dans les métiers du soin, de la relation, de la transformation et de l'art du mieux-vivre, ainsi qu'à toutes celles qui sentent que leur pratique actuelle demande à être approfondie, enrichie, reliée à une sagesse plus vaste, plus ancienne, plus incarnée.
-
-corpus:
-  title: "Un corpus de vie"
-  body: |
+  image: /images/5cc43e05.webp
+  image_position: gauche
+  background: clair
+- type: text
+  title: Un corpus de vie
+  body: |-
     Venus in the Seven Seas est née d'un corpus de vie, de traversées réelles, de recherches approfondies et de transmissions reçues sur plusieurs continents.
 
     Elle est le fruit de plus de 15 années de pratique, d'étude, d'immersions, de cercles, de rituels, de travail clinique, de guidance et de formation auprès de femmes, de thérapeutes, de médecins traditionnels, de curanderas et curanderos, de chamanes, et de communautés vivantes.
 
     C'est une école structurée, progressive, exigeante, conçue pour former des femmes capables de tenir un espace thérapeutique, lire un corps, accompagner un processus, reconnaître les dynamiques psychiques et énergétiques, respecter les rythmes du vivant et incarner une posture professionnelle juste et mature.
-
-lineage:
-  title: "La lignée vénusienne"
-  subtitle: "Vénus, un principe d'intelligence du vivant"
-  body: |
-    La lignée vénusienne est une voie de connaissance du féminin qui traverse les cultures, les civilisations et les médecines. Elle reconnaît Vénus comme un principe d'intelligence du vivant, une force d'harmonisation, de cohésion, de réparation, de création et de relation.
-
-axes:
-  title: "Axes de formation"
-  intro: "La formation travaille en profondeur sur"
+  background: blanc
+- type: gallery
+  images:
+  - /images/27659e93.webp
+  - /images/f60ac979.webp
+  - /images/0c90c0c5.webp
+  - /images/df6b059f.webp
+  - /images/221e7ad2.webp
+  - /images/f2079790.webp
+  - /images/bb2bc8e5.webp
+  - /images/6f1f75d0.webp
+  - /images/2e660a64.webp
+  - /images/bd523f79.webp
+  - /images/697a6198.webp
+  - /images/0c80d420.webp
+- type: text
+  title: La lignée vénusienne
+  subtitle: Vénus, un principe d'intelligence du vivant
+  body: 'La lignée vénusienne est une voie de connaissance du féminin qui traverse les cultures, les civilisations et les médecines. Elle reconnaît Vénus comme un principe d''intelligence du vivant, une force d''harmonisation, de cohésion, de réparation, de création et de relation. Dans cette école, Vénus est étudiée et incarnée comme :'
+  background: clair
+  button_label: Je prends la mer avec vous
+  button_url: '#rejoindre'
+- type: list
+  eyebrow: Axes de formation
+  title: La formation travaille en profondeur sur
   items:
-    - "le corps comme outil thérapeutique et lieu de connaissance"
-    - "la sexualité comme énergie de vie, de création et de réparation"
-    - "la guérison émotionnelle et transgénérationnelle"
-    - "la régulation du système nerveux"
-    - "la posture professionnelle et la présence thérapeutique"
-    - "les dynamiques relationnelles et de pouvoir"
-    - "la créativité comme voie d'intégration"
-    - "la capacité à accompagner sans projeter, sans contrôler, sans s'effacer"
-
-gallery_1: ["/images/g1.jpg", "/images/g2.jpg", "/images/g3.jpg", "/images/g4.jpg"]
-
-temple:
-  title: "Le temple vénusien"
-  subtitle: "13 lunes · 7 mers · Une année de transmission"
-  body: |
+  - le corps comme outil thérapeutique et lieu de connaissance
+  - la sexualité comme énergie de vie, de création et de réparation
+  - la guérison émotionnelle et transgénérationnelle
+  - la régulation du système nerveux
+  - la posture professionnelle et la présence thérapeutique
+  - les dynamiques relationnelles et de pouvoir
+  - la créativité comme voie d'intégration
+  - la capacité à accompagner sans projeter, sans contrôler, sans s'effacer
+  background: sable
+- type: text
+  title: Le Temple vénusien
+  subtitle: 13 lunes · 7 mers · Une année de transmission
+  body: |-
     Il est temps de reprendre la mer et de partir à la rencontre de cet immense héritage féminin dispersé à travers les siècles, les continents, les temples, les mythologies, les traditions populaires, les lignées spirituelles et les gestes les plus simples de la vie quotidienne.
 
     Tout ce que les femmes ont observé, inventé, célébré, protégé, transmis, parfois caché, parfois oublié, et dont nous pouvons aujourd’hui encore retrouver les traces dans nos corps, dans nos cycles, dans notre manière d’aimer, de créer, de prendre soin, de jouir, de prier, de donner naissance, de traverser la mort et de nous tenir en relation avec le vivant.
@@ -89,41 +119,57 @@ temple:
     Nous naviguerons dans cette immense matière sans chercher à faire entrer toutes les traditions dans une seule vérité. J’aime au contraire leurs différences, leurs contradictions, les endroits où elles se rencontrent mystérieusement et ceux où elles racontent le monde d’une manière absolument singulière. Nous irons regarder, étudier, expérimenter, comparer, pratiquer et laisser chacune de ces cartes agrandir la nôtre.
 
     Chaque mer deviendra ainsi un territoire d’étude autant qu’un territoire d’expérience, dans l’incarnation de nos vies quotidiennes, que notre oeuvre de tisserande continue à travailler dans les jours qui suivent, entrer dans nos relations, nos choix, nos rêves, notre créativité, notre manière d’habiter le corps et, certainement, déplacer quelque chose que nous pensions immuable et figé.
-
-seas:
-  title: "Les sept mers"
-  intro: |
+  background: clair
+  lettrine: true
+- type: gallery
+  images:
+  - /images/51a8f3b8.webp
+  - /images/4f0aaeec.webp
+  - /images/49c4df4b.webp
+  - /images/210a5c8e.webp
+  - /images/07a49bb5.webp
+  - /images/30f626f2.webp
+  - /images/dcf6077b.webp
+  - /images/f9ae3f7b.webp
+  - /images/6b76b57f.webp
+  - /images/c594c9e5.webp
+  - /images/d67c1566.webp
+  - /images/d299f509.webp
+  - /images/65142e6f.webp
+  - /images/c66cd1b3.webp
+- type: items
+  title: Les sept mers
+  intro: |-
     Les Sept Mers de la lignée Venusienne suivent une cartographie du corps et de la conscience que nous parcourrons pendant treize lunes, depuis les territoires les plus terrestres de notre incarnation jusqu’aux espaces les plus subtils de la perception. Autour de chacun de ces grands centres viennent se rencontrer des mythes, des archétypes, des déesses, des éléments, des mémoires, des pratiques corporelles et énergétiques, des savoirs anciens et contemporains, des rituels et des expériences humaines provenant de traditions et de cultures différentes que nous explorerons dans toutes leurs dualité d’ombres et de lumières.
 
     Nous irons les étudier, les expérimenter et surtout les laisser entrer dans nos chaire et conscience.
+  numbered: true
   items:
-    - name: "Terre — Muladhara"
-      keywords: "Racines · Corps · Ancêtres · Appartenance"
-      text: "Nous commencerons là où le corps touche la Terre, à la rencontre de nos racines, de nos lignées, de nos instincts et de tout ce qui construit en nous la sensation d’avoir une place dans le monde. Une première mer pour explorer l’incarnation, l’ancrage, la sécurité, la matière et ce que nos ancêtres ont déposé, consciemment ou non, entre nos mains."
-    - name: "Eau — Svadhisthana"
-      keywords: "Désir · Plaisir · Sexualité · Création"
-      text: "Nous entrerons ensuite dans les eaux mouvantes du désir, du plaisir, de la sensualité, de la sexualité et de la puissance créatrice. Le bassin devient un territoire d’exploration où se rencontrent nos cycles, nos émotions, notre capacité à recevoir, à jouir, à créer et à nous laisser traverser par le mouvement de la vie."
-    - name: "Feu — Manipura"
-      keywords: "Puissance · Volonté · Transformation · Action"
-      text: "Nous rencontrerons le feu qui transforme, celui qui donne l’élan de choisir, de créer, de dire oui, de dire non et de prendre pleinement responsabilité de notre puissance. Nous explorerons notre relation à la volonté, aux limites, à l’action, à la colère, au pouvoir et à cette force intérieure qui permet de manifester ce que l’on porte."
-    - name: "Air — Anahata"
-      keywords: "Cœur · Amour · Relation · Souffle"
-      text: "Nous entrerons dans les territoires du cœur, de l’amour et de la relation, là où notre histoire intime rencontre notre capacité à aimer sans nous perdre, à recevoir sans nous fermer et à rester ouvertes sans nous abandonner. Le souffle, le lien, le pardon, la vulnérabilité et les grandes médecines du cœur accompagneront cette traversée."
-    - name: "Éther — Vishuddha"
-      keywords: "Voix · Expression · Vibration · Vérité"
-      text: "La voix deviendra chemin : parole, silence, chant, mantra, vibration, expression et écoute. Nous explorerons ce qui demande à être dit, ce qui a été retenu, ce que notre voix révèle de notre présence et la manière dont le son peut devenir médecine, création, prière et puissance de transmission."
-    - name: "Lumière — Ajna"
-      keywords: "Intuition · Rêves · Vision · Symboles · Invisible"
-      text: "Nous entrerons dans le monde de la vision, des rêves, de l’intuition, des symboles et des perceptions subtiles, en affinant notre relation à ce qui ne se donne pas toujours à comprendre par la pensée rationnelle. Une mer consacrée au discernement autant qu’à l’ouverture, à la capacité de voir plus loin sans perdre notre ancrage."
-    - name: "Union — Sahasrara"
-      keywords: "Mystère · Conscience · Union · Sacré · Elévation"
-      text: "La dernière mer rassemble ce que les précédentes auront ouvert et nous conduit vers les territoires du Mystère, de la conscience et de notre relation au sacré. Un espace d’intégration où le chemin parcouru cesse d’être seulement une somme d’enseignements pour devenir une manière plus vaste d’habiter notre existence."
-
-gallery_2: ["/images/g5.jpg", "/images/g6.jpg", "/images/g7.jpg", "/images/g8.jpg"]
-
-moons:
-  title: "Treize lunes dans le temple"
-  body: |
+  - title: Terre — Muladhara
+    keywords: Racines · Corps · Ancêtres · Appartenance
+    text: Nous commencerons là où le corps touche la Terre, à la rencontre de nos racines, de nos lignées, de nos instincts et de tout ce qui construit en nous la sensation d’avoir une place dans le monde. Une première mer pour explorer l’incarnation, l’ancrage, la sécurité, la matière et ce que nos ancêtres ont déposé, consciemment ou non, entre nos mains.
+  - title: Eau — Svadhisthana
+    keywords: Désir · Plaisir · Sexualité · Création
+    text: Nous entrerons ensuite dans les eaux mouvantes du désir, du plaisir, de la sensualité, de la sexualité et de la puissance créatrice. Le bassin devient un territoire d’exploration où se rencontrent nos cycles, nos émotions, notre capacité à recevoir, à jouir, à créer et à nous laisser traverser par le mouvement de la vie.
+  - title: Feu — Manipura
+    keywords: Puissance · Volonté · Transformation · Action
+    text: Nous rencontrerons le feu qui transforme, celui qui donne l’élan de choisir, de créer, de dire oui, de dire non et de prendre pleinement responsabilité de notre puissance. Nous explorerons notre relation à la volonté, aux limites, à l’action, à la colère, au pouvoir et à cette force intérieure qui permet de manifester ce que l’on porte.
+  - title: Air — Anahata
+    keywords: Cœur · Amour · Relation · Souffle
+    text: Nous entrerons dans les territoires du cœur, de l’amour et de la relation, là où notre histoire intime rencontre notre capacité à aimer sans nous perdre, à recevoir sans nous fermer et à rester ouvertes sans nous abandonner. Le souffle, le lien, le pardon, la vulnérabilité et les grandes médecines du cœur accompagneront cette traversée.
+  - title: Éther — Vishuddha
+    keywords: Voix · Expression · Vibration · Vérité
+    text: 'La voix deviendra chemin : parole, silence, chant, mantra, vibration, expression et écoute. Nous explorerons ce qui demande à être dit, ce qui a été retenu, ce que notre voix révèle de notre présence et la manière dont le son peut devenir médecine, création, prière et puissance de transmission.'
+  - title: Lumière — Ajna
+    keywords: Intuition · Rêves · Vision · Symboles · Invisible
+    text: Nous entrerons dans le monde de la vision, des rêves, de l’intuition, des symboles et des perceptions subtiles, en affinant notre relation à ce qui ne se donne pas toujours à comprendre par la pensée rationnelle. Une mer consacrée au discernement autant qu’à l’ouverture, à la capacité de voir plus loin sans perdre notre ancrage.
+  - title: Union — Sahasrara
+    keywords: Mystère · Conscience · Union · Sacré · Elévation
+    text: La dernière mer rassemble ce que les précédentes auront ouvert et nous conduit vers les territoires du Mystère, de la conscience et de notre relation au sacré. Un espace d’intégration où le chemin parcouru cesse d’être seulement une somme d’enseignements pour devenir une manière plus vaste d’habiter notre existence.
+  background: prune
+- type: text
+  title: Treize lunes dans le Temple
+  body: |-
     Venus Odyssée se déroule entièrement en ligne, pendant treize lunes, afin de laisser à chaque territoire le temps d’être étudié, pratiqué et intégré dans la vie quotidienne.
 
     Pendant cette année, vous recevrez plus de 77 heures de transmission, plus de 400 pages d’enseignements et de recherches, une vaste bibliothèque de pratiques, rituels, méditations, explorations corporelles et énergétiques, ainsi que plus de 30 heures de chants, mantras et musiques rassemblés pour accompagner le voyage.
@@ -131,20 +177,22 @@ moons:
     À cette transmission viendront se joindre trois femmes-médecines invitées, choisies pour la profondeur de leur chemin et la singularité de ce qu’elles portent. Chacune ouvrira, depuis sa propre médecine et son histoire une cérémonie en ligne spécialement créée pour Venus Odyssée.
 
     J’aime que le Temple puisse aussi ouvrir des espaces où les savoirs circulent, où d’autres voix entrent dans le cercle et où des femmes remarquables viennent déposer une part de ce qu’elles ont reçu, appris et cultivé sur leur propre chemin.
-  stats:
-    - value: "13"
-      label: "lunes, un cycle complet"
-    - value: "77h+"
-      label: "de transmission directe"
-    - value: "400+"
-      label: "pages de supports"
-    - value: "30h+"
-      label: "de playlist de chants médecine"
-  cta_label: "Je rejoins le cercle"
-
-arts:
-  title: "Les arts de vivre du temple vénusien"
-  body: |
+  background: clair
+- type: stats
+  items:
+  - value: '13'
+    label: lunes, un cycle complet
+  - value: 77h+
+    label: de transmission directe
+  - value: 400+
+    label: pages de supports
+  - value: 30h+
+    label: de playlist de chants médecine
+  button_label: Je rejoins le cercle
+  button_url: '#rejoindre'
+- type: text
+  title: Les Arts de vivre du Temple vénusien
+  body: |-
     Le Temple Vénusien est né il y a plus de 11 ans et n’a jamais cessé de grandir depuis. Il s’est construit au fil de mes voyages, de mes recherches et de mes initiations, auprès de mes gurus, de mes maestros et maestras, de mes sœurs du chemin et de toutes celles et ceux qui m’ont ouvert une porte, transmis un geste, un chant, une médecine, une compréhension ou une manière différente de m’offrir au grand Mystère.
 
     Il s’est construit auprès des plantes, de mes guides, des êtres invisibles, de mes ancêtres, dans ma relation à Vénus, et auprès des centaines de femmes que j’ai eu l’honneur de guider, chacune participant, à sa manière, à cette œuvre qui continue de se transformer.
@@ -160,33 +208,384 @@ arts:
     J’appelle aujourd’hui Arts du Temple Vénusien ce corpus vivant, nourri de connaissances et d’expériences rencontrées à travers différentes cultures, des traditions anciennes et contemporaines, des pratiques rituelles, corporelles, énergétiques, thérapeutiques et artistiques, mais aussi de tout ce que ces années de transmission m’ont appris au contact réel des femmes.
 
     Le Temple ne cherche pas à fabriquer une doctrine ni à définir une bonne manière d’être femme. Il demeure un espace de recherche, de transmission, d’expérience et de révélation intérieure, où les savoirs reçus peuvent rencontrer cette intelligence beaucoup plus ancienne qui demande moins à croire qu’à se souvenir.
-
-testimonials:
-  title: "Paroles de Vénusiennes"
-  intro: "Elles sont des centaines à avoir traversé le Temple au fil des années, certaines pour quelques jours, d’autres pendant plusieurs lunes, quelques-unes revenant encore et encore à différentes époques de leur vie. Leurs paroles racontent mieux que je ne pourrais le faire ce qui demeure d’une traversée lorsque les cérémonies sont terminées, que le cercle s’est refermé et que chacune est retournée dans sa vie."
+  background: blanc
+  lettrine: true
+- type: testimonials
+  title: Paroles de Vénusiennes
+  intro: Elles sont des centaines à avoir traversé le Temple au fil des années, certaines pour quelques jours, d’autres pendant plusieurs lunes, quelques-unes revenant encore et encore à différentes époques de leur vie. Leurs paroles racontent mieux que je ne pourrais le faire ce qui demeure d’une traversée lorsque les cérémonies sont terminées, que le cercle s’est refermé et que chacune est retournée dans sa vie.
   items:
-    - quote: "Jana est une femme d'exception. Travailler sur soi à ses côtés avec son bagage de connaissances, d'expériences, de sagesse et d'amour est un luxe à portée de cœur. Elle illumine avec grand art les rituels sacrés et ancestraux qu'elle réinvestit dans la modernité avec beauté, magie et spiritualité juste."
-      author: "Jessica B."
-  more_label: "et de nombreux autres témoignages à découvrir sur notre page Facebook"
+  - quote: Jana est une femme d'exception. Travailler sur soi à ses côtés avec son bagage de connaissances, d'expériences, de sagesse et d'amour est un luxe à portée de cœur. Elle illumine avec grand art les rituels sacrés et ancestraux qu'elle réinvestit dans la modernité avec beauté, magie et spiritualité juste.
+    author: Jessica B.
+  facebook_link_label: Découvrir de nombreux autres témoignages sur notre page Facebook
+- type: bio
+- type: text
+  title: Qui prend la mer ?
+  body: |-
+    Venus Odyssée rassemble des femmes d’âges, de cultures et de chemins très différents. Certaines accompagnent déjà les autres — thérapeutes, médecins, artistes, enseignantes, praticiennes, femmes-médecines — et viennent agrandir leur propre bibliothèque de savoirs et d’expériences ; d’autres n’exercent aucun métier lié à ces mondes et viennent simplement parce qu’elles ont faim de comprendre, d’explorer, de pratiquer et de consacrer une année entière à cette recherche.
 
-bio:
-  eyebrow: "Transmission incarnée"
-  title: "Je transmets depuis l'expérience directe"
-  name: "Jana Yana"
-  role: "Guide & fondatrice"
-  image: "/images/jana.jpg"
-  body: |
-    Depuis aussi longtemps que je me souvienne, je cherche à déchirer les voiles des illusions afin de toucher l’atome primordiel de tout système vivant, ce qui façonne silencieusement nos vies, nos relations, nos désirs et nos peurs, mais aussi ces moments de grâce ou de vertige où quelque chose s’ouvre dans nos perceptions et nous met soudain en présence d’un monde beaucoup plus vaste que celui que nous pensions connaître.
+    Il n’est pas nécessaire d’avoir déjà suivi une formation du Temple, de connaître les traditions que nous allons rencontrer ni d’avoir une pratique spirituelle particulière. En revanche, il faut avoir envie d’étudier autant que d’expérimenter, être capable de questionner ses certitudes, d’entrer avec respect dans des territoires qui ne nous appartiennent pas toujours et d’avoir suffisamment de disponibilité pour s’engager réellement dans un cercle pendant treize lunes.
 
-    Ce qui m’ouvre le cœur est l'état de grâce au centre même de la violence que peut être la vie.
+    Venus s’adresse aussi à des femmes qui n’ont pas peur de la transformation. À celles qui savent qu’une véritable guérison demande parfois davantage que de comprendre son histoire ; qu’elle peut demander d’aller rencontrer ce que l’on évite depuis longtemps, de remettre du mouvement là où quelque chose s’est figé, de rendre ce qui ne nous appartient plus, de traverser une peur, un deuil, une colère, une honte, une mémoire, une ancienne fidélité, et de laisser mourir certaines manières de nous protéger lorsqu’elles sont devenues trop étroites pour la vie que nous désirons désormais.
 
-    Cette recherche a façonné mon existence. Elle m’a conduite à vivre dans six pays, à déménager plus de trente fois, à voyager entre des cultures et des cosmologies profondément différentes, à entrer dans des temples et des jungles de différentes couleurs, des cabinets thérapeutiques et des lieux de prière, des communautés, des espaces de cérémonies et de longues périodes d’étude et d’initiation. Mon chemin s’est construit auprès de thérapeutes, de gurus, de maestros et maestras, de femmes et d’hommes médecine, de praticiens, de chercheurs et de sœurs et frères du chemin, mais aussi dans la relation aux plantes, aux médecines, aux ancêtres, aux guides et aux mondes invisibles qui accompagnent ma vie.
+    Pendant treize lunes, nous aurons le temps d’aller profondément dans les territoires du corps, des lignées, du désir, de la sexualité, de la puissance, de la relation, du cœur, de la voix, de la vision et du sacré. Certaines traversées seront merveilleusement joyeuses, sensuelles, créatives, expansives ; d’autres pourront venir toucher des endroits beaucoup plus vulnérables. La guérison n’est pas toujours douce, mais elle peut rendre une quantité extraordinaire de vie à ce qui, en nous, attendait depuis longtemps de pouvoir respirer autrement.
 
-    Cette liberté de recherche n’a jamais signifié pour moi que toutes les traditions nous appartiennent. Je reconnais profondément la valeur des lignées, la discipline, le dévouement, le sacré service, le respect des étapes et la responsabilité qui accompagne toute transmission. Certaines connaissances peuvent être étudiées librement ; d’autres demandent du temps, une initiation et souvent la permission de celles et ceux qui en sont les gardiens. Je maintiens cette distinction avec beaucoup de soin dans ce que je pratique comme dans ce que je transmets.
+    J’aimerais que les femmes qui entrent dans cette Odyssée puissent regarder leur vie avec suffisamment d’amour pour ne plus se contenter de ce qui les diminue, et suffisamment de courage pour accompagner elles-mêmes les transformations qu’elles appellent. Parce qu’au bout de treize lunes, l’enjeu n’est pas d’avoir accumulé davantage de connaissances sur le féminin : c’est que quelque chose de ce que nous aurons étudié, pratiqué, traversé, pleuré, célébré, dansé, aimé et guéri ait réellement changé notre manière d’être vivantes.
+  background: clair
+- type: items
+  title: Les médecines & les arts de l’Odyssée
+  intro: Au fil des treize lunes, nous rencontrerons un vaste ensemble de médecines, de pratiques, de savoirs et d’arts rituels qui nourrissent depuis des années le Temple Vénusien.
+  numbered: false
+  items:
+  - title: Médecines du végétal & du vivant
+    text: Rose · Cacao · Tabac · Miel · fleurs · plantes · huiles · bains de plantes · fumigations · parfums · médecine des éléments · pratiques de connexion au vivant.
+  - title: Corps, énergie & conscience
+    text: Yoga · danse · mouvement · respiration · pratiques somatiques et énergétiques · Tantra · Tao · mudras · mantras · chakras · polarités · circulation et transformation de l’énergie vitale · méditations · voyages intérieurs.
+  - title: Rituel, magie & sacré
+    text: Cérémonies · autels · prières · chants · gestes rituels · création d’espaces sacrés · cycles lunaires · passages et rites de passage · travail avec les éléments · symboles · géométrie sacrée · pratiques de protection, d’ancrage et d’ouverture.
+  - title: Psyché, guérison & lignées
+    text: Psychologie · système nerveux · émotions · mémoires · blessures · croyances · schémas relationnels · attachement · ombre · limites · désir · sexualité · ancestralité · lignées · transmissions familiales · guérison transgénérationnelle · archétypes et mythologies.
+  - title: Féminin, corps & passages de vie
+    text: Cycles féminins · menstruations · sexualité · fertilité · maternité et non-maternité · passages de vie · corps cyclique · féminin et masculin · relations · souveraineté · puissance · sensualité · vieillissement · mort et renaissance symbolique.
+  - title: Arts, beauté & expression
+    text: Voix · chant · danse · écriture · arts plastiques · création intuitive · couleurs · formes · symboles · beauté · créativité · expression corporelle et imaginaire.
+  - title: Transmission & accompagnement
+    text: Écoute · présence · posture thérapeutique · lecture du corps et des dynamiques émotionnelles · création et tenue d’un espace · construction d’un rituel · accompagnement des processus · intégration · discernement · éthique et responsabilité dans la transmission.
+  outro: |-
+    À cette immense bibliothèque viennent se joindre la Gnose, les recherches autour de la conscience, les différentes traditions et cosmologies rencontrées au cours de l’Odyssée, ainsi que les transmissions de trois femmes-médecines invitées, qui entreront dans le Temple au fil de l’année pour nous faire rencontrer leur propre univers.
 
-    Depuis plus de douze ans, j’accompagne à mon tour des êtres humains à travers la thérapie, les formations, les retraites, les cérémonies et des processus initiatiques de longue durée. Des centaines de femmes, mais aussi des hommes, des couples et des groupes ont traversé ces espaces, et mon travail s’est peu à peu construit à la rencontre de mondes qui se lient encore trop rarement : psychologie et traditions initiatiques, corps et symbole, science et spiritualité, système nerveux et expérience mystique, arts rituels et pratiques somatiques, savoirs ancestraux et recherches contemporaines.
+    Certaines de ces médecines seront étudiées et rencontrées intimement, d’autres pratiquées, ritualisées, répétées ou approfondies au fil des lunes. Elles n’occupent pas toutes la même place et ne relèvent pas toutes du même niveau de transmission : certaines viennent enrichir une pratique personnelle, tandis que d’autres demandent davantage de temps, d’expérience ou une transmission spécifique avant de pouvoir être portées auprès d’autres personnes.
+  background: sable
+- type: list
+  anchor: rejoindre
+  eyebrow: Rejoindre Venus Odyssée
+  title: Treize lunes au cœur du Temple vénusien
+  intro: 'En rejoignant Venus Odyssée, vous recevez l’intégralité du parcours pendant les treize lunes :'
+  items:
+  - Plus de 77 heures de rencontres et de transmissions en direct, avec les enseignements, les pratiques, les cérémonies, les temps d’intégration et les espaces de partage.
+  - Plus de 400 pages d’enseignements et de supports écrits, rassemblant les recherches, textes, pratiques, rituels et matières transmis au fil des Sept Mers.
+  - Plus de 30 heures de chants, mantras et musiques, pour accompagner les pratiques, les cérémonies et continuer à faire vivre les enseignements entre les rencontres.
+  - Trois cérémonies exceptionnelles guidées par trois femmes-médecines invitées, qui viendront partager avec le cercle une partie de leur médecine, de leur tradition et de leur univers.
+  - 'Toutes les pratiques et les Arts du Temple transmis au cours de l’Odyssée : méditations, rituels, pratiques corporelles, somatiques et énergétiques, mouvements, danses, respirations, explorations créatives et propositions d’intégration.'
+  - L’accès à l’espace privé de Venus Odyssée pendant toute la traversée, avec les enseignements, les ressources, les replays et les différentes matières déposées au fil des lunes.
+  - Un cercle vivant pendant treize lunes, avec des espaces de partage, de pratique et d’intégration entre les rencontres.
+  background: clair
+- type: pricing
+  title: Investissement
+  intro: Venus Odyssée est exactement la même traversée pour toutes. Les différents tarifs récompensent simplement celles qui choisissent de s’engager plus tôt.
+  tiers:
+  - name: Super early bird
+    price: 1 188 € en un paiement
+    details: |-
+      Jusqu’au 15 novembre 2026
+      ou 3 × 414 € · total : 1 242 €
+    button_label: ''
+    button_url: ''
+  - name: Early bird
+    price: 1 449 € en un paiement
+    details: |-
+      Du 16 novembre 2026 au 1er janvier 2027
+      ou 3 × 504 € · total : 1 512 €
+    button_label: ''
+    button_url: ''
+  - name: Tarif plein
+    price: 1 899 € en un paiement
+    details: |-
+      À partir du 2 janvier 2027
+      ou 3 × 660 € · total : 1 980 €
+    button_label: ''
+    button_url: ''
+  notes_title: Paiement en plusieurs fois
+  notes: |-
+    Le paiement peut être échelonné en trois versements maximum. Le premier versement confirme votre inscription, réserve votre place et vous permet de bénéficier du tarif en vigueur au moment de votre engagement.
 
-contact:
-  title: "Contactez-moi"
-  body: "Pour toute question, écrivez-moi, je vous répondrai dans les meilleurs délais."
+    Les échéances suivantes sont organisées en fonction de la date d’inscription, et le troisième et dernier versement devra être effectué au plus tard le 5 mars 2027, au tout début de l’Odyssée.
+
+    Le léger supplément appliqué au paiement en plusieurs fois couvre les frais administratifs et de gestion liés à l’échelonnement.
+
+    Début de Venus Odyssée : 28 février 2027
+  button_label: Je prends la mer
+  button_url: ''
+  background: blanc
+- type: text
+  title: Possibilités exceptionnelles
+  body: |-
+    Je sais aussi que certaines femmes peuvent ressentir un appel immense pour cette Odyssée et traverser, au même moment, une réalité financière qui rend leur participation difficile. Je souhaite garder quelques possibilités exceptionnelles pour celles qui sont profondément motivées et prêtes à s’engager pleinement dans les treize lunes, sans pour autant pouvoir assumer le tarif proposé.
+
+    Ces possibilités sont très limitées et étudiées individuellement. Si vous êtes réellement dans cette situation, vous pouvez m’écrire en privé en joignant une courte lettre d’intention dans laquelle vous me racontez ce qui vous appelle dans Venus Odyssée, pourquoi vous souhaitez rejoindre cette édition et quelle participation serait honnêtement possible pour vous.
+
+    Je prendrai le temps de lire chaque demande et de voir, lorsque cela est possible et juste, ce que nous pouvons imaginer ensemble.
+  background: sable
+  button_label: M’écrire
+  button_url: /contact
+- type: schedule
+  title: Le calendrier de l’Odyssée
+  intro: |-
+    Venus Odyssée commence le 28 février 2027 et nous accompagnera jusqu’au 26 janvier 2028.
+
+    Tous les horaires indiqués ci-dessous sont donnés selon le fuseau horaire de Paris (France).
+
+    Les dates sont fixées afin que chacune puisse dès maintenant réserver ces espaces dans son agenda. Jana voyageant beaucoup au cours de l’année et travaillant depuis différents endroits du monde, certains horaires pourront exceptionnellement être ajustés en fonction du fuseau horaire dans lequel elle se trouvera. Toute modification éventuelle sera communiquée suffisamment à l’avance.
+  groups:
+  - title: 🌿 OUVERTURE & TERRE
+    items:
+    - Dimanche 28 février · Cérémonie d’ouverture & de préparation · 14h00 — 17h00
+    - Dimanche 14 mars · Cérémonie de la Terre · 10h00 — 14h30
+    - Mercredi 31 mars · Love Integration Call · 20h00 — 22h00 · Cette rencontre pourra exceptionnellement être déplacée au week-end du 3 ou 4 avril.
+  - title: 🌊 EAU
+    items:
+    - Samedi 17 avril · Cérémonie de l’Eau · 14h00 — 18h30
+    - Mercredi 28 avril · Love Integration Call · 20h00 — 22h00
+  - title: 🔥 FEU
+    items:
+    - Dimanche 16 mai · Cérémonie du Feu · 14h00 — 18h30
+    - Mercredi 26 mai · Love Integration Call · 20h00 — 22h00
+  - title: 🌺 VENUS SISTAR — MULADHARA IMPACT
+    items:
+    - Samedi 19 juin · 14h00 — 18h00
+    - Mercredi 30 juin · Love Integration Call · 20h00 — 22h00
+  - title: 🌺 VENUS SISTAR — SVADHISTHANA IMPACT
+    items:
+    - Dimanche 18 juillet · 14h00 — 18h00
+    - Mercredi 28 juillet · Love Integration Call · 20h00 — 22h00
+  - title: 🌺 VENUS SISTAR — MANIPURA IMPACT
+    items:
+    - Samedi 14 août · 14h00 — 18h00
+    - Mercredi 25 août · Love Integration Call · 20h00 — 22h00
+  - title: 🌬 SOUFFLE
+    items:
+    - Dimanche 19 septembre · Cérémonie du Souffle · 14h00 — 18h30
+    - Mercredi 29 septembre · Love Integration Call · 20h00 — 22h00
+  - title: 🔔 SON
+    items:
+    - Samedi 16 octobre · Cérémonie du Son · 14h00 — 18h30
+    - Mercredi 27 octobre · Love Integration Call · 20h00 — 22h00
+  - title: ✧ VISION CRISTALLINE
+    items:
+    - Dimanche 14 novembre · Cérémonie de la Vision Cristalline · 14h00 — 18h30
+    - Mercredi 24 novembre · Love Integration Call · 20h00 — 22h00
+  - title: ✨ INTÉGRATION
+    items:
+    - Samedi 18 décembre · Cérémonie d’Intégration · 14h00 — 18h00
+    - Mercredi 29 décembre · Love Integration Call · 20h00 — 22h00
+  - title: 👑 COURONNEMENT
+    items:
+    - Dimanche 16 janvier 2028 · Cérémonie de Couronnement · 14h00 — 18h30
+    - Mercredi 26 janvier 2028 · Love Integration Call & intégration finale · 20h00 — 22h00
+  background: clair
+- type: text
+  eyebrow: Venus Rivage
+  title: Le Rivage des Origines
+  subtitle: 28 jours d’immersion et de formation en présentiel · 12 femmes seulement
+  body: |-
+    Piracanga · Bahia · Brésil · Février 2028
+
+    Après les treize lunes de Venus Odyssée, celles qui souhaitent poursuivre l’aventure pourront rejoindre Venus Rivage, vingt-huit jours d’immersion totale au Brésil pour approfondir dans le corps, dans la pratique et dans la relation au vivant une partie des enseignements traversés pendant l’année.
+
+    Nous vivrons ensemble au cœur de Piracanga, entre la Forêt Atlantique, la rivière et l’océan, dans un environnement où les journées pourront commencer par le yoga et se poursuivre entre enseignements, cérémonies, médecines, pratiques psycho-corporelles et énergétiques, diètes, bains de plantes, chants, kirtans, silences, créations, intégrations, temps dans la nature et rencontres avec certaines traditions vivantes de Bahia.
+
+    Nous travaillerons notamment avec la Rose, le Tabac, le Cacao, la Bobinsana, les plantes et les bains, ainsi qu’avec des médecines visionnaires dans des espaces spécifiquement préparés et accompagnés. Nous irons également à la rencontre de la richesse spirituelle et culturelle de cette terre, notamment à travers des enseignements liés aux Tupinambá, une rencontre avec l’Umbanda, les chants, les rythmes, les traditions populaires et les différentes mémoires qui habitent encore la Bahia.
+
+    Les Sept Mers seront reprises autrement, avec plusieurs jours consacrés à chaque portail afin d’aller beaucoup plus loin dans l’incorporation des pratiques, la lecture du corps et du vivant, la création et la tenue d’un espace rituel, l’accompagnement, l’intégration, le discernement et la maturation d’une posture de transmission.
+
+    Venus Rivage accueillera 12 femmes seulement. L’entrée se fera sur demande, avec un temps de discernement mutuel, parce qu’un mois de cette intensité demande une réelle disponibilité physique, émotionnelle et intérieure, ainsi qu’une volonté profonde de s’engager dans l’expérience.
+
+    L’hébergement en chambre double avec salle de bain privée est prévu sur place. Les repas ne sont pas inclus afin que chacune puisse rester libre de suivre son rythme et ses besoins ; plusieurs restaurants de l’éco-village proposent une alimentation principalement végétale, fraîche et vivante.
+
+    Venus Rivage est entièrement optionnelle et fait l’objet d’une inscription et d’un tarif séparés de Venus Odyssée.
+  background: prune
+- type: faq
+  title: Questions fréquentes
+  items:
+  - question: À qui s’adresse Venus Odyssée ? Faut-il avoir déjà travaillé avec Jana ?
+    answer: |-
+      Aucun prérequis n’est nécessaire pour rejoindre Venus Odyssée et il n’est pas nécessaire d’avoir déjà participé à un programme du Temple Vénusien.
+
+      Certaines femmes arrivent pour leur propre chemin de connaissance, de transformation et de guérison ; d’autres sont déjà thérapeutes, artistes, enseignantes, praticiennes, accompagnantes ou femmes-médecines et viennent également enrichir leur recherche et leur pratique professionnelle.
+
+      Ce qui importe est surtout l’envie réelle de s’engager dans une traversée de treize lunes, la curiosité, l’ouverture, la capacité à se remettre en question et à prendre la responsabilité de son propre processus.
+  - question: Venus Odyssée est-elle ouverte à toutes les femmes ?
+    answer: |-
+      Oui. Venus Odyssée accueille les femmes quels que soient leur âge, leur histoire, leur orientation sexuelle, leur rapport à la maternité, leur parcours spirituel ou leur expérience préalable.
+
+      Le Temple accueille également les femmes trans ainsi que les personnes en transition ou transformation qui se reconnaissent et vivent comme femmes. L’essentiel est de se sentir appelée par ce travail et de pouvoir entrer avec respect dans un espace consacré à l’exploration du féminin.
+  - question: Puis-je participer si je suis enceinte ?
+    answer: |-
+      Oui. Une grossesse n’empêche pas de rejoindre Venus Odyssée.
+
+      Il est cependant important d’en informer Jana afin que certaines pratiques puissent être adaptées lorsque cela est nécessaire. Le corps d’une femme enceinte demande une attention particulière et certaines respirations, pratiques corporelles, énergétiques ou rituelles peuvent nécessiter une alternative.
+
+      Il en va de même si une grossesse commence au cours des treize lunes : il suffit de nous en informer afin que le parcours puisse continuer dans le respect de ce passage.
+  - question: Dois-je être présente à toutes les rencontres en direct ?
+    answer: |-
+      La présence fait partie de l’engagement de Venus Odyssée. Nous nous retrouvons sur Zoom, caméra allumée, parce que le cercle, les interactions et ce qui se construit entre les femmes au fil des lunes font partie intégrante de l’expérience.
+
+      La vie existe évidemment autour de l’Odyssée. Une maladie, une urgence familiale, un voyage ou un événement exceptionnel peuvent rendre une absence inévitable. Les rencontres sont enregistrées précisément pour permettre de rattraper ces moments.
+
+      Il est simplement demandé de rejoindre Venus avec l’intention sincère d’être présente au maximum, plutôt que de considérer les replays comme la manière habituelle de suivre le parcours.
+  - question: Combien de temps dois-je prévoir chaque mois ?
+    answer: |-
+      Environ douze heures par mois constituent une bonne base.
+
+      Il y a approximativement sept heures de rencontres en direct chaque mois, auxquelles viennent s’ajouter le travail dans le Venus Grimoire, les lectures, les pratiques, les rituels et les propositions d’exploration ou d’intégration entre les rencontres.
+
+      Certaines périodes demanderont naturellement davantage de temps, d’autres beaucoup moins. Venus accompagne une vie réelle pendant treize lunes : il ne s’agit pas de remplir chaque espace disponible, mais de laisser suffisamment de place au travail pour qu’il puisse réellement descendre dans le quotidien.
+  - question: Dois-je pratiquer tout ce qui est proposé ?
+    answer: |-
+      Non. La quantité de pratiques, de médecines, de recherches et d’explorations proposées pendant Venus est volontairement vaste. Chacune est invitée à avancer avec le flow et la maturité de son moment, à sentir ce qu’elle est prête à rencontrer et à observer honnêtement ce qui se présente.
+
+      En revanche, lorsqu’une résistance apparaît, il est important de ne pas simplement disparaître derrière elle. Vous serez invitée à rester présente et transparente sur ce qui vous traverse, à questionner, à partager et à chercher à comprendre ce qui demande du temps, une limite ou davantage d’accompagnement.
+
+      Si une résistance importante, une difficulté ou un questionnement profond se présente, il est toujours possible de prendre un rendez-vous individuel avec Jana afin de regarder ensemble ce qui se joue et la manière la plus juste de poursuivre.
+  - question: Que dois-je prévoir pour les cérémonies et les rencontres en ligne ?
+    answer: |-
+      Avant tout, un espace intime et tranquille dans lequel vous savez que vous ne serez pas interrompue pendant la durée de la rencontre.
+
+      Gardez auprès de vous votre carnet de notes, votre Venus Grimoire, les PDF utiles — parfois imprimés lorsque cela facilite la pratique — ainsi que ce dont vous avez besoin pour être confortablement installée.
+
+      Certaines cérémonies et certains rituels demanderont du matériel particulier. La liste et les éventuelles indications de préparation vous seront alors communiquées suffisamment à l’avance.
+  - question: Les rencontres sont-elles enregistrées ?
+    answer: |-
+      Oui. Les rencontres sont enregistrées et déposées dans le portail privé de Venus Odyssée.
+
+      Chaque participante reçoit un code d’accès personnel. Ce code, les vidéos et les contenus réservés au Temple ne peuvent être transmis ou partagés avec aucune personne extérieure à l’Odyssée.
+
+      Le partage volontaire de ses accès ou de contenus confidentiels constitue une rupture du cadre et pourra entraîner l’exclusion du parcours.
+  - question: Combien de temps aurai-je accès au portail, aux enseignements et aux replays ?
+    answer: |-
+      Vous aurez accès au portail pendant les treize lunes de Venus Odyssée et pendant trois mois supplémentaires après la fin du parcours.
+
+      À l’issue de ces trois mois, l’accès aux vidéos et aux contenus hébergés sur la plateforme sera fermé.
+
+      Tous les PDF et supports téléchargeables pourront en revanche être téléchargés et conservés à vie. Votre Venus Grimoire, vos notes et l’ensemble des matières téléchargées continueront ainsi à vous accompagner bien après la fermeture du portail.
+  - question: Puis-je transmettre les pratiques apprises pendant Venus Odyssée ?
+    answer: |-
+      Venus Odyssée vous donnera accès à une immense bibliothèque de pratiques, de rituels, de recherches et d’enseignements que vous pourrez intégrer dans votre vie et, lorsque cela est approprié, laisser nourrir votre pratique professionnelle.
+
+      Cependant, recevoir une pratique et recevoir la permission de la transmettre sont deux choses différentes.
+
+      Certaines pratiques pourront être partagées et adaptées dans vos propres espaces. D’autres appartiennent à des traditions, des lignées, des médecines ou des niveaux de transmission qui demandent davantage de temps, de pratique, d’initiation ou une permission explicite. Jana précisera au cours du parcours ce qui peut être utilisé ou transmis et dans quelles conditions.
+
+      Apprendre à reconnaître cette différence fait d’ailleurs partie de l’enseignement : respecter la source, comprendre ce que l’on porte réellement, ne pas transmettre trop vite et savoir attendre lorsqu’une pratique demande encore à être incorporée.
+  - question: Venus Odyssée est-elle une formation professionnelle ?
+    answer: |-
+      Elle peut l’être, mais elle n’a pas besoin de l’être.
+
+      Une femme peut vivre les treize lunes uniquement pour elle-même, sans aucune intention de devenir praticienne ou de transmettre quoi que ce soit.
+
+      Pour celles qui accompagnent déjà d’autres personnes, Venus constitue également un espace considérable d’étude, d’expérience et d’approfondissement : posture, rituel, corps, psyché, énergie, accompagnement, intégration, discernement, traditions et relation au vivant pourront venir nourrir une pratique professionnelle existante.
+
+      Venus Odyssée seule ne donne cependant pas automatiquement une autorisation générale à transmettre l’ensemble de ce qui y est enseigné.
+  - question: Vais-je recevoir une certification à la fin de Venus Odyssée ?
+    answer: |-
+      Venus Odyssée peut ouvrir une voie vers la transmission, mais celle-ci ne repose pas uniquement sur la participation aux treize lunes.
+
+      Pour les femmes déjà praticiennes qui souhaitent poursuivre ce chemin, il sera possible, lorsque cela est juste, de continuer à travailler auprès de Jana et éventuellement de rejoindre progressivement l’équipe vénusienne.
+
+      Ce chemin peut se poursuivre à travers d’autres espaces d’expérience et de formation tels que la Quête de Vision, Venus Rivage, Alchimia, ainsi qu’à travers des temps de pratique et de co-création avec Jana, au Brésil ou dans votre propre centre.
+
+      Un travail écrit sera également demandé afin de témoigner de l’intégration des enseignements et de la manière dont ils viennent rencontrer votre propre pratique.
+
+      Cette reconnaissance n’est donc ni automatique ni acquise à l’issue des treize lunes. Elle se construit à travers l’expérience, la continuité du travail, la maturité, l’éthique et la relation.
+  - question: Comment fonctionnent les trois cérémonies avec les femmes-médecines invitées ?
+    answer: |-
+      Au cours des treize lunes, trois femmes-médecines invitées entreront dans le Temple pour partager avec le cercle une cérémonie ainsi qu’une partie de leur médecine, de leur expérience et de leur tradition.
+
+      Ces trois rencontres font partie intégrante de Venus Odyssée et sont comprises dans le prix. Les informations concernant chaque invitée, la cérémonie et sa préparation seront transmises au cercle au moment approprié.
+  - question: Existe-t-il un cadre de savoir-vivre au sein du cercle ?
+    answer: |-
+      Oui. Chaque participante s’engage à signer et à respecter les Lunes du Savoir-Vivre & du Savoir-Être, qui posent les bases de la vie commune pendant les treize lunes.
+
+      Nous allons partager des espaces intimes, des cérémonies, des histoires personnelles et parfois des moments de grande vulnérabilité. La confidentialité, le respect des limites, la responsabilité personnelle, la ponctualité, la qualité des échanges, la manière de communiquer et le soin apporté à l’espace commun font partie intégrante de l’engagement.
+
+      Le désaccord, les résistances ou les moments difficiles ont évidemment leur place dans un chemin de cette durée. Ils peuvent être nommés, travaillés et traversés. En revanche, les comportements qui portent atteinte de manière grave ou répétée à la sécurité, à la confidentialité, au respect ou à l’intégrité du cercle ne pourront pas être maintenus.
+
+      Si les bases du savoir-vivre et du savoir-être ensemble ne sont pas respectées malgré les échanges et les limites posées, Jana se réserve la possibilité de demander à une participante de quitter Venus Odyssée.
+  - question: Comment fonctionne le paiement en trois fois ?
+    answer: |-
+      Le règlement peut être effectué comptant ou en trois versements maximum.
+
+      Le premier versement confirme votre inscription, réserve votre place et fixe le tarif correspondant à la période durant laquelle vous vous êtes inscrite. Les échéances suivantes sont organisées en fonction de la date d’inscription et le troisième et dernier versement devra être effectué au plus tard le 5 mars 2027.
+
+      Le tarif du paiement fractionné comprend un léger supplément lié aux frais de gestion et de comptabilité de l’échelonnement.
+  - question: Que se passe-t-il si j’annule ma participation ?
+    answer: |-
+      Une annulation avec possibilité de remboursement peut être demandée jusqu’à un mois avant le commencement de Venus Odyssée.
+
+      À partir du 28 janvier 2027, aucun remboursement ne sera possible. Une fois Venus Odyssée commencée, l’arrêt volontaire du parcours ne donne pas non plus droit à un remboursement.
+
+      Pour un paiement en plusieurs fois, l’inscription engage sur l’intégralité du montant du parcours, et non uniquement sur les versements déjà effectués.
+
+      Les conditions détaillées d’annulation et d’inscription seront reprises dans les conditions acceptées au moment de l’inscription.
+  - question: Venus Rivage au Brésil est-elle comprise dans le prix ?
+    answer: |-
+      Non. Venus Rivage — Le Rivage des Origines est une immersion et formation en présentiel de 28 jours à Piracanga, en Bahia, proposée après Venus Odyssée aux femmes qui souhaitent poursuivre et approfondir le travail.
+
+      Elle est entièrement optionnelle et fait l’objet d’une inscription, d’un processus de discernement et d’un tarif séparés. Seulement 12 femmes pourront rejoindre cette immersion.
+  - question: Dois-je participer à Venus Rivage pour terminer Venus Odyssée ?
+    answer: |-
+      Non. Venus Odyssée constitue un parcours complet en elle-même.
+
+      Venus Rivage est une possibilité d’aller beaucoup plus loin dans l’expérience en poursuivant les treize lunes par une immersion totale en présentiel au Brésil.
+  - question: Je ressens un appel très fort mais ma situation financière ne me permet réellement pas de rejoindre Venus. Puis-je vous contacter ?
+    answer: |-
+      Oui. Jana souhaite conserver quelques possibilités exceptionnelles pour des femmes profondément motivées dont la réalité financière rendrait autrement la participation impossible.
+
+      Ces possibilités sont très limitées et étudiées individuellement. Si vous êtes réellement dans cette situation, vous pouvez contacter Jana en privé avec une courte lettre d’intention expliquant ce qui vous appelle dans Venus Odyssée, pourquoi vous souhaitez rejoindre cette édition et quelle participation serait honnêtement possible pour vous.
+
+      Chaque demande sera considérée individuellement, sans garantie qu’une adaptation puisse être proposée.
+  background: blanc
+- type: text
+  title: Avant de prendre la mer
+  body: |-
+    Peut-être sommes-nous nombreuses à porter en nous la mémoire confuse de quelque chose que nous n’avons jamais tout à fait appris et que pourtant notre corps reconnaît ; une manière plus ancienne d’écouter, d’habiter la matière, d’aimer, de prier, de créer, de nous relier aux autres femmes, aux plantes, aux éléments, au visible comme à l’invisible, et de laisser la connaissance devenir suffisamment intime pour qu’elle transforme notre manière d’être au monde.
+
+    C’est vers cette mémoire que j’ai envie de naviguer avec vous.
+
+    Non pour retourner vers un passé idéalisé, mais pour recueillir ce qui, à travers les siècles, les terres, les lignées, les sciences, les traditions, les temples, les corps et les expériences humaines, peut encore nous rendre plus conscientes, plus libres, plus vivantes et plus capables d’aimer.
+
+    Je rêve de cette Odyssée comme d’un grand laboratoire du vivant, d’un espace suffisamment vaste pour y apporter nos certitudes et nos contradictions, nos prières et nos colères, notre intelligence, nos blessures, notre sensualité, nos résistances, notre désir de comprendre, nos mémoires, nos questions sans réponse, nos corps tels qu’ils sont aujourd’hui et tout ce qui, en nous, demande encore à grandir.
+
+    Nous aurons treize lunes.
+
+    Treize lunes pour chercher profondément, étudier sérieusement, pratiquer avec dévotion, rire beaucoup, traverser ce qui demandera à l’être, nous laisser enseigner par nos corps autant que par les textes, par nos résistances autant que par nos ouvertures, par les autres femmes, les plantes, les éléments, les maîtres rencontrés sur le chemin, le silence, la beauté, l’invisible et cette intelligence mystérieuse qui parfois nous précède de très loin.
+
+    Et peut-être qu’au terme du voyage, chacune aura découvert quelque chose de différent.
+
+    Une vérité qu’elle ne pourra plus oublier.
+    Une liberté qu’elle ne voudra plus abandonner.
+    Une manière nouvelle d’habiter son corps, ses relations, sa puissance, sa tendresse, sa spiritualité, son œuvre ou simplement sa vie.
+
+    Alors nous aurons fait ce pour quoi les grandes traversées existent depuis toujours : quitter un rivage avec ce que nous croyions savoir, consentir à l’immensité de ce que nous ignorons encore, et revenir avec davantage de monde à l’intérieur de nous.
+
+    Le 28 février 2027, nous prendrons la mer.
+
+    Je serai profondément heureuse d’y retrouver celles avec qui cette Odyssée doit s’écrire.
+  background: clair
+  align: centre
+  button_label: Je prends la mer
+  button_url: '#rejoindre'
+- type: quotes
+  items:
+  - text: « Un cercle de femmes peut être la force la plus puissante connue de l'humanité. Si tu en as un, chéris-le. Si tu en as besoin, cherche-le. Si tu en trouves un, pour l'amour de tous, bénis-le. Plonges-y. Tiens bon. Élève-le. Mets-toi à nu. Laisse-les te voir. Laisse-les te tenir. Laisse tomber tes larmes réticentes. Laisse-toi t'élever férocement et t'aimer tendrement. Tu seras transformée. Les tissus mêmes de ton être en seront modifiés. Si tu le permets. S'il te plaît, permets-le. »
+    author: Jeanette LeBlanc
+  - text: « Les cercles de femmes qui nous entourent tissent des réseaux d’amour invisibles qui nous portent lorsque nous sommes faibles et chantent avec nous lorsque nous sommes fortes. »
+    author: Susan Ariel Rainbow Kennedy
+  - text: « Nous sommes toutes les choses, chères femmes. Nous sommes tellement de choses. Nous sommes de grandes larmes et de grands rêves. Nous sommes puissantes. Nous sommes les gardiennes des écrits sacrés de la femme. Nous sommes des guérisseuses naturelles et des alchimistes créatives du Divin. Nous sommes capables de nous guérir et guérir tous ceux que nous approchons. »
+    author: Carrie-Anne Moss
+  - text: « Les portes vers le monde du Soi sauvage sont peu nombreuses mais précieuses. Une cicatrice profonde est une porte. Une très vieille histoire est une porte. Aimer le ciel et l’eau au point de presque ne pouvoir le supporter est une porte. Désirer une vie plus profonde, une vie pleine, une vie saine, est une porte. »
+    author: Clarissa Pinkola Estés, Women Who Run With the Wolves
+  - text: « Être nous-mêmes nous exile de beaucoup d’autres ; nous conformer à ce que les autres attendent nous exile de nous-mêmes. »
+    author: Clarissa Pinkola Estés
+  - text: « Lorsqu’une femme dit la vérité, elle crée autour d’elle la possibilité de davantage de vérité. »
+    author: Adrienne Rich
+  - text: « L’âme est comme un château tout entier fait de diamant ou de cristal très clair, dans lequel il y a de nombreuses demeures. »
+    author: Thérèse d’Ávila, Le Château intérieur
+  - text: « Où, dans mon corps, est l’intégrité qui me permet de parler depuis cet endroit ? »
+    author: Marion Woodman
+  - text: « Il y a tant de choses en moi au-delà de ce que je connais, tant de choses toujours silencieuses. »
+    author: Clarice Lispector, Perto do coração selvagem
+  background: sable
+- type: contact
+  title: Contactez-moi
+  text: Pour toute question, écrivez-moi via ce formulaire, je vous répondrai dans les meilleurs délais.
 ---

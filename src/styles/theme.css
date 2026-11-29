@@ -1,0 +1,104 @@
+/* ================================================================
+   THÈME DU SITE — Life & Rituals
+   Tout le style du site vient de ce fichier.
+   Pour changer une couleur ou une police partout : modifiez la
+   variable correspondante ci-dessous, et seulement elle.
+   ================================================================ */
+
+:root {
+  /* Couleurs */
+  --c-prune: #744b5d;        /* couleur principale : titres, boutons, en-tête */
+  --c-prune-fonce: #4f3140;  /* sections sombres, pied de page */
+  --c-encre: #3e2a33;        /* texte courant */
+  --c-creme: #f1ebe2;        /* fond général */
+  --c-blanc: #fbf8f3;        /* fond des sections « blanc » */
+  --c-sable: #e4d8c2;        /* fond des sections « sable » */
+  --c-or: #b99a5b;           /* petites lignes, numéros, détails */
+
+  /* Polices */
+  --f-titre: 'Cormorant Garamond', 'Times New Roman', serif;
+  --f-texte: 'Assistant', 'Helvetica Neue', Arial, sans-serif;
+
+  /* Tailles */
+  --t-texte: 18px;
+  --t-h1: clamp(52px, 8vw, 96px);
+  --t-h2: clamp(34px, 4.5vw, 50px);
+  --t-h3: 28px;
+  --t-petit: 14px;
+
+  /* Espacements */
+  --largeur-max: 1140px;
+  --largeur-texte: 720px;
+  --marge-section: clamp(56px, 8vw, 96px);
+  --marge-cote: max(20px, env(safe-area-inset-left, 0px));
+
+  /* Boutons */
+  --bouton-rayon: 0;
+  --bouton-padding: 13px 28px;
+}
+
+/* ---------- Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--c-creme); color: var(--c-encre); font-family: var(--f-texte); font-size: var(--t-texte); line-height: 1.7; font-weight: 300; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; }
+strong { font-weight: 600; }
+h1, h2, h3 { font-family: var(--f-titre); font-weight: 400; color: var(--c-prune); line-height: 1.15; margin: 0; text-wrap: balance; }
+h1 { font-size: var(--t-h1); font-weight: 300; }
+h2 { font-size: var(--t-h2); margin-bottom: 20px; }
+h3 { font-size: var(--t-h3); }
+p { margin: 0 0 1em; }
+:focus-visible { outline: 2px solid var(--c-or); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+
+/* ---------- Mise en page ---------- */
+.conteneur { max-width: var(--largeur-max); margin: 0 auto; padding-inline: var(--marge-cote); }
+.etroit { max-width: var(--largeur-texte); margin: 0 auto; padding-inline: var(--marge-cote); }
+.section { padding-block: var(--marge-section); }
+.centre { text-align: center; }
+
+/* Fonds de section, au choix dans l'éditeur */
+.fond-clair { background: var(--c-creme); }
+.fond-blanc { background: var(--c-blanc); }
+.fond-sable { background: var(--c-sable); }
+.fond-prune { background: var(--c-prune-fonce); color: var(--c-sable); }
+.fond-prune h1, .fond-prune h2, .fond-prune h3 { color: var(--c-creme); }
+
+/* ---------- Petits éléments ---------- */
+.surtitre { text-transform: uppercase; letter-spacing: .18em; font-size: 13px; color: var(--c-or); font-weight: 600; margin: 0 0 12px; }
+.sous-titre { font-family: var(--f-titre); font-style: italic; font-size: 24px; color: var(--c-prune-fonce); margin: -6px 0 20px; }
+.fond-prune .sous-titre { color: var(--c-sable); }
+.lettrine > p:first-child::first-letter { font-family: var(--f-titre); font-size: 3.4em; float: left; line-height: .8; padding: 6px 8px 0 0; color: var(--c-prune); }
+
+/* ---------- Boutons ---------- */
+.bouton { display: inline-block; background: var(--c-prune); color: var(--c-creme); padding: var(--bouton-padding); border-radius: var(--bouton-rayon); border: 1px solid var(--c-prune); text-decoration: none; letter-spacing: .06em; font-size: 15px; font-weight: 400; cursor: pointer; font-family: var(--f-texte); transition: background .2s, color .2s; }
+.bouton:hover { background: var(--c-prune-fonce); }
+.bouton.contour { background: transparent; color: var(--c-prune); }
+.bouton.contour:hover { background: var(--c-sable); }
+.fond-prune .bouton { background: var(--c-sable); color: var(--c-prune-fonce); border-color: var(--c-sable); }
+.boutons { display: flex; flex-wrap: wrap; gap: 14px; }
+
+/* ---------- En-tête et pied de page ---------- */
+.entete { background: var(--c-prune); color: var(--c-creme); position: sticky; top: 0; z-index: 20; }
+.entete .conteneur { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 8px; }
+.entete .logo img { width: 150px; }
+.menu { display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: 15px; letter-spacing: .04em; }
+.menu a { text-decoration: none; padding-block: 4px; border-bottom: 1px solid transparent; }
+.menu a:hover, .menu a[aria-current="page"] { border-bottom-color: var(--c-or); }
+.pied { background: var(--c-prune-fonce); color: var(--c-sable); padding-block: 44px; text-align: center; font-size: 15px; }
+.pied .reseaux { display: flex; gap: 24px; justify-content: center; margin-bottom: 14px; }
+.pied p { margin: 0; opacity: .8; }
+
+/* ---------- Formulaires ---------- */
+.champ { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; text-align: left; }
+.champ label { font-size: var(--t-petit); letter-spacing: .08em; text-transform: uppercase; font-weight: 600; color: var(--c-prune); }
+.champ input, .champ textarea { font: inherit; font-size: 17px; padding: 12px 14px; border: 1px solid var(--c-sable); background: #fff; color: var(--c-encre); border-radius: 0; }
+.champ textarea { min-height: 160px; resize: vertical; }
+.cache { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+@media (max-width: 820px) {
+  :root { --t-texte: 17px; }
+  .entete .logo img { width: 120px; }
+}

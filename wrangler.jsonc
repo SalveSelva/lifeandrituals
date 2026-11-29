@@ -1,9 +1,18 @@
-// Hébergement Cloudflare : le site construit (dossier dist) est servi tel quel.
+// Hébergement Cloudflare : sert le dossier dist/ et passe /api/* au petit serveur worker/index.js.
 {
   "name": "lifeandrituals",
+  "main": "worker/index.js",
   "compatibility_date": "2025-11-01",
   "assets": {
     "directory": "./dist",
-    "not_found_handling": "404-page"
-  }
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*"]
+  },
+  "workers_dev": true,
+  "preview_urls": true
+  // Quand le domaine sera chez Cloudflare avec Email Routing activé, ajouter :
+  // "send_email": [{ "name": "MAILER" }],
+  // "vars": { "CONTACT_FROM": "site@lifeandrituals.com" }
+  // et le secret CONTACT_TO (adresse de réception) dans Cloudflare → Settings → Variables.
 }

@@ -1,0 +1,32 @@
+---
+import { md } from '../../lib/md';
+const { b } = Astro.props;
+---
+<section id={b.anchor || undefined} class:list={['section', `fond-${b.background ?? 'clair'}`]}>
+  <div class="conteneur">
+    {b.eyebrow && <p class="surtitre centre">{b.eyebrow}</p>}
+    {b.title && <h2 class="centre">{b.title}</h2>}
+    {b.intro && <div class="intro" set:html={md(b.intro)} />}
+    {b.image && <img class="illus" src={b.image} alt="" loading="lazy" />}
+    <ol class:list={['grille', b.numbered && 'numerotee']}>
+      {b.items?.map((x: any) => (
+        <li>
+          <h3>{x.title}</h3>
+          {x.keywords && <p class="mots">{x.keywords}</p>}
+          <div set:html={md(x.text)} />
+        </li>
+      ))}
+    </ol>
+    {b.outro && <div class="intro outro" set:html={md(b.outro)} />}
+  </div>
+</section>
+<style>
+  .intro { max-width: var(--largeur-texte); margin: 0 auto; }
+  .outro { margin-top: 48px; }
+  .illus { max-width: 420px; margin: 32px auto 0; }
+  .grille { list-style: none; counter-reset: n; padding: 0; margin: 48px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 40px 48px; }
+  .grille li { counter-increment: n; border-top: 1px solid color-mix(in srgb, var(--c-or) 45%, transparent); padding-top: 18px; }
+  .numerotee li::before { content: counter(n); display: block; font-family: var(--f-titre); font-size: 52px; color: var(--c-or); line-height: 1; margin-bottom: 8px; }
+  h3 { margin-bottom: 6px; }
+  .mots { font-size: var(--t-petit); letter-spacing: .1em; text-transform: uppercase; color: var(--c-or); margin-bottom: 10px; }
+</style>

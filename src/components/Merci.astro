@@ -1,0 +1,31 @@
+---
+// Page de remerciement après paiement.
+// - Sans ?session_id=… (ajouté par Stripe) : retour immédiat à l'accueil.
+// - Avec : envoie l'événement de conversion à Google Tag Manager (une seule fois par paiement).
+const { d } = Astro.props;
+const cfg = { ev: d.tracking_event, value: d.value, currency: d.currency, item: d.event ?? '' };
+---
+<script is:inline define:vars={{ cfg }}>
+  (function () {
+    var sid = new URLSearchParams(location.search).get('session_id');
+    if (!sid) { location.replace('/'); return; }
+    var key = 'conv_' + sid, seen = false;
+    try { seen = !!localStorage.getItem(key); localStorage.setItem(key, '1'); } catch (e) {}
+    if (seen) return;
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: cfg.ev, transaction_id: sid, value: cfg.value, currency: cfg.currency, item_name: cfg.item });
+  })();
+</script>
+<section class="merci section fond-sable centre">
+  <div class="etroit">
+    {d.image && <img src={d.image} alt="" />}
+    <h1>{d.title}</h1>
+    {d.details && <p class="surtitre">{d.details}</p>}
+    {d.message && <p>{d.message}</p>}
+    <p><a class="bouton contour" href="/">Retour à l'accueil</a></p>
+  </div>
+</section>
+<style>
+  img { width: 180px; height: 180px; object-fit: cover; border-radius: 50%; margin: 0 auto 28px; }
+  h1 { font-size: clamp(40px, 6vw, 64px); margin-bottom: 16px; }
+</style>

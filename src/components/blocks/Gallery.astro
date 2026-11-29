@@ -1,0 +1,9 @@
+---
+// Bande de photos qui défile horizontalement (comme le carrousel de l'ancien site).
+const { b } = Astro.props;
+---
+<div class="galerie" tabindex="0" aria-label="Galerie de photos">{b.images?.map((src: string) => <img src={src} alt="" loading="lazy" />)}</div>
+<style>
+  .galerie { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin; }
+  .galerie img { flex: 0 0 auto; width: clamp(200px, 24vw, 340px); aspect-ratio: 3 / 4; object-fit: cover; scroll-snap-align: start; }
+</style>

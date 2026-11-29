@@ -1,30 +1,58 @@
-# Life And Rituals : pilote du nouveau site
+# Life & Rituals — site lifeandrituals.com
 
-Site en code (Astro), hébergé gratuitement (Cloudflare Pages ou Netlify), modifiable :
-- par Laurent, dans l'éditeur visuel **Pages CMS** (app.pagescms.org), connecté avec un compte GitHub ;
-- par Claude, directement dans les fichiers.
+Site en code (Astro) hébergé gratuitement sur Cloudflare, modifiable :
+- par vous, dans l'éditeur **Pages CMS** (app.pagescms.org) ;
+- par Claude, directement dans ces fichiers.
 
-## Où sont les choses
-| Ce que vous voulez changer | Où |
-|---|---|
-| Dates, titre, bouton d'inscription d'un événement | Pages CMS → Événements → l'événement (ou `src/content/events/*.md`) |
-| Textes des sections d'un événement | même fiche, sections plus bas |
-| Logo, réseaux sociaux, email, widget Instagram, lien « Se connecter » | Pages CMS → Réglages du site (`src/data/site.json`) |
-| Images | Pages CMS → Médias (`public/images/`) |
+À chaque enregistrement, Cloudflare reconstruit et remet le site en ligne en 1 à 2 minutes.
 
-La ligne « Du … au … » se calcule toute seule à partir des dates. Un événement disparaît de la liste `/events` après sa date de fin. Décocher « Visible sur le site » le masque immédiatement.
+## Structure du site
+| Page | Adresse | Fichier |
+|---|---|---|
+| Accueil | `/` | `src/content/pages/accueil.md` |
+| Événements (liste automatique) | `/events` | — |
+| Une page par événement | `/events/<nom>` | `src/content/events/<nom>.md` |
+| Jana Yana | `/jana-yana` | `src/content/pages/jana-yana.md` |
+| Contact | `/contact` | `src/content/pages/contact.md` |
+| Pages « Merci » (cachées) | `/events/<nom>-merci` | `src/content/merci/<nom>-merci.md` |
 
-## Pour aller en ligne (à faire par Laurent, aucun compte n'a été créé)
-1. Créer un compte GitHub (avec info@cosmoswave.be si c'est le compte partagé) et un dépôt pour ce site.
-2. Créer un compte Cloudflare Pages ou Netlify, le relier au dépôt (build : `npm run build`, dossier : `dist`).
-3. Se connecter sur app.pagescms.org avec GitHub et ouvrir le dépôt.
-4. Quand tout est validé : pointer le domaine lifeandrituals.com vers le nouveau site.
+Les anciennes adresses Wix (`/accueil`, `/reservations`, `/blog`, `/post/…`) renvoient vers l'accueil (`public/_redirects`).
 
-## À reprendre avant la mise en ligne
-- Images : celles du pilote sont en basse résolution (copiées depuis la page Wix). Remplacer par les originaux.
-- Bouton d'inscription : pointe encore vers `/events/venus-rising` comme sur Wix. Mettre le lien Stripe si besoin.
-- Email de contact et lien d'espace membre à remplir dans les réglages.
-- Widget Instagram : créer un widget Behold (gratuit) et coller son identifiant dans les réglages.
+## Les blocs
+Chaque page est une suite de blocs que l'on ajoute, retire ou déplace dans l'éditeur :
+en-tête, bandeau de mots-clés, texte (avec image), liste, grille de rubriques, cartes avec photo,
+galerie, chiffres clés, témoignages, biographie, personnes, tarifs, calendrier, questions fréquentes,
+citations, liste des événements, Instagram, formulaire de contact.
+
+La biographie de Jana s'écrit une seule fois (« Biographie de Jana ») et apparaît partout où le bloc est placé.
+
+## Le thème
+Tout le style est dans **`src/styles/theme.css`** : couleurs, polices, tailles, boutons.
+Changer une variable en haut du fichier change tout le site.
+
+## Pages « Merci » et suivi publicitaire
+- Jamais dans le menu, la liste des événements ni le plan du site, et marquées « ne pas indexer » pour Google.
+- Elles ne s'affichent que si l'adresse contient `?session_id=…`, ce que Stripe ajoute après un paiement.
+  Sinon, retour immédiat à l'accueil, sans rien envoyer au suivi.
+- Avec un paiement, elles envoient à Google Tag Manager l'événement `purchase` (réglable),
+  avec le numéro de paiement Stripe, une seule fois par paiement.
+- Dans Stripe, pour chaque lien de paiement : « Après le paiement » → « Rediriger vers votre site » :
+  `https://www.lifeandrituals.com/events/venus-rising-merci?session_id={CHECKOUT_SESSION_ID}`
+- Mettre l'identifiant `GTM-…` dans « Réglages du site ».
+
+## Formulaire de contact
+Le formulaire envoie le message à `/api/contact` (`worker/index.js`), qui l'envoie par email.
+L'adresse de réception n'apparaît ni sur le site ni dans GitHub : c'est un secret Cloudflare.
+Protection anti-robots : champ piège invisible + Cloudflare Turnstile (gratuit).
+
+À configurer dans Cloudflare (Workers & Pages → lifeandrituals → Settings → Variables and Secrets) :
+- `CONTACT_TO` (secret) : l'adresse qui reçoit les messages ;
+- envoi, au choix :
+  - **Cloudflare Email Routing** (gratuit, quand le domaine est chez Cloudflare) : activer Email Routing,
+    vérifier l'adresse de réception, puis décommenter `send_email` et `CONTACT_FROM` dans `wrangler.jsonc` ;
+  - **Resend** (gratuit jusqu'à 3 000 emails/mois) : secret `RESEND_API_KEY`.
+- Turnstile : créer un widget (Cloudflare → Turnstile), mettre la clé de site dans « Réglages du site »
+  et la clé secrète en secret `TURNSTILE_SECRET`.
 
 ## Commandes
 ```

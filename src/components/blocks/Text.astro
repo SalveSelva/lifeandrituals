@@ -1,0 +1,23 @@
+---
+import { md } from '../../lib/md';
+const { b } = Astro.props;
+const withImage = !!b.image;
+---
+<section id={b.anchor || undefined} class:list={['section', `fond-${b.background ?? 'clair'}`, b.align === 'centre' && 'centre']}>
+  <div class:list={[withImage ? 'conteneur avec-image' : 'etroit', b.image_position === 'droite' && 'image-droite']}>
+    {withImage && <img class="illus" src={b.image} alt="" loading="lazy" />}
+    <div class="contenu">
+      {b.eyebrow && <p class="surtitre">{b.eyebrow}</p>}
+      {b.title && <h2>{b.title}</h2>}
+      {b.subtitle && <p class="sous-titre">{b.subtitle}</p>}
+      <div class:list={[b.lettrine && 'lettrine']} set:html={md(b.body)} />
+      {b.button_label && b.button_url && <p><a class="bouton" href={b.button_url}>{b.button_label}</a></p>}
+    </div>
+  </div>
+</section>
+<style>
+  .avec-image { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 6vw, 72px); align-items: start; }
+  .image-droite .illus { order: 2; }
+  .illus { width: 100%; position: sticky; top: 100px; }
+  @media (max-width: 820px) { .avec-image { grid-template-columns: 1fr; } .illus { position: static; max-height: 70vh; object-fit: cover; } .image-droite .illus { order: 0; } }
+</style>

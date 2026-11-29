@@ -1,0 +1,41 @@
+---
+// Formulaire de contact. Le message part vers /api/contact (worker/index.js),
+// qui l'envoie par email. L'adresse de réception n'apparaît jamais sur le site.
+import site from '../data/site.json';
+const key = site.turnstile_site_key;
+---
+<form class="contact" data-contact>
+  <div class="champ"><label for="c-nom">Votre nom</label><input id="c-nom" name="name" required maxlength="120" autocomplete="name" /></div>
+  <div class="champ"><label for="c-email">Votre email</label><input id="c-email" name="email" type="email" required maxlength="200" autocomplete="email" /></div>
+  <div class="champ"><label for="c-message">Votre message</label><textarea id="c-message" name="message" required maxlength="5000"></textarea></div>
+  <div class="cache" aria-hidden="true"><label for="c-site">Ne pas remplir</label><input id="c-site" name="website" tabindex="-1" autocomplete="off" /></div>
+  {key && <div class="cf-turnstile" data-sitekey={key} data-language="fr"></div>}
+  <button class="bouton" type="submit">Envoyer</button>
+  <p class="etat" role="status" aria-live="polite"></p>
+</form>
+{key && <script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>}
+<script>
+  document.querySelectorAll<HTMLFormElement>('form[data-contact]').forEach((form) => {
+    const etat = form.querySelector('.etat') as HTMLElement;
+    form.addEventListener('submit', async (ev) => {
+      ev.preventDefault();
+      const btn = form.querySelector('button') as HTMLButtonElement;
+      btn.disabled = true;
+      etat.textContent = 'Envoi en cours…';
+      const data = Object.fromEntries(new FormData(form));
+      try {
+        const r = await fetch('/api/contact', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(data) });
+        const j = await r.json().catch(() => ({}));
+        if (r.ok) { form.reset(); etat.textContent = 'Merci, votre message est bien parti. Nous vous répondrons dans les meilleurs délais.'; }
+        else etat.textContent = j.error || "Le message n'a pas pu être envoyé. Réessayez dans un instant.";
+      } catch { etat.textContent = "Le message n'a pas pu être envoyé. Vérifiez votre connexion et réessayez."; }
+      btn.disabled = false;
+      (window as any).turnstile?.reset?.();
+    });
+  });
+</script>
+<style>
+  .contact { max-width: 560px; margin-top: 24px; }
+  .cf-turnstile { margin-bottom: 16px; }
+  .etat { margin-top: 14px; min-height: 1.5em; }
+</style>
