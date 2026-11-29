@@ -62,6 +62,18 @@ sections:
     image_position: gauche
     lettrine: false
     background: clair
+  - type: quotes
+    title: Quote Un cercle de femmes
+    items:
+      - text: « Un cercle de femmes peut être la force la plus puissante connue de
+          l'humanité. Si tu en as un, chéris-le. Si tu en as besoin, cherche-le.
+          Si tu en trouves un, pour l'amour de tous, bénis-le. Plonges-y. Tiens
+          bon. Élève-le. Mets-toi à nu. Laisse-les te voir. Laisse-les te tenir.
+          Laisse tomber tes larmes réticentes. Laisse-toi t'élever férocement et
+          t'aimer tendrement. Tu seras transformée. Les tissus mêmes de ton être
+          en seront modifiés. Si tu le permets. S'il te plaît, permets-le. »
+        author: Jeanette LeBlanc
+    background: clair
   - type: text
     title: Une vie d’études et de manifestations du grand mystère
     body: >-
@@ -97,6 +109,14 @@ sections:
       - /images/bd523f79.webp
       - /images/697a6198.webp
       - /images/0c80d420.webp
+  - type: quotes
+    title: Quote Les cercles
+    items:
+      - text: « Les cercles de femmes qui nous entourent tissent des réseaux d’amour
+          invisibles qui nous portent lorsque nous sommes faibles et chantent
+          avec nous lorsque nous sommes fortes. »
+        author: Susan Ariel Rainbow Kennedy
+    background: clair
   - type: text
     eyebrow: Une formation de treize lunes
     title: Au rythme des lunes, des cycles et des métamorphoses
@@ -136,6 +156,17 @@ sections:
       - Matrice de beauté fonctionnelle et structurante
     button_label: Je prends la mer avec vous
     button_url: "#rejoindre"
+    background: clair
+  - type: quotes
+    title: Quote Nous sommes toutes les choses
+    items:
+      - text: « Nous sommes toutes les choses, chères femmes. Nous sommes tellement de
+          choses. Nous sommes de grandes larmes et de grands rêves. Nous sommes
+          puissantes. Nous sommes les gardiennes des écrits sacrés de la femme.
+          Nous sommes des guérisseuses naturelles et des alchimistes créatives
+          du Divin. Nous sommes capables de nous guérir et guérir tous ceux que
+          nous approchons. »
+        author: Carrie-Anne Moss
     background: clair
   - type: list
     eyebrow: Les médecines transmises
@@ -203,6 +234,16 @@ sections:
       - Les arts de la présence, du soin, de la transmission et de
         l’accompagnement initiatique
     background: sable
+  - type: quotes
+    title: Quote Les portes vers le monde
+    items:
+      - text: « Les portes vers le monde du Soi sauvage sont peu nombreuses mais
+          précieuses. Une cicatrice profonde est une porte. Une très vieille
+          histoire est une porte. Aimer le ciel et l’eau au point de presque ne
+          pouvoir le supporter est une porte. Désirer une vie plus profonde, une
+          vie pleine, une vie saine, est une porte. »
+        author: Clarissa Pinkola Estés, Women Who Run With the Wolves
+    background: clair
   - type: list
     anchor: a-qui
     eyebrow: À qui s'adresse cette école
@@ -340,6 +381,13 @@ sections:
       nous pensions immuable et figé.
     lettrine: true
     background: clair
+  - type: quotes
+    title: Quote Etre nous-mêmes
+    items:
+      - text: « Être nous-mêmes nous exile de beaucoup d’autres ; nous conformer à ce
+          que les autres attendent nous exile de nous-mêmes. »
+        author: Clarissa Pinkola Estés
+    background: clair
   - type: gallery
     images:
       - /images/51a8f3b8.webp
@@ -424,6 +472,13 @@ sections:
           d’être seulement une somme d’enseignements pour devenir une manière
           plus vaste d’habiter notre existence.
     background: prune
+  - type: quotes
+    title: Quote Lorsqu’une femme dit la vérité
+    items:
+      - text: « Lorsqu’une femme dit la vérité, elle crée autour d’elle la possibilité
+          de davantage de vérité. »
+        author: Adrienne Rich
+    background: clair
   - type: text
     title: Treize lunes dans le Temple
     body: >-
@@ -463,6 +518,13 @@ sections:
         label: de playlist de chants médecine
     button_label: Je rejoins le cercle
     button_url: "#rejoindre"
+    background: clair
+  - type: quotes
+    title: Quote L'âme est comme un château
+    items:
+      - text: « L’âme est comme un château tout entier fait de diamant ou de cristal
+          très clair, dans lequel il y a de nombreuses demeures. »
+        author: Thérèse d’Ávila, Le Château intérieur
     background: clair
   - type: text
     title: Les Arts de vivre du Temple vénusien
@@ -548,6 +610,13 @@ sections:
           et spiritualité juste.
         author: Jessica B.
     facebook_link_label: Découvrir de nombreux autres témoignages sur notre page Facebook
+  - type: quotes
+    title: Quote Où, dans mon corps
+    items:
+      - text: « Où, dans mon corps, est l’intégrité qui me permet de parler depuis cet
+          endroit ? »
+        author: Marion Woodman
+    background: clair
   - type: bio
     short: false
   - type: text
@@ -1352,44 +1421,8 @@ sections:
     button_url: "#rejoindre"
     background: sable
   - type: quotes
+    title: "Quote Il y a tant de choses en moi "
     items:
-      - text: « Un cercle de femmes peut être la force la plus puissante connue de
-          l'humanité. Si tu en as un, chéris-le. Si tu en as besoin, cherche-le.
-          Si tu en trouves un, pour l'amour de tous, bénis-le. Plonges-y. Tiens
-          bon. Élève-le. Mets-toi à nu. Laisse-les te voir. Laisse-les te tenir.
-          Laisse tomber tes larmes réticentes. Laisse-toi t'élever férocement et
-          t'aimer tendrement. Tu seras transformée. Les tissus mêmes de ton être
-          en seront modifiés. Si tu le permets. S'il te plaît, permets-le. »
-        author: Jeanette LeBlanc
-      - text: « Les cercles de femmes qui nous entourent tissent des réseaux d’amour
-          invisibles qui nous portent lorsque nous sommes faibles et chantent
-          avec nous lorsque nous sommes fortes. »
-        author: Susan Ariel Rainbow Kennedy
-      - text: « Nous sommes toutes les choses, chères femmes. Nous sommes tellement de
-          choses. Nous sommes de grandes larmes et de grands rêves. Nous sommes
-          puissantes. Nous sommes les gardiennes des écrits sacrés de la femme.
-          Nous sommes des guérisseuses naturelles et des alchimistes créatives
-          du Divin. Nous sommes capables de nous guérir et guérir tous ceux que
-          nous approchons. »
-        author: Carrie-Anne Moss
-      - text: « Les portes vers le monde du Soi sauvage sont peu nombreuses mais
-          précieuses. Une cicatrice profonde est une porte. Une très vieille
-          histoire est une porte. Aimer le ciel et l’eau au point de presque ne
-          pouvoir le supporter est une porte. Désirer une vie plus profonde, une
-          vie pleine, une vie saine, est une porte. »
-        author: Clarissa Pinkola Estés, Women Who Run With the Wolves
-      - text: « Être nous-mêmes nous exile de beaucoup d’autres ; nous conformer à ce
-          que les autres attendent nous exile de nous-mêmes. »
-        author: Clarissa Pinkola Estés
-      - text: « Lorsqu’une femme dit la vérité, elle crée autour d’elle la possibilité
-          de davantage de vérité. »
-        author: Adrienne Rich
-      - text: « L’âme est comme un château tout entier fait de diamant ou de cristal
-          très clair, dans lequel il y a de nombreuses demeures. »
-        author: Thérèse d’Ávila, Le Château intérieur
-      - text: « Où, dans mon corps, est l’intégrité qui me permet de parler depuis cet
-          endroit ? »
-        author: Marion Woodman
       - text: « Il y a tant de choses en moi au-delà de ce que je connais, tant de
           choses toujours silencieuses. »
         author: Clarice Lispector, Perto do coração selvagem
