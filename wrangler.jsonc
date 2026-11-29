@@ -1,0 +1,9 @@
+// Hébergement Cloudflare : le site construit (dossier dist) est servi tel quel.
+{
+  "name": "lifeandrituals",
+  "compatibility_date": "2025-11-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+}
