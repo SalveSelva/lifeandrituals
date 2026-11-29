@@ -15,7 +15,7 @@
   // restent uniquement dans Cloudflare → Settings → Variables and Secrets.
   "vars": {
     "META_PIXEL_ID": "1340038148021350",
-    "META_SITE_DOMAIN": "lifeandrituals.com"
+    "META_SITE_DOMAIN": "lifeandrituals"
   }
   // Quand le domaine sera chez Cloudflare avec Email Routing activé, ajouter :
   // "send_email": [{ "name": "MAILER" }],
