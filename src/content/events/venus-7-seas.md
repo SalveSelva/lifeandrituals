@@ -111,16 +111,26 @@ sections:
     background: clair
   - type: list
     eyebrow: Axes de formation
-    title: La formation travaille en profondeur sur
+    title: Les grands territoires de la connaissance vénusienne
     items:
-      - le corps comme outil thérapeutique et lieu de connaissance
-      - la sexualité comme énergie de vie, de création et de réparation
-      - la guérison émotionnelle et transgénérationnelle
-      - la régulation du système nerveux
-      - la posture professionnelle et la présence thérapeutique
-      - les dynamiques relationnelles et de pouvoir
-      - la créativité comme voie d'intégration
-      - la capacité à accompagner sans projeter, sans contrôler, sans s'effacer
+      - Les sagesses ancestrales, les cosmologies sacrées et les traditions
+        initiatiques du féminin
+      - Les sept éléments, les sept centres de conscience et l’architecture
+        énergétique de l’être
+      - Les mystères du corps féminin, la conscience utérine, les cycles et
+        l’intelligence hormonale
+      - Les archétypes, les mémoires ancestrales et les grandes forces qui
+        gouvernent notre psyché
+      - Les médecines de la nature, les arts cérémoniels et le langage des
+        mondes subtils
+      - La voix, le souffle, le mouvement, la vibration et les états de
+        conscience expansés
+      - La puissance érotique et créatrice, l’alchimie des polarités et les
+        mystères de l’union
+      - La maîtrise du corps émotionnel, l’affinement des perceptions, le
+        discernement et la souveraineté intérieure
+      - Les arts de la présence, du soin, de la transmission et de
+        l’accompagnement initiatique
     background: sable
   - type: text
     title: Le Temple vénusien
