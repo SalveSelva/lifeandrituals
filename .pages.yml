@@ -1,0 +1,158 @@
+# Configuration de l'éditeur visuel Pages CMS (https://pagescms.org)
+# Laurent se connecte sur app.pagescms.org avec son compte GitHub
+# et modifie les champs ci-dessous dans des formulaires.
+
+media:
+  input: public/images
+  output: /images
+
+content:
+  - name: events
+    label: Événements
+    type: collection
+    path: src/content/events
+    filename: "{fields.title}.md"
+    view:
+      fields: [title, date_start, date_end, published]
+      primary: title
+      sort: [date_start]
+    fields:
+      # ── L'essentiel ──
+      - { name: title, label: "Titre", type: string, required: true }
+      - { name: title_line2, label: "Titre, 2e ligne (italique)", type: string }
+      - { name: published, label: "Visible sur le site", type: boolean, default: true }
+      - { name: date_start, label: "Date de début", type: date, required: true }
+      - { name: date_end, label: "Date de fin (vide si un seul jour)", type: date }
+      - { name: format, label: "Format (ex. Formation en ligne, Retraite…)", type: string }
+      - { name: duration, label: "Durée (ex. 13 Lunes, 3 jours)", type: string }
+      - { name: cta_label, label: "Texte du bouton d'inscription", type: string }
+      - { name: cta_url, label: "Lien du bouton (paiement Stripe ou page)", type: string }
+      - { name: card_summary, label: "Résumé pour la liste des événements", type: text }
+      # ── En-tête ──
+      - { name: kicker, label: "Surtitre", type: string }
+      - { name: kicker_text, label: "Phrase d'accroche", type: text }
+      - { name: eyebrow, label: "Petite ligne dorée", type: string }
+      - { name: subtitle, label: "Sous-titre", type: string }
+      - { name: hero_image, label: "Image principale", type: image }
+      - { name: tags, label: "Mots-clés du bandeau", type: string, list: true }
+      # ── Sections ──
+      - name: school
+        label: "Section : L'école"
+        type: object
+        fields:
+          - { name: eyebrow, label: "Petite ligne", type: string }
+          - { name: title, label: "Titre", type: string }
+          - { name: body, label: "Texte (ligne vide = nouveau paragraphe)", type: text }
+      - name: corpus
+        label: "Section : Un corpus de vie"
+        type: object
+        fields:
+          - { name: title, label: "Titre", type: string }
+          - { name: body, label: "Texte", type: text }
+      - name: lineage
+        label: "Section : La lignée"
+        type: object
+        fields:
+          - { name: title, label: "Titre", type: string }
+          - { name: subtitle, label: "Sous-titre", type: string }
+          - { name: body, label: "Texte", type: text }
+      - name: axes
+        label: "Section : Axes de formation"
+        type: object
+        fields:
+          - { name: title, label: "Titre", type: string }
+          - { name: intro, label: "Introduction", type: string }
+          - { name: items, label: "Axes", type: string, list: true }
+      - { name: gallery_1, label: "Galerie photos 1", type: image, list: true }
+      - name: temple
+        label: "Section : Le temple"
+        type: object
+        fields:
+          - { name: title, label: "Titre", type: string }
+          - { name: subtitle, label: "Sous-titre", type: string }
+          - { name: body, label: "Texte", type: text }
+      - name: seas
+        label: "Section : Les sept mers"
+        type: object
+        fields:
+          - { name: title, label: "Titre", type: string }
+          - { name: intro, label: "Introduction", type: text }
+          - name: items
+            label: "Mers"
+            type: object
+            list: true
+            fields:
+              - { name: name, label: "Nom", type: string }
+              - { name: keywords, label: "Mots-clés", type: string }
+              - { name: text, label: "Texte", type: text }
+      - { name: gallery_2, label: "Galerie photos 2", type: image, list: true }
+      - name: moons
+        label: "Section : Treize lunes"
+        type: object
+        fields:
+          - { name: title, label: "Titre", type: string }
+          - { name: body, label: "Texte", type: text }
+          - name: stats
+            label: "Chiffres"
+            type: object
+            list: true
+            fields:
+              - { name: value, label: "Chiffre", type: string }
+              - { name: label, label: "Légende", type: string }
+          - { name: cta_label, label: "Texte du bouton", type: string }
+      - name: arts
+        label: "Section : Les arts de vivre"
+        type: object
+        fields:
+          - { name: title, label: "Titre", type: string }
+          - { name: body, label: "Texte", type: text }
+      - name: testimonials
+        label: "Section : Témoignages"
+        type: object
+        fields:
+          - { name: title, label: "Titre", type: string }
+          - { name: intro, label: "Introduction", type: text }
+          - name: items
+            label: "Témoignages"
+            type: object
+            list: true
+            fields:
+              - { name: quote, label: "Citation", type: text }
+              - { name: author, label: "Auteur", type: string }
+          - { name: more_label, label: "Lien vers Facebook (texte)", type: string }
+      - name: bio
+        label: "Section : Biographie"
+        type: object
+        fields:
+          - { name: eyebrow, label: "Petite ligne", type: string }
+          - { name: title, label: "Titre", type: string }
+          - { name: name, label: "Nom", type: string }
+          - { name: role, label: "Rôle", type: string }
+          - { name: image, label: "Portrait", type: image }
+          - { name: body, label: "Texte", type: text }
+      - name: contact
+        label: "Section : Contact"
+        type: object
+        fields:
+          - { name: title, label: "Titre", type: string }
+          - { name: body, label: "Texte", type: text }
+
+  - name: site
+    label: Réglages du site
+    type: file
+    path: src/data/site.json
+    format: json
+    fields:
+      - { name: name, label: "Nom du site", type: string }
+      - { name: logo, label: "Logo", type: image }
+      - { name: contact_email, label: "Email de contact", type: string }
+      - { name: login_url, label: "Lien « Se connecter » (espace membre)", type: string }
+      - name: socials
+        label: "Réseaux sociaux"
+        type: object
+        fields:
+          - { name: facebook, label: "Facebook", type: string }
+          - { name: instagram, label: "Instagram", type: string }
+          - { name: tiktok, label: "TikTok", type: string }
+      - { name: instagram_widget_id, label: "Identifiant du widget Instagram (Behold)", type: string }
+      - { name: footer_text, label: "Texte du pied de page", type: string }

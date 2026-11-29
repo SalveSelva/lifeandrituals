@@ -1,0 +1,22 @@
+---
+// Affiche le fil Instagram via un widget Behold (behold.so).
+// Il suffit de coller l'identifiant du widget dans « Réglages du site ».
+// Tant que le champ est vide, la section ne s'affiche pas.
+import site from '../data/site.json';
+const id = site.instagram_widget_id;
+---
+{id && (
+  <section class="insta">
+    <div class="inner">
+      <p class="eyebrow">Sur Instagram</p>
+      <h2><a href={site.socials.instagram}>@life.and.rituals</a></h2>
+      <behold-widget feed-id={id}></behold-widget>
+      <script is:inline type="module" src="https://w.behold.so/widget.js"></script>
+    </div>
+  </section>
+)}
+<style>
+  .insta { padding-block: 72px; text-align: center; }
+  .insta h2 { margin-bottom: 28px; font-size: 34px; }
+  .insta h2 a { text-decoration: none; }
+</style>
