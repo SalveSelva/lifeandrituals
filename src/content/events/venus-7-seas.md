@@ -274,19 +274,19 @@ sections:
   intro: Venus Odyssée est exactement la même traversée pour toutes. Les différents tarifs récompensent simplement celles qui choisissent de s’engager plus tôt.
   tiers:
   - name: Super early bird
-    price: 1 188 € en un paiement
+    price: 1 098 € en un paiement
     details: |-
       Jusqu’au 6 décembre 2026
-      ou 3 × 414 € · total : 1 242 €
+      ou 3 × 396 € · total : 1 188 €
     button_label: Je prends la mer
     button_url: ''
     promo_code: VEN7_S_EARLY
     until: '2026-12-06'
   - name: Early bird
-    price: 1 449 € en un paiement
+    price: 1 347 € en un paiement
     details: |-
       Du 7 décembre 2026 au 4 janvier 2027
-      ou 3 × 504 € · total : 1 512 €
+      ou 3 × 479 € · total : 1 437 €
     button_label: Je prends la mer
     button_url: ''
     promo_code: VEN7_EARLY
@@ -295,7 +295,7 @@ sections:
     price: 1 899 € en un paiement
     details: |-
       À partir du 5 janvier 2027
-      ou 3 × 660 € · total : 1 980 €
+      ou 3 × 663 € · total : 1 989 €
     button_label: Je prends la mer
     button_url: ''
   notes_title: Paiement en plusieurs fois
