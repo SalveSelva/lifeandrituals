@@ -47,10 +47,12 @@ Protection anti-robots : champ piège invisible + Cloudflare Turnstile (gratuit)
 
 À configurer dans Cloudflare (Workers & Pages → lifeandrituals → Settings → Variables and Secrets) :
 - `CONTACT_TO` (secret) : l'adresse qui reçoit les messages ;
+- `CONTACT_FROM` : l'adresse d'expédition (domaine déjà authentifié chez Brevo) ;
 - envoi, au choix :
-  - **Cloudflare Email Routing** (gratuit, quand le domaine est chez Cloudflare) : activer Email Routing,
-    vérifier l'adresse de réception, puis décommenter `send_email` et `CONTACT_FROM` dans `wrangler.jsonc` ;
-  - **Resend** (gratuit jusqu'à 3 000 emails/mois) : secret `RESEND_API_KEY`.
+  - **Brevo** (recommandé, déjà utilisé) : secret `BREVO_API_KEY` ;
+  - **Resend** (gratuit jusqu'à 3 000 emails/mois) : secret `RESEND_API_KEY` ;
+  - Cloudflare Email Routing : à éviter tant que les emails passent par Google Workspace,
+    car il remplace les MX du domaine.
 - Turnstile : créer un widget (Cloudflare → Turnstile), mettre la clé de site dans « Réglages du site »
   et la clé secrète en secret `TURNSTILE_SECRET`.
 

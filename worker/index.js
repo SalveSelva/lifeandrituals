@@ -5,7 +5,9 @@
 // Deux façons d'envoyer l'email (configurer l'une des deux dans Cloudflare) :
 //  A. Cloudflare Email Routing (gratuit, quand le domaine est chez Cloudflare) :
 //     liaison « send_email » nommée MAILER + variables CONTACT_TO et CONTACT_FROM.
-//  B. Resend (gratuit jusqu'à 3 000 emails/mois) : secret RESEND_API_KEY + CONTACT_TO.
+//  B. Brevo (déjà utilisé, gratuit jusqu'à 300 emails/jour) : secret BREVO_API_KEY + CONTACT_TO + CONTACT_FROM.
+//  C. Resend (gratuit jusqu'à 3 000 emails/mois) : secret RESEND_API_KEY + CONTACT_TO.
+// Attention : l'option A remplace les MX du domaine. Avec Google Workspace, utiliser B ou C.
 // Anti-robots : champ piège invisible + Cloudflare Turnstile si TURNSTILE_SECRET est défini.
 
 import { EmailMessage } from 'cloudflare:email';
@@ -52,6 +54,15 @@ async function sendMail(env, { name, email, message, host }) {
       b64(text).replace(/.{76}/g, '$&\r\n'),
     ].join('\r\n');
     await env.MAILER.send(new EmailMessage(env.CONTACT_FROM, env.CONTACT_TO, raw));
+    return true;
+  }
+  if (env.BREVO_API_KEY && env.CONTACT_TO && env.CONTACT_FROM) {
+    const r = await fetch('https://api.brevo.com/v3/smtp/email', {
+      method: 'POST',
+      headers: { 'api-key': env.BREVO_API_KEY, 'content-type': 'application/json', accept: 'application/json' },
+      body: JSON.stringify({ sender: { name: `Site ${host}`, email: env.CONTACT_FROM }, to: [{ email: env.CONTACT_TO }], replyTo: { email, name }, subject, textContent: text }),
+    });
+    if (!r.ok) throw new Error(`Brevo ${r.status}`);
     return true;
   }
   if (env.RESEND_API_KEY && env.CONTACT_TO) {
