@@ -63,7 +63,7 @@ sections:
     lettrine: false
     background: clair
   - type: text
-    title: Un corpus de vie
+    title: Une vie d’études et de manifestations du grand mystère
     body: >-
       Venus in the Seven Seas est née d'un corpus de vie, de traversées réelles,
       de recherches approfondies et de transmissions reçues sur plusieurs
