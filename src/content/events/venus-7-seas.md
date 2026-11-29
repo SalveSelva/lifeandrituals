@@ -99,7 +99,7 @@ sections:
       - /images/0c80d420.webp
   - type: text
     eyebrow: Une formation de treize lunes
-    title: Le temps long est un choix pédagogique
+    title: Au rythme des lunes, des cycles et des métamorphoses
     body: >-
       La formation se déploie sur treize lunes, un cycle complet respectant les
       rythmes biologiques, émotionnels et neurologiques de l'intégration
