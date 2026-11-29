@@ -1331,7 +1331,7 @@ sections:
       - question: Que se passe-t-il si j’annule ma participation ?
         answer: >-
           Une annulation avec possibilité de remboursement peut être demandée
-          jusqu’à un mois avant le commencement de Venus Odyssée.
+          jusqu’à 2 semaines après 1er paiement.
 
 
           À partir du 28 janvier 2027, aucun remboursement ne sera possible. Une
