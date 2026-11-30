@@ -14,32 +14,93 @@ seo_description: >-
   Un voyage initiatique d'une année entière, rythmé par des cérémonies profondes
   et des rituels qui les intègrent.
 sections:
-  - kicker: Cycle des Mystères du Temple Féminin
+  - hidden: false
+    kicker: Retraite dans la jungle brésilienne
     intro: >-
-      Un voyage initiatique d'une année entière, rythmé par des cérémonies
-      profondes et des rituels qui les intègrent.
-    eyebrow: Arts du Temple · École des Mystères Féminins
-    title: Venus Odyssée
-    title_line2: In The 7 Seas
-    subtitle: "S’expanser, s'élever et s'alchimiser -\_Odyssée initiatique 2027-2028"
+      Un mois de travail intensif pour sortit la femme médecine qui est en nous
+      ...
+    eyebrow: A la rencontre de la Mère
+    title: Venus Rivage
+    title_line2: Immersion totale
+    subtitle: S’expanser, s'élever et s'alchimiser - 2028
     image: /images/Venus Jungle.jpeg
     show_dates: true
     buttons:
-      - label: Je prends la mer avec vous
+      - label: Je rencontre la Mère avec vous
         url: "#rejoindre"
         style: plein
       - label: En savoir plus
-        url: "#ecole"
+        url: "#rivage"
         style: contour
     type: hero
-  - items:
+  - hidden: false
+    items:
       - Féminin
       - Médecine
       - Corps
       - Conscience
       - Transmission
     type: tags
-  - anchor: ecole
+  - hidden: false
+    anchor: rivage
+    eyebrow: Venus Rivage
+    title: Le Rivage des Origines
+    subtitle: 28 jours d’immersion et de formation en présentiel · 12 femmes seulement
+    body: >-
+      Piracanga · Bahia · Brésil · Février 2028
+
+
+      Après les treize lunes de Venus Odyssée, celles qui souhaitent poursuivre
+      l’aventure pourront rejoindre Venus Rivage, vingt-huit jours d’immersion
+      totale au Brésil pour approfondir dans le corps, dans la pratique et dans
+      la relation au vivant une partie des enseignements traversés pendant
+      l’année.
+
+
+      Nous vivrons ensemble au cœur de Piracanga, entre la Forêt Atlantique, la
+      rivière et l’océan, dans un environnement où les journées pourront
+      commencer par le yoga et se poursuivre entre enseignements, cérémonies,
+      médecines, pratiques psycho-corporelles et énergétiques, diètes, bains de
+      plantes, chants, kirtans, silences, créations, intégrations, temps dans la
+      nature et rencontres avec certaines traditions vivantes de Bahia.
+
+
+      Nous travaillerons notamment avec la Rose, le Tabac, le Cacao, la
+      Bobinsana, les plantes et les bains, ainsi qu’avec des médecines
+      visionnaires dans des espaces spécifiquement préparés et accompagnés. Nous
+      irons également à la rencontre de la richesse spirituelle et culturelle de
+      cette terre, notamment à travers des enseignements liés aux Tupinambá, une
+      rencontre avec l’Umbanda, les chants, les rythmes, les traditions
+      populaires et les différentes mémoires qui habitent encore la Bahia.
+
+
+      Les Sept Mers seront reprises autrement, avec plusieurs jours consacrés à
+      chaque portail afin d’aller beaucoup plus loin dans l’incorporation des
+      pratiques, la lecture du corps et du vivant, la création et la tenue d’un
+      espace rituel, l’accompagnement, l’intégration, le discernement et la
+      maturation d’une posture de transmission.
+
+
+      Venus Rivage accueillera 12 femmes seulement. L’entrée se fera sur
+      demande, avec un temps de discernement mutuel, parce qu’un mois de cette
+      intensité demande une réelle disponibilité physique, émotionnelle et
+      intérieure, ainsi qu’une volonté profonde de s’engager dans l’expérience.
+
+
+      L’hébergement en chambre double avec salle de bain privée est prévu sur
+      place. Les repas ne sont pas inclus afin que chacune puisse rester libre
+      de suivre son rythme et ses besoins ; plusieurs restaurants de
+      l’éco-village proposent une alimentation principalement végétale, fraîche
+      et vivante.
+
+
+      Venus Rivage est entièrement optionnelle et fait l’objet d’une inscription
+      et d’un tarif séparés de Venus Odyssée.
+    lettrine: false
+    background: prune
+    type: text
+  - hidden: true
+    anchor: ecole
     eyebrow: Arts du Temple
     title: >-
       L’étude des sagesses anciennes, l’incarnation des connaissances, la
@@ -65,7 +126,8 @@ sections:
     lettrine: false
     background: clair
     type: text
-  - title: Une vie d’études et de manifestations du grand mystère
+  - hidden: true
+    title: Une vie d’études et de manifestations du grand mystère
     body: >-
       Venus in the Seven Seas est née d'un corpus de vie, de traversées réelles,
       de recherches approfondies et de transmissions reçues sur plusieurs
@@ -86,7 +148,8 @@ sections:
     lettrine: false
     background: blanc
     type: text
-  - images:
+  - hidden: false
+    images:
       - /images/27659e93.webp
       - /images/f60ac979.webp
       - /images/0c90c0c5.webp
@@ -100,7 +163,8 @@ sections:
       - /images/697a6198.webp
       - /images/0c80d420.webp
     type: gallery
-  - eyebrow: Une formation de treize lunes
+  - hidden: true
+    eyebrow: Une formation de treize lunes
     title: Au rythme des lunes, des cycles et des métamorphoses
     body: >-
       La formation se déploie sur treize lunes, un cycle complet respectant les
@@ -123,7 +187,8 @@ sections:
     lettrine: false
     background: blanc
     type: text
-  - title: Vénus, un principe d'intelligence du vivant
+  - hidden: true
+    title: Vénus, un principe d'intelligence du vivant
     intro: >-
       La lignée vénusienne est une voie de connaissance du féminin qui traverse
       les cultures, les civilisations et les médecines. Elle reconnaît Vénus
@@ -141,7 +206,8 @@ sections:
     button_url: "#rejoindre"
     background: clair
     type: list
-  - eyebrow: Les médecines transmises
+  - hidden: true
+    eyebrow: Les médecines transmises
     title: Une médecine vénusienne intégrée, archétypale, transversale
     intro: >-
       *« Ce travail ne sépare pas les médecines. Il les relie, les incarne, les
@@ -189,7 +255,8 @@ sections:
       l'accompagnement et de la transmission.
     background: blanc
     type: list
-  - eyebrow: Axes de formation
+  - hidden: true
+    eyebrow: Axes de formation
     title: Les grands territoires de la connaissance vénusienne
     items:
       - >-
@@ -221,7 +288,8 @@ sections:
         l’accompagnement initiatique
     background: sable
     type: list
-  - anchor: a-qui
+  - hidden: true
+    anchor: a-qui
     eyebrow: À qui s'adresse cette école
     title: >-
       Aux femmes habitées par la soif de connaissance et le désir d’incarner les
@@ -245,7 +313,8 @@ sections:
       Former des femmes capables d'honorer le vivant et la lumière.
     background: clair
     type: list
-  - title: Le Temple vénusien
+  - hidden: true
+    title: Le Temple vénusien
     subtitle: 13 lunes · 7 mers · Une année de transmission
     body: >-
       Il est temps de reprendre la mer et de partir à la rencontre de cet
@@ -359,7 +428,8 @@ sections:
     lettrine: true
     background: clair
     type: text
-  - images:
+  - hidden: true
+    images:
       - /images/51a8f3b8.webp
       - /images/4f0aaeec.webp
       - /images/49c4df4b.webp
@@ -375,7 +445,8 @@ sections:
       - /images/65142e6f.webp
       - /images/c66cd1b3.webp
     type: gallery
-  - title: Les sept mers
+  - hidden: true
+    title: Les sept mers
     intro: >-
       Les Sept Mers de la lignée Venusienne suivent une cartographie du corps et
       de la conscience que nous parcourrons pendant treize lunes, depuis les
@@ -452,7 +523,8 @@ sections:
           plus vaste d’habiter notre existence.
     background: prune
     type: items
-  - title: Treize lunes dans le Temple
+  - hidden: true
+    title: Treize lunes dans le Temple
     body: >-
       Venus Odyssée se déroule entièrement en ligne, pendant treize lunes, afin
       de laisser à chaque territoire le temps d’être étudié, pratiqué et intégré
@@ -479,7 +551,8 @@ sections:
     lettrine: false
     background: clair
     type: text
-  - items:
+  - hidden: true
+    items:
       - value: "13"
         label: lunes, un cycle complet
       - value: 77h+
@@ -492,7 +565,8 @@ sections:
     button_url: "#rejoindre"
     background: clair
     type: stats
-  - title: Les Arts de vivre du Temple vénusien
+  - hidden: true
+    title: Les Arts de vivre du Temple vénusien
     body: >-
       Le Temple Vénusien est né il y a plus de 11 ans et n’a jamais cessé de
       grandir depuis. Il s’est construit au fil de mes voyages, de mes
@@ -560,7 +634,8 @@ sections:
     lettrine: true
     background: blanc
     type: text
-  - title: Paroles de Vénusiennes
+  - hidden: true
+    title: Paroles de Vénusiennes
     intro: >-
       Elles sont des centaines à avoir traversé le Temple au fil des années,
       certaines pour quelques jours, d’autres pendant plusieurs lunes,
@@ -578,9 +653,11 @@ sections:
         author: Jessica B.
     facebook_link_label: Découvrir de nombreux autres témoignages sur notre page Facebook
     type: testimonials
-  - short: false
+  - hidden: true
+    short: false
     type: bio
-  - anchor: manifestation
+  - hidden: true
+    anchor: manifestation
     title: De l’étude à la manifestation
     body: >
       Venus Odyssée — In the Seven Seas est le fruit de quinze années consacrées
@@ -606,7 +683,8 @@ sections:
     lettrine: false
     background: clair
     type: text
-  - title: Qui prend la mer ?
+  - hidden: true
+    title: Qui prend la mer ?
     body: >-
       Venus Odyssée rassemble des femmes d’âges, de cultures et de chemins très
       différents. Certaines accompagnent déjà les autres — thérapeutes,
@@ -658,7 +736,8 @@ sections:
     lettrine: false
     background: clair
     type: text
-  - title: Les médecines & les arts de l’Odyssée
+  - hidden: true
+    title: Les médecines & les arts de l’Odyssée
     intro: >-
       Au fil des treize lunes, nous rencontrerons un vaste ensemble de
       médecines, de pratiques, de savoirs et d’arts rituels qui nourrissent
@@ -722,7 +801,8 @@ sections:
       auprès d’autres personnes.
     background: sable
     type: items
-  - anchor: immersion
+  - hidden: true
+    anchor: immersion
     eyebrow: Module optionnel · Immersion au Brésil
     title: Vénus largue les amarres
     subtitle: >-
@@ -776,7 +856,8 @@ sections:
     lettrine: false
     background: prune
     type: text
-  - numbered: false
+  - hidden: true
+    numbered: false
     items:
       - title: Dates
         keywords: 6 février — 4 mars 2028
@@ -805,7 +886,8 @@ sections:
       cérémonies, certaines avec les plantes, d'autres sans.
     background: sable
     type: items
-  - title: Les plantes, des alliées vivantes
+  - hidden: true
+    title: Les plantes, des alliées vivantes
     items:
       - Tabac
       - Rose
@@ -825,7 +907,8 @@ sections:
       initiatiques.
     background: clair
     type: list
-  - title: Chaque journée, rythmée par le corps et la respiration
+  - hidden: true
+    title: Chaque journée, rythmée par le corps et la respiration
     items:
       - Yoga quotidien
       - Chants
@@ -869,7 +952,8 @@ sections:
     button_url: "#rejoindre"
     background: blanc
     type: list
-  - anchor: rejoindre
+  - hidden: true
+    anchor: rejoindre
     eyebrow: Rejoindre Venus Odyssée
     title: Treize lunes au cœur du Temple vénusien
     intro: >-
@@ -906,60 +990,13 @@ sections:
         pratique et d’intégration entre les rencontres.
     background: clair
     type: list
-  - title: Investissement
-    intro: >-
-      Venus Odyssée est exactement la même traversée pour toutes. Les différents
-      tarifs récompensent simplement celles qui choisissent de s’engager plus
-      tôt.
-    tiers:
-      - name: Super early bird
-        price: 1 098 € en un paiement
-        details: |-
-          Jusqu’au 6 décembre 2026
-          ou 3 × 396 € · total : 1 188 €
-        button_label: Je prends la mer
-        from: 2026-11-30
-        until: 2026-12-06
-        highlight: false
-      - name: Early bird
-        price: 1 347 € en un paiement
-        details: |-
-          Du 7 décembre 2026 au 7 février 2027
-          ou 3 × 479 € · total : 1 437 €
-        button_label: Je prends la mer
-        from: 2026-12-07
-        until: 2027-02-07
-        highlight: false
-      - name: Tarif plein
-        price: 1 899 € en un paiement
-        details: |-
-          À partir du 8 février 2027
-          ou 3 × 663 € · total : 1 989 €
-        button_label: Je prends la mer
-        from: 2027-02-08
-        until: 2026-11-30
-        highlight: false
-    notes_title: Paiement en plusieurs fois
-    notes: >-
-      Le paiement peut être échelonné en trois versements maximum. Le premier
-      versement confirme votre inscription, réserve votre place et vous permet
-      de bénéficier du tarif en vigueur au moment de votre engagement.
-
-
-      Les échéances suivantes sont organisées en fonction de la date
-      d’inscription, et le troisième et dernier versement devra être effectué au
-      plus tard le 5 mars 2027, au tout début de l’Odyssée.
-
-
-      Le léger supplément appliqué au paiement en plusieurs fois couvre les
-      frais administratifs et de gestion liés à l’échelonnement.
-
-
-      Début de Venus Odyssée : 28 février 2027
-    button_url: https://buy.stripe.com/aFa9AS5cS3iD2gvgtieIw0h
+  - hidden: false
+    title: Investissement
+    intro: L'offre arrive bientôt ...
     background: blanc
     type: pricing
-  - title: Possibilités exceptionnelles
+  - hidden: true
+    title: Possibilités exceptionnelles
     body: >-
       Je sais aussi que certaines femmes peuvent ressentir un appel immense pour
       cette Odyssée et traverser, au même moment, une réalité financière qui
@@ -984,7 +1021,8 @@ sections:
     button_url: /contact
     background: sable
     type: text
-  - title: Le calendrier de l’Odyssée
+  - hidden: true
+    title: Le calendrier de l’Odyssée
     intro: >-
       Venus Odyssée commence le 28 février 2027 et nous accompagnera jusqu’au 26
       janvier 2028.
@@ -1057,63 +1095,8 @@ sections:
             finale · 20h00 — 22h00
     background: clair
     type: schedule
-  - eyebrow: Venus Rivage
-    title: Le Rivage des Origines
-    subtitle: 28 jours d’immersion et de formation en présentiel · 12 femmes seulement
-    body: >-
-      Piracanga · Bahia · Brésil · Février 2028
-
-
-      Après les treize lunes de Venus Odyssée, celles qui souhaitent poursuivre
-      l’aventure pourront rejoindre Venus Rivage, vingt-huit jours d’immersion
-      totale au Brésil pour approfondir dans le corps, dans la pratique et dans
-      la relation au vivant une partie des enseignements traversés pendant
-      l’année.
-
-
-      Nous vivrons ensemble au cœur de Piracanga, entre la Forêt Atlantique, la
-      rivière et l’océan, dans un environnement où les journées pourront
-      commencer par le yoga et se poursuivre entre enseignements, cérémonies,
-      médecines, pratiques psycho-corporelles et énergétiques, diètes, bains de
-      plantes, chants, kirtans, silences, créations, intégrations, temps dans la
-      nature et rencontres avec certaines traditions vivantes de Bahia.
-
-
-      Nous travaillerons notamment avec la Rose, le Tabac, le Cacao, la
-      Bobinsana, les plantes et les bains, ainsi qu’avec des médecines
-      visionnaires dans des espaces spécifiquement préparés et accompagnés. Nous
-      irons également à la rencontre de la richesse spirituelle et culturelle de
-      cette terre, notamment à travers des enseignements liés aux Tupinambá, une
-      rencontre avec l’Umbanda, les chants, les rythmes, les traditions
-      populaires et les différentes mémoires qui habitent encore la Bahia.
-
-
-      Les Sept Mers seront reprises autrement, avec plusieurs jours consacrés à
-      chaque portail afin d’aller beaucoup plus loin dans l’incorporation des
-      pratiques, la lecture du corps et du vivant, la création et la tenue d’un
-      espace rituel, l’accompagnement, l’intégration, le discernement et la
-      maturation d’une posture de transmission.
-
-
-      Venus Rivage accueillera 12 femmes seulement. L’entrée se fera sur
-      demande, avec un temps de discernement mutuel, parce qu’un mois de cette
-      intensité demande une réelle disponibilité physique, émotionnelle et
-      intérieure, ainsi qu’une volonté profonde de s’engager dans l’expérience.
-
-
-      L’hébergement en chambre double avec salle de bain privée est prévu sur
-      place. Les repas ne sont pas inclus afin que chacune puisse rester libre
-      de suivre son rythme et ses besoins ; plusieurs restaurants de
-      l’éco-village proposent une alimentation principalement végétale, fraîche
-      et vivante.
-
-
-      Venus Rivage est entièrement optionnelle et fait l’objet d’une inscription
-      et d’un tarif séparés de Venus Odyssée.
-    lettrine: false
-    background: prune
-    type: text
-  - title: Questions fréquentes
+  - hidden: true
+    title: Questions fréquentes
     items:
       - question: >-
           À qui s’adresse Venus Odyssée ? Faut-il avoir déjà travaillé avec Jana
@@ -1442,7 +1425,8 @@ sections:
           adaptation puisse être proposée.
     background: blanc
     type: faq
-  - title: Si tu sens que ce temple est le tien
+  - hidden: true
+    title: Si tu sens que ce temple est le tien
     body: Contacte-moi et réserve ta place dans l'Odyssée.
     lettrine: false
     align: centre
@@ -1450,7 +1434,8 @@ sections:
     button_url: "#rejoindre"
     background: sable
     type: text
-  - title: Avant de prendre la mer
+  - hidden: true
+    title: Avant de prendre la mer
     body: >-
       Peut-être sommes-nous nombreuses à porter en nous la mémoire confuse de
       quelque chose que nous n’avons jamais tout à fait appris et que pourtant
@@ -1520,7 +1505,8 @@ sections:
     button_url: "#rejoindre"
     background: clair
     type: text
-  - items:
+  - hidden: true
+    items:
       - text: >-
           « Un cercle de femmes peut être la force la plus puissante connue de
           l'humanité. Si tu en as un, chéris-le. Si tu en as besoin, cherche-le.
@@ -1572,7 +1558,8 @@ sections:
         author: Clarice Lispector, Perto do coração selvagem
     background: sable
     type: quotes
-  - title: Contactez-moi
+  - hidden: false
+    title: Contactez-moi
     text: >-
       Pour toute question, écrivez-moi via ce formulaire, je vous répondrai dans
       les meilleurs délais.
