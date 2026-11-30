@@ -373,7 +373,7 @@ sections:
 
       Chaque mer deviendra ainsi un territoire d’étude autant qu’un territoire
       d’expérience, dans l’incarnation de nos vies quotidiennes, que notre
-      oeuvre de tisserande continue à travailler dans les jours qui suivent,
+      œuvre de tisserande continue à travailler dans les jours qui suivent,
       entrer dans nos relations, nos choix, nos rêves, notre créativité, notre
       manière d’habiter le corps et, certainement, déplacer quelque chose que
       nous pensions immuable et figé.
@@ -398,7 +398,7 @@ sections:
     type: gallery
   - title: Les sept mers
     intro: >-
-      Les Sept Mers de la lignée Venusienne suivent une cartographie du corps et
+      Les Sept Mers de la lignée vénusienne suivent une cartographie du corps et
       de la conscience que nous parcourrons pendant treize lunes, depuis les
       territoires les plus terrestres de notre incarnation jusqu’aux espaces les
       plus subtils de la perception. Autour de chacun de ces grands centres
@@ -406,11 +406,11 @@ sections:
       éléments, des mémoires, des pratiques corporelles et énergétiques, des
       savoirs anciens et contemporains, des rituels et des expériences humaines
       provenant de traditions et de cultures différentes que nous explorerons
-      dans toutes leurs dualité d’ombres et de lumières.
+      dans toute leur dualité d’ombres et de lumières.
 
 
       Nous irons les étudier, les expérimenter et surtout les laisser entrer
-      dans nos chaire et conscience.
+      dans notre chair et notre conscience.
     numbered: true
     items:
       - title: Terre — Muladhara
@@ -464,7 +464,7 @@ sections:
           l’ouverture, à la capacité de voir plus loin sans perdre notre
           ancrage.
       - title: Union — Sahasrara
-        keywords: Mystère · Conscience · Union · Sacré · Elévation
+        keywords: Mystère · Conscience · Union · Sacré · Élévation
         text: >-
           La dernière mer rassemble ce que les précédentes auront ouvert et nous
           conduit vers les territoires du Mystère, de la conscience et de notre
@@ -578,7 +578,7 @@ sections:
       regardions auparavant.
 
 
-      C’est depuis cet éspace que les enseignements et les transmissions du
+      C’est depuis cet espace que les enseignements et les transmissions du
       Temple sont approchés : recevoir les cartes et devenir l’oracle, honorer
       et devenir gardiennes des traditions sans leur demander de penser à notre
       place, éprouver, discerner, contempler, pratiquer, traverser l’expérience
@@ -1429,7 +1429,7 @@ sections:
       - question: Que se passe-t-il si j’annule ma participation ?
         answer: >-
           Une annulation avec possibilité de remboursement peut être demandée
-          jusqu’à 2 semaines après 1er paiement.
+          jusqu’à 2 semaines après le premier paiement.
 
 
           À partir du 28 janvier 2027, aucun remboursement ne sera possible. Une
