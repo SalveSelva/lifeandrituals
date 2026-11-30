@@ -632,7 +632,7 @@ sections:
   - anchor: manifestation
     title: De l’étude à la manifestation
     body: >
-      Venus Odyssée — In the Seven Seas est le fruit de douze années consacrées
+      Venus Odyssée — In the Seven Seas est le fruit de quinze années consacrées
       à l’étude des mystères du féminin, à la pratique et à la transmission des
       Arts du Temple Vénusien. J’y transmets une partie des connaissances que
       mes maîtres, mes initiations et mes propres traversées m’ont permis
