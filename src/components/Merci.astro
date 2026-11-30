@@ -2,6 +2,9 @@
 // Page de remerciement après paiement.
 // - Sans ?session_id=… (ajouté par Stripe) : retour immédiat à l'accueil.
 // - Avec : envoie l'événement de conversion à Google Tag Manager (une seule fois par paiement).
+// - Le lien de redirection Stripe peut préciser le tarif payé :
+//   ?session_id={CHECKOUT_SESSION_ID}&tarif=early-bird&montant=1347
+//   « montant » remplace la valeur par défaut de la page, « tarif » est envoyé comme item_variant.
 const { d } = Astro.props;
 const cfg = { ev: d.tracking_event, value: d.value, currency: d.currency, item: d.event ?? '' };
 ---
@@ -13,7 +16,11 @@ const cfg = { ev: d.tracking_event, value: d.value, currency: d.currency, item: 
     try { seen = !!localStorage.getItem(key); localStorage.setItem(key, '1'); } catch (e) {}
     if (seen) return;
     window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push({ event: cfg.ev, transaction_id: sid, value: cfg.value, currency: cfg.currency, item_name: cfg.item });
+    var q = new URLSearchParams(location.search);
+    var amount = parseFloat((q.get('montant') || '').replace(',', '.'));
+    var data = { event: cfg.ev, transaction_id: sid, value: isNaN(amount) ? cfg.value : amount, currency: cfg.currency, item_name: cfg.item };
+    if (q.get('tarif')) data.item_variant = q.get('tarif');
+    window.dataLayer.push(data);
   })();
 </script>
 <section class="merci section fond-sable centre">

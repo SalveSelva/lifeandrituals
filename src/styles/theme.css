@@ -18,6 +18,7 @@
   /* Polices */
   --f-titre: 'Cormorant Garamond', 'Times New Roman', serif;
   --f-texte: 'Assistant', 'Helvetica Neue', Arial, sans-serif;
+  --f-prix: var(--f-texte);   /* police des prix (chiffres lisibles) */
 
   /* Tailles */
   --t-texte: 18px;
