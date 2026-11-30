@@ -22,7 +22,7 @@ sections:
     title: Venus Odyssée
     title_line2: In The 7 Seas
     subtitle: "S’expanser, s'élever et s'alchimiser -\_Odyssée initiatique 2027-2028"
-    image: /images/31c5dd1b.webp
+    image: /images/Venus Jungle.jpeg
     show_dates: true
     buttons:
       - label: Je prends la mer avec vous
