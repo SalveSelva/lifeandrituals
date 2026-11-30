@@ -48,5 +48,25 @@ const fullTitle = title === 'Accueil' ? site.name : `${title} | ${site.name}`;
       <p>{site.footer_text}</p>
     </div>
   </footer>
+  <script is:inline>
+    // Apparition au défilement (style dans theme.css, section « Apparition au défilement »).
+    (function () {
+      if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      document.documentElement.classList.add('anim');
+      var sel = 'main .section :is(h2, h3, .surtitre, .sous-titre, p, ul, ol, img, figure, article, details, dl, blockquote, .bouton, iframe, form)';
+      var els = [];
+      document.querySelectorAll(sel).forEach(function (e) {
+        if (e.closest('.hero') || e.parentElement.closest('.apparition')) return;
+        els.push(e);
+        e.classList.add('apparition');
+        var i = [].filter.call(e.parentElement.children, function (s) { return s.classList.contains('apparition'); }).indexOf(e);
+        if (e.matches('article, figure, li, img') && i > 0) e.style.setProperty('--delai', Math.min(i, 5) * 0.12 + 's');
+      });
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('visible'); io.unobserve(en.target); } });
+      }, { rootMargin: '0px 0px -8% 0px' });
+      els.forEach(function (e) { io.observe(e); });
+    })();
+  </script>
 </body>
 </html>

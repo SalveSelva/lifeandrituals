@@ -103,3 +103,11 @@ p { margin: 0 0 1em; }
   :root { --t-texte: 17px; }
   .entete .logo img { width: 120px; }
 }
+
+/* ---------- Apparition au défilement ----------
+   Textes et images apparaissent en fondu quand on fait défiler la page.
+   Régler la durée, la distance ou mettre --apparition-distance: 0 pour un simple fondu. */
+:root { --apparition-duree: .9s; --apparition-distance: 28px; }
+.anim .apparition { opacity: 0; transform: translateY(var(--apparition-distance)); transition: opacity var(--apparition-duree) ease-out, transform var(--apparition-duree) ease-out; transition-delay: var(--delai, 0s); }
+.anim .apparition.visible { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .anim .apparition { opacity: 1; transform: none; transition: none; } }
