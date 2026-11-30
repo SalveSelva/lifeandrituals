@@ -947,7 +947,7 @@ sections:
         until: 2026-12-06
         button2_label: Payer un acompte (1/3)
         button2_url: https://buy.stripe.com/7sY28q6gWbP9f3helaeIw0m
-        highlight: false
+        highlight: true
       - name: Early bird
         price: 1 347 € en un paiement
         details: |-
