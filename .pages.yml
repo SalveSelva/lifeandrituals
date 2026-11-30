@@ -25,6 +25,7 @@ components:
       - name: hero
         label: "En-tête avec grande image"
         fields:
+          - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: kicker, label: "Surtitre", type: string }
           - { name: intro, label: "Phrase d'accroche", type: text }
           - { name: eyebrow, label: "Petite ligne dorée", type: string }
@@ -45,10 +46,12 @@ components:
       - name: tags
         label: "Bandeau de mots-clés"
         fields:
+          - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: items, label: "Mots", type: string, list: true }
       - name: text
         label: "Texte (avec image facultative)"
         fields:
+          - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: anchor, label: "Ancre (pour un lien #…)", type: string }
           - { name: eyebrow, label: "Petite ligne dorée", type: string }
           - { name: title, label: "Titre", type: string }
@@ -64,6 +67,7 @@ components:
       - name: list
         label: "Liste à puces"
         fields:
+          - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: anchor, label: "Ancre", type: string }
           - { name: eyebrow, label: "Petite ligne dorée", type: string }
           - { name: title, label: "Titre", type: string }
@@ -77,6 +81,7 @@ components:
       - name: items
         label: "Grille de rubriques (ex. les sept mers)"
         fields:
+          - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: anchor, label: "Ancre", type: string }
           - { name: eyebrow, label: "Petite ligne dorée", type: string }
           - { name: title, label: "Titre", type: string }
@@ -96,6 +101,7 @@ components:
       - name: cards
         label: "Cartes avec photo"
         fields:
+          - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: eyebrow, label: "Petite ligne dorée", type: string }
           - { name: title, label: "Titre", type: string }
           - name: items
@@ -111,10 +117,12 @@ components:
       - name: gallery
         label: "Galerie de photos"
         fields:
+          - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: images, label: "Photos", type: image, list: true }
       - name: stats
         label: "Chiffres clés"
         fields:
+          - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: title, label: "Titre", type: string }
           - name: items
             label: "Chiffres"
@@ -130,6 +138,7 @@ components:
       - name: testimonials
         label: "Témoignages"
         fields:
+          - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: title, label: "Titre", type: string }
           - { name: intro, label: "Introduction", type: text }
           - name: items
@@ -143,10 +152,12 @@ components:
       - name: bio
         label: "Biographie de Jana (réglée une fois dans Réglages)"
         fields:
+          - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: short, label: "Version courte avec « Lire la suite »", type: boolean }
       - name: people
         label: "Personnes (intervenantes)"
         fields:
+          - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: eyebrow, label: "Petite ligne dorée", type: string }
           - { name: title, label: "Titre", type: string }
           - name: items
@@ -162,6 +173,7 @@ components:
       - name: pricing
         label: "Tarifs"
         fields:
+          - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: anchor, label: "Ancre", type: string }
           - { name: eyebrow, label: "Petite ligne dorée", type: string }
           - { name: title, label: "Titre", type: string }
@@ -196,6 +208,7 @@ components:
       - name: schedule
         label: "Calendrier"
         fields:
+          - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: title, label: "Titre", type: string }
           - { name: intro, label: "Introduction", type: text }
           - name: groups
@@ -209,6 +222,7 @@ components:
       - name: faq
         label: "Questions fréquentes"
         fields:
+          - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: title, label: "Titre", type: string }
           - name: items
             label: "Questions"
@@ -221,6 +235,7 @@ components:
       - name: quotes
         label: "Citations"
         fields:
+          - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: title, label: "Titre", type: string }
           - name: items
             label: "Citations"
@@ -233,16 +248,19 @@ components:
       - name: events
         label: "Liste des prochains événements (automatique)"
         fields:
+          - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: eyebrow, label: "Petite ligne dorée", type: string }
           - { name: title, label: "Titre", type: string }
           - { name: background, component: fond }
       - name: instagram
         label: "Fil Instagram"
         fields:
+          - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: title, label: "Petite ligne", type: string }
       - name: contact
         label: "Formulaire de contact"
         fields:
+          - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: title, label: "Titre", type: string }
           - { name: text, label: "Texte", type: text }
 

@@ -1,5 +1,6 @@
 ---
 // Affiche la liste de blocs d'une page dans l'ordre choisi dans l'éditeur.
+// Les blocs cochés « Cacher ce bloc » ne sont pas affichés.
 import Hero from './blocks/Hero.astro';
 import Tags from './blocks/Tags.astro';
 import Text from './blocks/Text.astro';
@@ -26,7 +27,7 @@ const map: Record<string, any> = {
 };
 const { sections = [], event } = Astro.props;
 ---
-{sections.map((b: any) => {
+{sections.filter((b: any) => !b?.hidden).map((b: any) => {
   const C = map[b.type];
   return C ? <C b={b} event={event} /> : null;
 })}

@@ -24,6 +24,8 @@ en-tête, bandeau de mots-clés, texte (avec image), liste, grille de rubriques,
 galerie, chiffres clés, témoignages, biographie, personnes, tarifs, calendrier, questions fréquentes,
 citations, liste des événements, Instagram, formulaire de contact.
 
+Chaque bloc a une case « Cacher ce bloc » : coché, il reste dans l'éditeur mais n'apparaît plus sur le site.
+
 La biographie de Jana s'écrit une seule fois (« Biographie de Jana ») et apparaît partout où le bloc est placé.
 
 ## Le thème
