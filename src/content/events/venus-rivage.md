@@ -1,26 +1,27 @@
 ---
 title: Venus Rivage
-title_line2: ""
 published: true
 date_start: 2028-02-06
 date_end: 2028-03-04
 location: Cosmos Wave, Piracanga (Brésil)
 format: Immersion
 duration: 13 Lunes
-card_summary: Une odyssée initiatique de 13 lunes en ligne pour traverser les
-  sept mers de la lignée vénusienne.
-card_image: /images/31c5dd1b.webp
-seo_description: Un voyage initiatique d'une année entière, rythmé par des
-  cérémonies profondes et des rituels qui les intègrent.
+card_summary: >-
+  Une odyssée initiatique de 13 lunes en ligne pour traverser les sept mers de
+  la lignée vénusienne.
+card_image: /images/Venus Jungle.jpeg
+seo_description: >-
+  Un voyage initiatique d'une année entière, rythmé par des cérémonies profondes
+  et des rituels qui les intègrent.
 sections:
-  - type: hero
-    kicker: Cycle des Mystères du Temple Féminin
-    intro: Un voyage initiatique d'une année entière, rythmé par des cérémonies
+  - kicker: Cycle des Mystères du Temple Féminin
+    intro: >-
+      Un voyage initiatique d'une année entière, rythmé par des cérémonies
       profondes et des rituels qui les intègrent.
     eyebrow: Arts du Temple · École des Mystères Féminins
     title: Venus Odyssée
     title_line2: In The 7 Seas
-    subtitle: S’expanser, s'élever et s'alchimiser - Odyssée initiatique 2027-2028
+    subtitle: "S’expanser, s'élever et s'alchimiser -\_Odyssée initiatique 2027-2028"
     image: /images/31c5dd1b.webp
     show_dates: true
     buttons:
@@ -30,17 +31,18 @@ sections:
       - label: En savoir plus
         url: "#ecole"
         style: contour
-  - type: tags
-    items:
+    type: hero
+  - items:
       - Féminin
       - Médecine
       - Corps
       - Conscience
       - Transmission
-  - type: text
-    anchor: ecole
+    type: tags
+  - anchor: ecole
     eyebrow: Arts du Temple
-    title: L’étude des sagesses anciennes, l’incarnation des connaissances, la
+    title: >-
+      L’étude des sagesses anciennes, l’incarnation des connaissances, la
       maîtrise des arts du féminin.
     body: >-
       Venus in the Seven Seas est une école de formation longue dédiée à la
@@ -62,8 +64,8 @@ sections:
     image_position: gauche
     lettrine: false
     background: clair
-  - type: text
-    title: Une vie d’études et de manifestations du grand mystère
+    type: text
+  - title: Une vie d’études et de manifestations du grand mystère
     body: >-
       Venus in the Seven Seas est née d'un corpus de vie, de traversées réelles,
       de recherches approfondies et de transmissions reçues sur plusieurs
@@ -83,8 +85,8 @@ sections:
       professionnelle juste et mature.
     lettrine: false
     background: blanc
-  - type: gallery
-    images:
+    type: text
+  - images:
       - /images/27659e93.webp
       - /images/f60ac979.webp
       - /images/0c90c0c5.webp
@@ -97,8 +99,8 @@ sections:
       - /images/bd523f79.webp
       - /images/697a6198.webp
       - /images/0c80d420.webp
-  - type: text
-    eyebrow: Une formation de treize lunes
+    type: gallery
+  - eyebrow: Une formation de treize lunes
     title: Au rythme des lunes, des cycles et des métamorphoses
     body: >-
       La formation se déploie sur treize lunes, un cycle complet respectant les
@@ -120,13 +122,14 @@ sections:
       de la médecine du corps, de la conscience, du féminin et de la relation.
     lettrine: false
     background: blanc
-  - type: list
-    title: Vénus, un principe d'intelligence du vivant
-    intro: "La lignée vénusienne est une voie de connaissance du féminin qui
-      traverse les cultures, les civilisations et les médecines. Elle reconnaît
-      Vénus comme un principe d'intelligence du vivant, une force
-      d'harmonisation, de cohésion, de dévotion, de création et de relation.
-      Dans cette école, Vénus est étudiée et incarnée comme :"
+    type: text
+  - title: Vénus, un principe d'intelligence du vivant
+    intro: >-
+      La lignée vénusienne est une voie de connaissance du féminin qui traverse
+      les cultures, les civilisations et les médecines. Elle reconnaît Vénus
+      comme un principe d'intelligence du vivant, une force d'harmonisation, de
+      cohésion, de dévotion, de création et de relation. Dans cette école, Vénus
+      est étudiée et incarnée comme :
     items:
       - Principe de régulation émotionnelle
       - Intelligence du corps sensible
@@ -137,8 +140,8 @@ sections:
     button_label: Je prends la mer avec vous
     button_url: "#rejoindre"
     background: clair
-  - type: list
-    eyebrow: Les médecines transmises
+    type: list
+  - eyebrow: Les médecines transmises
     title: Une médecine vénusienne intégrée, archétypale, transversale
     intro: >-
       *« Ce travail ne sépare pas les médecines. Il les relie, les incarne, les
@@ -150,14 +153,18 @@ sections:
       dans toutes les traditions du monde, au-delà des cultures, des noms et des
       formes. La transmission s'appuie notamment sur :
     items:
-      - "la médecine de la Rose, sous toutes ses formes : plante, élixir,
-        parfum, symbole, fréquence, cœur"
-      - "la médecine du Tabac : axe, prière, parole, protection, tenue des
-        espaces"
-      - "la médecine végétale : plantes, fleurs, racines, résines, huiles,
-        élixirs"
+      - >-
+        la médecine de la Rose, sous toutes ses formes : plante, élixir, parfum,
+        symbole, fréquence, cœur
+      - >-
+        la médecine du Tabac : axe, prière, parole, protection, tenue des
+        espaces
+      - >-
+        la médecine végétale : plantes, fleurs, racines, résines, huiles,
+        élixirs
       - le miel comme médecine de régénération, de lien et de douceur vivante
-      - les fleurs comme enseignement de la cyclicité, de l'ouverture et du
+      - >-
+        les fleurs comme enseignement de la cyclicité, de l'ouverture et du
         retrait
       - les rituels vivants et cérémonies
       - les mudras, gestes symboliques et langages du corps
@@ -175,39 +182,50 @@ sections:
       - "les cycles : lunaires, menstruels, saisonniers, vitaux, initiatiques"
       - la relation à la Terre, au vivant, aux eaux, au feu, à l'air
       - la présence, l'axe et la souveraineté incarnée
-    outro: Toutes ces médecines sont transmises dans une approche unifiée, incarnée,
+    outro: >-
+      Toutes ces médecines sont transmises dans une approche unifiée, incarnée,
       non folklorique, destinée aux femmes engagées dans les métiers du soin, de
       la psychologie, de la médecine, de la nutrition, de l'art, de
       l'accompagnement et de la transmission.
     background: blanc
-  - type: list
-    eyebrow: Axes de formation
+    type: list
+  - eyebrow: Axes de formation
     title: Les grands territoires de la connaissance vénusienne
     items:
-      - Les sagesses ancestrales, les cosmologies sacrées et les traditions
+      - >-
+        Les sagesses ancestrales, les cosmologies sacrées et les traditions
         initiatiques du féminin
-      - Les sept éléments, les sept centres de conscience et l’architecture
+      - >-
+        Les sept éléments, les sept centres de conscience et l’architecture
         énergétique de l’être
-      - Les mystères du corps féminin, la conscience utérine, les cycles et
+      - >-
+        Les mystères du corps féminin, la conscience utérine, les cycles et
         l’intelligence hormonale
-      - Les archétypes, les mémoires ancestrales et les grandes forces qui
+      - >-
+        Les archétypes, les mémoires ancestrales et les grandes forces qui
         gouvernent notre psyché
-      - Les médecines de la nature, les arts cérémoniels et le langage des
+      - >-
+        Les médecines de la nature, les arts cérémoniels et le langage des
         mondes subtils
-      - La voix, le souffle, le mouvement, la vibration et les états de
+      - >-
+        La voix, le souffle, le mouvement, la vibration et les états de
         conscience expansés
-      - La puissance érotique et créatrice, l’alchimie des polarités et les
+      - >-
+        La puissance érotique et créatrice, l’alchimie des polarités et les
         mystères de l’union
-      - La maîtrise du corps émotionnel, l’affinement des perceptions, le
+      - >-
+        La maîtrise du corps émotionnel, l’affinement des perceptions, le
         discernement et la souveraineté intérieure
-      - Les arts de la présence, du soin, de la transmission et de
+      - >-
+        Les arts de la présence, du soin, de la transmission et de
         l’accompagnement initiatique
     background: sable
-  - type: list
-    anchor: a-qui
+    type: list
+  - anchor: a-qui
     eyebrow: À qui s'adresse cette école
-    title: Aux femmes habitées par la soif de connaissance et le désir d’incarner
-      les sagesses du vivant
+    title: >-
+      Aux femmes habitées par la soif de connaissance et le désir d’incarner les
+      sagesses du vivant
     intro: Pour celles qui souhaitent
     items:
       - enrichir leur pratique
@@ -226,8 +244,8 @@ sections:
 
       Former des femmes capables d'honorer le vivant et la lumière.
     background: clair
-  - type: text
-    title: Le Temple vénusien
+    type: list
+  - title: Le Temple vénusien
     subtitle: 13 lunes · 7 mers · Une année de transmission
     body: >-
       Il est temps de reprendre la mer et de partir à la rencontre de cet
@@ -340,8 +358,8 @@ sections:
       nous pensions immuable et figé.
     lettrine: true
     background: clair
-  - type: gallery
-    images:
+    type: text
+  - images:
       - /images/51a8f3b8.webp
       - /images/4f0aaeec.webp
       - /images/49c4df4b.webp
@@ -356,8 +374,8 @@ sections:
       - /images/d299f509.webp
       - /images/65142e6f.webp
       - /images/c66cd1b3.webp
-  - type: items
-    title: Les sept mers
+    type: gallery
+  - title: Les sept mers
     intro: >-
       Les Sept Mers de la lignée Venusienne suivent une cartographie du corps et
       de la conscience que nous parcourrons pendant treize lunes, depuis les
@@ -376,56 +394,65 @@ sections:
     items:
       - title: Terre — Muladhara
         keywords: Racines · Corps · Ancêtres · Appartenance
-        text: Nous commencerons là où le corps touche la Terre, à la rencontre de nos
-          racines, de nos lignées, de nos instincts et de tout ce qui construit
-          en nous la sensation d’avoir une place dans le monde. Une première mer
-          pour explorer l’incarnation, l’ancrage, la sécurité, la matière et ce
-          que nos ancêtres ont déposé, consciemment ou non, entre nos mains.
+        text: >-
+          Nous commencerons là où le corps touche la Terre, à la rencontre de
+          nos racines, de nos lignées, de nos instincts et de tout ce qui
+          construit en nous la sensation d’avoir une place dans le monde. Une
+          première mer pour explorer l’incarnation, l’ancrage, la sécurité, la
+          matière et ce que nos ancêtres ont déposé, consciemment ou non, entre
+          nos mains.
       - title: Eau — Svadhisthana
         keywords: Désir · Plaisir · Sexualité · Création
-        text: Nous entrerons ensuite dans les eaux mouvantes du désir, du plaisir, de la
-          sensualité, de la sexualité et de la puissance créatrice. Le bassin
-          devient un territoire d’exploration où se rencontrent nos cycles, nos
-          émotions, notre capacité à recevoir, à jouir, à créer et à nous
-          laisser traverser par le mouvement de la vie.
+        text: >-
+          Nous entrerons ensuite dans les eaux mouvantes du désir, du plaisir,
+          de la sensualité, de la sexualité et de la puissance créatrice. Le
+          bassin devient un territoire d’exploration où se rencontrent nos
+          cycles, nos émotions, notre capacité à recevoir, à jouir, à créer et à
+          nous laisser traverser par le mouvement de la vie.
       - title: Feu — Manipura
         keywords: Puissance · Volonté · Transformation · Action
-        text: Nous rencontrerons le feu qui transforme, celui qui donne l’élan de
+        text: >-
+          Nous rencontrerons le feu qui transforme, celui qui donne l’élan de
           choisir, de créer, de dire oui, de dire non et de prendre pleinement
           responsabilité de notre puissance. Nous explorerons notre relation à
           la volonté, aux limites, à l’action, à la colère, au pouvoir et à
           cette force intérieure qui permet de manifester ce que l’on porte.
       - title: Air — Anahata
         keywords: Cœur · Amour · Relation · Souffle
-        text: Nous entrerons dans les territoires du cœur, de l’amour et de la relation,
-          là où notre histoire intime rencontre notre capacité à aimer sans nous
-          perdre, à recevoir sans nous fermer et à rester ouvertes sans nous
-          abandonner. Le souffle, le lien, le pardon, la vulnérabilité et les
-          grandes médecines du cœur accompagneront cette traversée.
+        text: >-
+          Nous entrerons dans les territoires du cœur, de l’amour et de la
+          relation, là où notre histoire intime rencontre notre capacité à aimer
+          sans nous perdre, à recevoir sans nous fermer et à rester ouvertes
+          sans nous abandonner. Le souffle, le lien, le pardon, la vulnérabilité
+          et les grandes médecines du cœur accompagneront cette traversée.
       - title: Éther — Vishuddha
         keywords: Voix · Expression · Vibration · Vérité
-        text: "La voix deviendra chemin : parole, silence, chant, mantra, vibration,
+        text: >-
+          La voix deviendra chemin : parole, silence, chant, mantra, vibration,
           expression et écoute. Nous explorerons ce qui demande à être dit, ce
           qui a été retenu, ce que notre voix révèle de notre présence et la
           manière dont le son peut devenir médecine, création, prière et
-          puissance de transmission."
+          puissance de transmission.
       - title: Lumière — Ajna
         keywords: Intuition · Rêves · Vision · Symboles · Invisible
-        text: Nous entrerons dans le monde de la vision, des rêves, de l’intuition, des
-          symboles et des perceptions subtiles, en affinant notre relation à ce
-          qui ne se donne pas toujours à comprendre par la pensée rationnelle.
-          Une mer consacrée au discernement autant qu’à l’ouverture, à la
-          capacité de voir plus loin sans perdre notre ancrage.
+        text: >-
+          Nous entrerons dans le monde de la vision, des rêves, de l’intuition,
+          des symboles et des perceptions subtiles, en affinant notre relation à
+          ce qui ne se donne pas toujours à comprendre par la pensée
+          rationnelle. Une mer consacrée au discernement autant qu’à
+          l’ouverture, à la capacité de voir plus loin sans perdre notre
+          ancrage.
       - title: Union — Sahasrara
         keywords: Mystère · Conscience · Union · Sacré · Elévation
-        text: La dernière mer rassemble ce que les précédentes auront ouvert et nous
+        text: >-
+          La dernière mer rassemble ce que les précédentes auront ouvert et nous
           conduit vers les territoires du Mystère, de la conscience et de notre
           relation au sacré. Un espace d’intégration où le chemin parcouru cesse
           d’être seulement une somme d’enseignements pour devenir une manière
           plus vaste d’habiter notre existence.
     background: prune
-  - type: text
-    title: Treize lunes dans le Temple
+    type: items
+  - title: Treize lunes dans le Temple
     body: >-
       Venus Odyssée se déroule entièrement en ligne, pendant treize lunes, afin
       de laisser à chaque territoire le temps d’être étudié, pratiqué et intégré
@@ -451,8 +478,8 @@ sections:
       cultivé sur leur propre chemin.
     lettrine: false
     background: clair
-  - type: stats
-    items:
+    type: text
+  - items:
       - value: "13"
         label: lunes, un cycle complet
       - value: 77h+
@@ -464,8 +491,8 @@ sections:
     button_label: Je rejoins le cercle
     button_url: "#rejoindre"
     background: clair
-  - type: text
-    title: Les Arts de vivre du Temple vénusien
+    type: stats
+  - title: Les Arts de vivre du Temple vénusien
     body: >-
       Le Temple Vénusien est né il y a plus de 11 ans et n’a jamais cessé de
       grandir depuis. Il s’est construit au fil de mes voyages, de mes
@@ -532,26 +559,28 @@ sections:
       croire qu’à se souvenir.
     lettrine: true
     background: blanc
-  - type: testimonials
-    title: Paroles de Vénusiennes
-    intro: Elles sont des centaines à avoir traversé le Temple au fil des années,
+    type: text
+  - title: Paroles de Vénusiennes
+    intro: >-
+      Elles sont des centaines à avoir traversé le Temple au fil des années,
       certaines pour quelques jours, d’autres pendant plusieurs lunes,
       quelques-unes revenant encore et encore à différentes époques de leur vie.
       Leurs paroles racontent mieux que je ne pourrais le faire ce qui demeure
       d’une traversée lorsque les cérémonies sont terminées, que le cercle s’est
       refermé et que chacune est retournée dans sa vie.
     items:
-      - quote: Jana est une femme d'exception. Travailler sur soi à ses côtés avec son
-          bagage de connaissances, d'expériences, de sagesse et d'amour est un
-          luxe à portée de cœur. Elle illumine avec grand art les rituels sacrés
-          et ancestraux qu'elle réinvestit dans la modernité avec beauté, magie
-          et spiritualité juste.
+      - quote: >-
+          Jana est une femme d'exception. Travailler sur soi à ses côtés avec
+          son bagage de connaissances, d'expériences, de sagesse et d'amour est
+          un luxe à portée de cœur. Elle illumine avec grand art les rituels
+          sacrés et ancestraux qu'elle réinvestit dans la modernité avec beauté,
+          magie et spiritualité juste.
         author: Jessica B.
     facebook_link_label: Découvrir de nombreux autres témoignages sur notre page Facebook
-  - type: bio
-    short: false
-  - type: text
-    anchor: manifestation
+    type: testimonials
+  - short: false
+    type: bio
+  - anchor: manifestation
     title: De l’étude à la manifestation
     body: >
       Venus Odyssée — In the Seven Seas est le fruit de douze années consacrées
@@ -576,8 +605,8 @@ sections:
       Jana Yana
     lettrine: false
     background: clair
-  - type: text
-    title: Qui prend la mer ?
+    type: text
+  - title: Qui prend la mer ?
     body: >-
       Venus Odyssée rassemble des femmes d’âges, de cultures et de chemins très
       différents. Certaines accompagnent déjà les autres — thérapeutes,
@@ -628,43 +657,51 @@ sections:
       notre manière d’être vivantes.
     lettrine: false
     background: clair
-  - type: items
-    title: Les médecines & les arts de l’Odyssée
-    intro: Au fil des treize lunes, nous rencontrerons un vaste ensemble de
+    type: text
+  - title: Les médecines & les arts de l’Odyssée
+    intro: >-
+      Au fil des treize lunes, nous rencontrerons un vaste ensemble de
       médecines, de pratiques, de savoirs et d’arts rituels qui nourrissent
       depuis des années le Temple Vénusien.
     numbered: false
     items:
       - title: Médecines du végétal & du vivant
-        text: Rose · Cacao · Tabac · Miel · fleurs · plantes · huiles · bains de plantes
-          · fumigations · parfums · médecine des éléments · pratiques de
+        text: >-
+          Rose · Cacao · Tabac · Miel · fleurs · plantes · huiles · bains de
+          plantes · fumigations · parfums · médecine des éléments · pratiques de
           connexion au vivant.
       - title: Corps, énergie & conscience
-        text: Yoga · danse · mouvement · respiration · pratiques somatiques et
+        text: >-
+          Yoga · danse · mouvement · respiration · pratiques somatiques et
           énergétiques · Tantra · Tao · mudras · mantras · chakras · polarités ·
           circulation et transformation de l’énergie vitale · méditations ·
           voyages intérieurs.
       - title: Rituel, magie & sacré
-        text: Cérémonies · autels · prières · chants · gestes rituels · création
+        text: >-
+          Cérémonies · autels · prières · chants · gestes rituels · création
           d’espaces sacrés · cycles lunaires · passages et rites de passage ·
           travail avec les éléments · symboles · géométrie sacrée · pratiques de
           protection, d’ancrage et d’ouverture.
       - title: Psyché, guérison & lignées
-        text: Psychologie · système nerveux · émotions · mémoires · blessures ·
+        text: >-
+          Psychologie · système nerveux · émotions · mémoires · blessures ·
           croyances · schémas relationnels · attachement · ombre · limites ·
           désir · sexualité · ancestralité · lignées · transmissions familiales
           · guérison transgénérationnelle · archétypes et mythologies.
       - title: Féminin, corps & passages de vie
-        text: Cycles féminins · menstruations · sexualité · fertilité · maternité et
+        text: >-
+          Cycles féminins · menstruations · sexualité · fertilité · maternité et
           non-maternité · passages de vie · corps cyclique · féminin et masculin
           · relations · souveraineté · puissance · sensualité · vieillissement ·
           mort et renaissance symbolique.
       - title: Arts, beauté & expression
-        text: Voix · chant · danse · écriture · arts plastiques · création intuitive ·
-          couleurs · formes · symboles · beauté · créativité · expression
+        text: >-
+          Voix · chant · danse · écriture · arts plastiques · création intuitive
+          · couleurs · formes · symboles · beauté · créativité · expression
           corporelle et imaginaire.
       - title: Transmission & accompagnement
-        text: Écoute · présence · posture thérapeutique · lecture du corps et des
+        text: >-
+          Écoute · présence · posture thérapeutique · lecture du corps et des
           dynamiques émotionnelles · création et tenue d’un espace ·
           construction d’un rituel · accompagnement des processus · intégration
           · discernement · éthique et responsabilité dans la transmission.
@@ -684,12 +721,13 @@ sections:
       d’expérience ou une transmission spécifique avant de pouvoir être portées
       auprès d’autres personnes.
     background: sable
-  - type: text
-    anchor: immersion
+    type: items
+  - anchor: immersion
     eyebrow: Module optionnel · Immersion au Brésil
     title: Vénus largue les amarres
-    subtitle: 28 jours de formation professionnelle en présentiel, en immersion
-      totale à Cosmos Wave, dans l'éco-village de Piracanga, en bord de plage.
+    subtitle: >-
+      28 jours de formation professionnelle en présentiel, en immersion totale à
+      Cosmos Wave, dans l'éco-village de Piracanga, en bord de plage.
     body: >-
       Après avoir traversé les sept mers, après avoir plongé dans les
       profondeurs de chaque portail, après avoir laissé le corps, l'âme et la
@@ -737,8 +775,8 @@ sections:
       Une immersion totale.
     lettrine: false
     background: prune
-  - type: items
-    numbered: false
+    type: text
+  - numbered: false
     items:
       - title: Dates
         keywords: 6 février — 4 mars 2028
@@ -751,7 +789,9 @@ sections:
         text: Accueillies via un processus d'alignement et de rencontre préalable
       - title: Rythme
         keywords: 4 jours par portail
-        text: Chaque portail de la formation est traversé pendant quatre jours complets
+        text: >-
+          Chaque portail de la formation est traversé pendant quatre jours
+          complets
     outro: >-
       Un mois entier pour sortir du rythme ordinaire du monde et entrer dans une
       autre cadence, celle des éléments, des rituels et de la présence. L'accès
@@ -764,8 +804,8 @@ sections:
       manière lente, incarnée et intégrée. Chaque portail ouvrira plusieurs
       cérémonies, certaines avec les plantes, d'autres sans.
     background: sable
-  - type: list
-    title: Les plantes, des alliées vivantes
+    type: items
+  - title: Les plantes, des alliées vivantes
     items:
       - Tabac
       - Rose
@@ -784,8 +824,8 @@ sections:
       d'autres lignées vivantes du Brésil — viendront nourrir certains rites
       initiatiques.
     background: clair
-  - type: list
-    title: Chaque journée, rythmée par le corps et la respiration
+    type: list
+  - title: Chaque journée, rythmée par le corps et la respiration
     items:
       - Yoga quotidien
       - Chants
@@ -828,40 +868,49 @@ sections:
     button_label: Réserver ma place dans l'Odyssée
     button_url: "#rejoindre"
     background: blanc
-  - type: list
-    anchor: rejoindre
+    type: list
+  - anchor: rejoindre
     eyebrow: Rejoindre Venus Odyssée
     title: Treize lunes au cœur du Temple vénusien
-    intro: "En rejoignant Venus Odyssée, vous recevez l’intégralité du parcours
-      pendant les treize lunes :"
+    intro: >-
+      En rejoignant Venus Odyssée, vous recevez l’intégralité du parcours
+      pendant les treize lunes :
     items:
-      - Plus de 77 heures de rencontres et de transmissions en direct, avec les
+      - >-
+        Plus de 77 heures de rencontres et de transmissions en direct, avec les
         enseignements, les pratiques, les cérémonies, les temps d’intégration et
         les espaces de partage.
-      - Plus de 400 pages d’enseignements et de supports écrits, rassemblant les
+      - >-
+        Plus de 400 pages d’enseignements et de supports écrits, rassemblant les
         recherches, textes, pratiques, rituels et matières transmis au fil des
         Sept Mers.
-      - Plus de 30 heures de chants, mantras et musiques, pour accompagner les
+      - >-
+        Plus de 30 heures de chants, mantras et musiques, pour accompagner les
         pratiques, les cérémonies et continuer à faire vivre les enseignements
         entre les rencontres.
-      - Trois cérémonies exceptionnelles guidées par trois femmes-médecines
+      - >-
+        Trois cérémonies exceptionnelles guidées par trois femmes-médecines
         invitées, qui viendront partager avec le cercle une partie de leur
         médecine, de leur tradition et de leur univers.
-      - "Toutes les pratiques et les Arts du Temple transmis au cours de
+      - >-
+        Toutes les pratiques et les Arts du Temple transmis au cours de
         l’Odyssée : méditations, rituels, pratiques corporelles, somatiques et
         énergétiques, mouvements, danses, respirations, explorations créatives
-        et propositions d’intégration."
-      - L’accès à l’espace privé de Venus Odyssée pendant toute la traversée,
+        et propositions d’intégration.
+      - >-
+        L’accès à l’espace privé de Venus Odyssée pendant toute la traversée,
         avec les enseignements, les ressources, les replays et les différentes
         matières déposées au fil des lunes.
-      - Un cercle vivant pendant treize lunes, avec des espaces de partage, de
+      - >-
+        Un cercle vivant pendant treize lunes, avec des espaces de partage, de
         pratique et d’intégration entre les rencontres.
     background: clair
-  - type: pricing
-    title: Investissement
-    intro: Venus Odyssée est exactement la même traversée pour toutes. Les
-      différents tarifs récompensent simplement celles qui choisissent de
-      s’engager plus tôt.
+    type: list
+  - title: Investissement
+    intro: >-
+      Venus Odyssée est exactement la même traversée pour toutes. Les différents
+      tarifs récompensent simplement celles qui choisissent de s’engager plus
+      tôt.
     tiers:
       - name: Super early bird
         price: 1 098 € en un paiement
@@ -869,7 +918,7 @@ sections:
           Jusqu’au 6 décembre 2026
           ou 3 × 396 € · total : 1 188 €
         button_label: Je prends la mer
-        promo_code: VEN7_S_EARLY
+        from: 2026-11-30
         until: 2026-12-06
         highlight: false
       - name: Early bird
@@ -878,7 +927,6 @@ sections:
           Du 7 décembre 2026 au 7 février 2027
           ou 3 × 479 € · total : 1 437 €
         button_label: Je prends la mer
-        promo_code: VEN7_EARLY
         from: 2026-12-07
         until: 2027-02-07
         highlight: false
@@ -889,6 +937,7 @@ sections:
           ou 3 × 663 € · total : 1 989 €
         button_label: Je prends la mer
         from: 2027-02-08
+        until: 2026-11-30
         highlight: false
     notes_title: Paiement en plusieurs fois
     notes: >-
@@ -909,8 +958,8 @@ sections:
       Début de Venus Odyssée : 28 février 2027
     button_url: https://buy.stripe.com/aFa9AS5cS3iD2gvgtieIw0h
     background: blanc
-  - type: text
-    title: Possibilités exceptionnelles
+    type: pricing
+  - title: Possibilités exceptionnelles
     body: >-
       Je sais aussi que certaines femmes peuvent ressentir un appel immense pour
       cette Odyssée et traverser, au même moment, une réalité financière qui
@@ -934,8 +983,8 @@ sections:
     button_label: M’écrire
     button_url: /contact
     background: sable
-  - type: schedule
-    title: Le calendrier de l’Odyssée
+    type: text
+  - title: Le calendrier de l’Odyssée
     intro: >-
       Venus Odyssée commence le 28 février 2027 et nous accompagnera jusqu’au 26
       janvier 2028.
@@ -954,10 +1003,12 @@ sections:
     groups:
       - title: 🌿 OUVERTURE & TERRE
         items:
-          - Dimanche 28 février · Cérémonie d’ouverture & de préparation · 14h00
+          - >-
+            Dimanche 28 février · Cérémonie d’ouverture & de préparation · 14h00
             — 17h00
           - Dimanche 14 mars · Cérémonie de la Terre · 10h00 — 14h30
-          - Mercredi 31 mars · Love Integration Call · 20h00 — 22h00 · Cette
+          - >-
+            Mercredi 31 mars · Love Integration Call · 20h00 — 22h00 · Cette
             rencontre pourra exceptionnellement être déplacée au week-end du 3
             ou 4 avril.
       - title: 🌊 EAU
@@ -990,7 +1041,8 @@ sections:
           - Mercredi 27 octobre · Love Integration Call · 20h00 — 22h00
       - title: ✧ VISION CRISTALLINE
         items:
-          - Dimanche 14 novembre · Cérémonie de la Vision Cristalline · 14h00 —
+          - >-
+            Dimanche 14 novembre · Cérémonie de la Vision Cristalline · 14h00 —
             18h30
           - Mercredi 24 novembre · Love Integration Call · 20h00 — 22h00
       - title: ✨ INTÉGRATION
@@ -1000,11 +1052,12 @@ sections:
       - title: 👑 COURONNEMENT
         items:
           - Dimanche 16 janvier 2028 · Cérémonie de Couronnement · 14h00 — 18h30
-          - Mercredi 26 janvier 2028 · Love Integration Call & intégration
+          - >-
+            Mercredi 26 janvier 2028 · Love Integration Call & intégration
             finale · 20h00 — 22h00
     background: clair
-  - type: text
-    eyebrow: Venus Rivage
+    type: schedule
+  - eyebrow: Venus Rivage
     title: Le Rivage des Origines
     subtitle: 28 jours d’immersion et de formation en présentiel · 12 femmes seulement
     body: >-
@@ -1059,10 +1112,11 @@ sections:
       et d’un tarif séparés de Venus Odyssée.
     lettrine: false
     background: prune
-  - type: faq
-    title: Questions fréquentes
+    type: text
+  - title: Questions fréquentes
     items:
-      - question: À qui s’adresse Venus Odyssée ? Faut-il avoir déjà travaillé avec Jana
+      - question: >-
+          À qui s’adresse Venus Odyssée ? Faut-il avoir déjà travaillé avec Jana
           ?
         answer: >-
           Aucun prérequis n’est nécessaire pour rejoindre Venus Odyssée et il
@@ -1190,7 +1244,8 @@ sections:
           Le partage volontaire de ses accès ou de contenus confidentiels
           constitue une rupture du cadre et pourra entraîner l’exclusion du
           parcours.
-      - question: Combien de temps aurai-je accès au portail, aux enseignements et aux
+      - question: >-
+          Combien de temps aurai-je accès au portail, aux enseignements et aux
           replays ?
         answer: >-
           Vous aurez accès au portail pendant les treize lunes de Venus Odyssée
@@ -1275,7 +1330,8 @@ sections:
           Cette reconnaissance n’est donc ni automatique ni acquise à l’issue
           des treize lunes. Elle se construit à travers l’expérience, la
           continuité du travail, la maturité, l’éthique et la relation.
-      - question: Comment fonctionnent les trois cérémonies avec les femmes-médecines
+      - question: >-
+          Comment fonctionnent les trois cérémonies avec les femmes-médecines
           invitées ?
         answer: >-
           Au cours des treize lunes, trois femmes-médecines invitées entreront
@@ -1366,7 +1422,8 @@ sections:
           Venus Rivage est une possibilité d’aller beaucoup plus loin dans
           l’expérience en poursuivant les treize lunes par une immersion totale
           en présentiel au Brésil.
-      - question: Je ressens un appel très fort mais ma situation financière ne me
+      - question: >-
+          Je ressens un appel très fort mais ma situation financière ne me
           permet réellement pas de rejoindre Venus. Puis-je vous contacter ?
         answer: >-
           Oui. Jana souhaite conserver quelques possibilités exceptionnelles
@@ -1384,16 +1441,16 @@ sections:
           Chaque demande sera considérée individuellement, sans garantie qu’une
           adaptation puisse être proposée.
     background: blanc
-  - type: text
-    title: Si tu sens que ce temple est le tien
+    type: faq
+  - title: Si tu sens que ce temple est le tien
     body: Contacte-moi et réserve ta place dans l'Odyssée.
     lettrine: false
     align: centre
     button_label: Réserver ma place
     button_url: "#rejoindre"
     background: sable
-  - type: text
-    title: Avant de prendre la mer
+    type: text
+  - title: Avant de prendre la mer
     body: >-
       Peut-être sommes-nous nombreuses à porter en nous la mémoire confuse de
       quelque chose que nous n’avons jamais tout à fait appris et que pourtant
@@ -1462,9 +1519,10 @@ sections:
     button_label: Je prends la mer
     button_url: "#rejoindre"
     background: clair
-  - type: quotes
-    items:
-      - text: « Un cercle de femmes peut être la force la plus puissante connue de
+    type: text
+  - items:
+      - text: >-
+          « Un cercle de femmes peut être la force la plus puissante connue de
           l'humanité. Si tu en as un, chéris-le. Si tu en as besoin, cherche-le.
           Si tu en trouves un, pour l'amour de tous, bénis-le. Plonges-y. Tiens
           bon. Élève-le. Mets-toi à nu. Laisse-les te voir. Laisse-les te tenir.
@@ -1472,41 +1530,51 @@ sections:
           t'aimer tendrement. Tu seras transformée. Les tissus mêmes de ton être
           en seront modifiés. Si tu le permets. S'il te plaît, permets-le. »
         author: Jeanette LeBlanc
-      - text: « Les cercles de femmes qui nous entourent tissent des réseaux d’amour
+      - text: >-
+          « Les cercles de femmes qui nous entourent tissent des réseaux d’amour
           invisibles qui nous portent lorsque nous sommes faibles et chantent
           avec nous lorsque nous sommes fortes. »
         author: Susan Ariel Rainbow Kennedy
-      - text: « Nous sommes toutes les choses, chères femmes. Nous sommes tellement de
-          choses. Nous sommes de grandes larmes et de grands rêves. Nous sommes
-          puissantes. Nous sommes les gardiennes des écrits sacrés de la femme.
-          Nous sommes des guérisseuses naturelles et des alchimistes créatives
-          du Divin. Nous sommes capables de nous guérir et guérir tous ceux que
-          nous approchons. »
+      - text: >-
+          « Nous sommes toutes les choses, chères femmes. Nous sommes tellement
+          de choses. Nous sommes de grandes larmes et de grands rêves. Nous
+          sommes puissantes. Nous sommes les gardiennes des écrits sacrés de la
+          femme. Nous sommes des guérisseuses naturelles et des alchimistes
+          créatives du Divin. Nous sommes capables de nous guérir et guérir tous
+          ceux que nous approchons. »
         author: Carrie-Anne Moss
-      - text: « Les portes vers le monde du Soi sauvage sont peu nombreuses mais
+      - text: >-
+          « Les portes vers le monde du Soi sauvage sont peu nombreuses mais
           précieuses. Une cicatrice profonde est une porte. Une très vieille
           histoire est une porte. Aimer le ciel et l’eau au point de presque ne
           pouvoir le supporter est une porte. Désirer une vie plus profonde, une
           vie pleine, une vie saine, est une porte. »
         author: Clarissa Pinkola Estés, Women Who Run With the Wolves
-      - text: « Être nous-mêmes nous exile de beaucoup d’autres ; nous conformer à ce
-          que les autres attendent nous exile de nous-mêmes. »
+      - text: >-
+          « Être nous-mêmes nous exile de beaucoup d’autres ; nous conformer à
+          ce que les autres attendent nous exile de nous-mêmes. »
         author: Clarissa Pinkola Estés
-      - text: « Lorsqu’une femme dit la vérité, elle crée autour d’elle la possibilité
-          de davantage de vérité. »
+      - text: >-
+          « Lorsqu’une femme dit la vérité, elle crée autour d’elle la
+          possibilité de davantage de vérité. »
         author: Adrienne Rich
-      - text: « L’âme est comme un château tout entier fait de diamant ou de cristal
+      - text: >-
+          « L’âme est comme un château tout entier fait de diamant ou de cristal
           très clair, dans lequel il y a de nombreuses demeures. »
         author: Thérèse d’Ávila, Le Château intérieur
-      - text: « Où, dans mon corps, est l’intégrité qui me permet de parler depuis cet
-          endroit ? »
+      - text: >-
+          « Où, dans mon corps, est l’intégrité qui me permet de parler depuis
+          cet endroit ? »
         author: Marion Woodman
-      - text: « Il y a tant de choses en moi au-delà de ce que je connais, tant de
+      - text: >-
+          « Il y a tant de choses en moi au-delà de ce que je connais, tant de
           choses toujours silencieuses. »
         author: Clarice Lispector, Perto do coração selvagem
     background: sable
-  - type: contact
-    title: Contactez-moi
-    text: Pour toute question, écrivez-moi via ce formulaire, je vous répondrai dans
+    type: quotes
+  - title: Contactez-moi
+    text: >-
+      Pour toute question, écrivez-moi via ce formulaire, je vous répondrai dans
       les meilleurs délais.
+    type: contact
 ---
