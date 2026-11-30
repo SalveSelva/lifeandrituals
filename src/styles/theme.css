@@ -85,7 +85,9 @@ p { margin: 0 0 1em; }
 .entete { background: var(--c-prune); color: var(--c-creme); position: sticky; top: 0; z-index: 20; }
 .entete .conteneur { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 8px; }
 .entete .logo img { width: 150px; }
-.menu { display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: 15px; letter-spacing: .04em; }
+.entete .connexion { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border: 1px solid currentColor; border-radius: 50%; opacity: .85; transition: opacity .2s, background .2s; }
+.entete .connexion:hover { opacity: 1; background: rgba(255,255,255,.12); }
+.menu { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 22px; font-size: 15px; letter-spacing: .04em; }
 .menu a { text-decoration: none; padding-block: 4px; border-bottom: 1px solid transparent; }
 .menu a:hover, .menu a[aria-current="page"] { border-bottom-color: var(--c-or); }
 .pied { background: var(--c-prune-fonce); color: var(--c-sable); padding-block: 44px; text-align: center; font-size: 15px; }

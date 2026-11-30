@@ -332,7 +332,7 @@ content:
         fields:
           - { name: label, label: "Texte", type: string }
           - { name: url, label: "Lien", type: string }
-      - { name: login_url, label: "Lien « Se connecter » (espace membre)", type: string }
+      - { name: login_url, label: "Lien de l’icône de connexion (Espace Tribu)", type: string }
       - name: socials
         label: "Réseaux sociaux"
         type: object

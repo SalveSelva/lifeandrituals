@@ -32,7 +32,11 @@ const fullTitle = title === 'Accueil' ? site.name : `${title} | ${site.name}`;
       <a href="/" class="logo"><img src={site.logo} alt={site.name} width="150" height="56" /></a>
       <nav class="menu" aria-label="Menu principal">
         {site.menu.filter((m) => m.label && m.url).map((m) => <a href={m.url} aria-current={path === m.url ? 'page' : undefined}>{m.label}</a>)}
-        {site.login_url && <a href={site.login_url}>Se connecter</a>}
+        {site.login_url && (
+          <a href={site.login_url} class="connexion" title="Espace Tribu : se connecter" aria-label="Espace Tribu : se connecter">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="8" r="4" /><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" /></svg>
+          </a>
+        )}
       </nav>
     </div>
   </header>
