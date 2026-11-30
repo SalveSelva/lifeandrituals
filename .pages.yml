@@ -322,7 +322,9 @@ content:
           - { name: facebook, label: "Facebook", type: string }
           - { name: instagram, label: "Instagram", type: string }
           - { name: tiktok, label: "TikTok", type: string }
-      - { name: gtm_id, label: "Identifiant Google Tag Manager (GTM-…)", type: string }
+      - { name: gtm_id, label: "Identifiant Google Tag Manager (GTM-…) — facultatif", type: string }
+      - { name: meta_pixel_id, label: "Pixel Meta (numéro du dataset) — visites", type: string }
+      - { name: tiktok_pixel_id, label: "Pixel TikTok (identifiant)", type: string }
       - { name: instagram_widget_id, label: "Identifiant du widget Instagram (Behold)", type: string }
       - { name: turnstile_site_key, label: "Clé de site Cloudflare Turnstile (anti-robots)", type: string }
       - { name: footer_text, label: "Texte du pied de page", type: string }

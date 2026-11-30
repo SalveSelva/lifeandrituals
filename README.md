@@ -51,6 +51,8 @@ En plus du pixel (dans le navigateur, via Google Tag Manager), chaque paiement S
 directement à Meta par le serveur (`worker/meta.js`). Meta reçoit ainsi l'achat même si le visiteur
 bloque les cookies ou ferme la page, avec son email chiffré, ce qui améliore le ciblage des pubs. Gratuit.
 
+**Pixels des visites** : le pixel Meta et le pixel TikTok sont intégrés directement (Réglages du site : « Pixel Meta », « Pixel TikTok »), sans Google Tag Manager. Le pixel Meta n'envoie que les visites ; les achats Meta passent uniquement par le serveur. TikTok reçoit l'achat (`CompletePayment`) depuis la page merci.
+
 **Pas de double comptage** : le pixel et le serveur envoient le même numéro (le `session_id` Stripe).
 Dans Google Tag Manager, la balise Meta « Purchase » de la page merci doit utiliser ce numéro comme
 `eventID` : `fbq('track', 'Purchase', {value, currency}, {eventID: <variable dataLayer transaction_id>})`.
