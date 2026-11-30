@@ -176,7 +176,7 @@ components:
               - { name: details, label: "Détails", type: text }
               - { name: button_label, label: "Texte du bouton", type: string }
               - { name: button_url, label: "Lien de paiement Stripe (vide = lien du bouton général)", type: string }
-              - { name: promo_code, label: "Code promo Stripe appliqué automatiquement", type: string }
+              - { name: from, label: "Premier jour du tarif (caché avant)", type: date }
               - { name: until, label: "Dernier jour du tarif (le tarif disparaît ensuite)", type: date }
               - { name: button2_label, label: "Texte du 2e bouton (ex. Payer un acompte)", type: string }
               - { name: button2_url, label: "Lien du 2e bouton (ex. lien Stripe de l'acompte)", type: string }

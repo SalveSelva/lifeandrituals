@@ -38,6 +38,12 @@ Changer une variable en haut du fichier change tout le site.
   avec le numéro de paiement Stripe, une seule fois par paiement.
 - Dans Stripe, pour chaque lien de paiement : « Après le paiement » → « Rediriger vers votre site » :
   `https://www.lifeandrituals.com/events/venus-rising-merci?session_id={CHECKOUT_SESSION_ID}`
+- Un lien Stripe par tarif : ajouter le tarif et le montant à l'adresse de retour, pour que le suivi reçoive la bonne valeur :
+  `…/events/venus-7-seas-merci?session_id={CHECKOUT_SESSION_ID}&tarif=early-bird&montant=1347`
+
+## Tarifs datés
+Dans le bloc « Tarifs », chaque tarif a un « Premier jour » et un « Dernier jour » : il n'est visible qu'entre les deux.
+Pensez aussi à désactiver le lien Stripe d'un tarif expiré (sinon quelqu'un qui a gardé le lien peut encore payer ce prix).
 - Mettre l'identifiant `GTM-…` dans « Réglages du site ».
 
 ## API Conversions Meta (achats envoyés par le serveur)

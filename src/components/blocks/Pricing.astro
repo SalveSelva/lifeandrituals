@@ -1,9 +1,10 @@
 ---
 import { md } from '../../lib/md';
 const { b } = Astro.props;
-// Tarifs promotionnels : « until » = dernier jour du tarif. Le tarif disparaît automatiquement
-// le lendemain (au chargement de la page, et dès la reconstruction suivante du site).
-// « promo_code » : code promo Stripe déjà rempli dans le lien de paiement.
+// Tarifs datés : « from » = premier jour du tarif, « until » = dernier jour.
+// Le tarif n'est visible qu'entre ces deux dates (vérifié au chargement de la page,
+// et dès la reconstruction suivante du site). Chaque tarif a son propre lien Stripe.
+// « promo_code » (facultatif) : code promo Stripe déjà rempli dans le lien de paiement.
 const today = new Date().toISOString().slice(0, 10);
 const day = (d: any) => (d ? (d instanceof Date ? d.toISOString() : String(d)).slice(0, 10) : '');
 const payUrl = (t: any) => {
@@ -12,6 +13,7 @@ const payUrl = (t: any) => {
   return `${url}${url.includes('?') ? '&' : '?'}prefilled_promo_code=${encodeURIComponent(t.promo_code)}`;
 };
 const tiers = (b.tiers ?? []).filter((t: any) => !day(t.until) || day(t.until) >= today);
+const later = (t: any) => !!day(t.from) && day(t.from) > today;
 ---
 <section id={b.anchor || undefined} class:list={['section', `fond-${b.background ?? 'blanc'}`]}>
   <div class="conteneur">
@@ -20,7 +22,7 @@ const tiers = (b.tiers ?? []).filter((t: any) => !day(t.until) || day(t.until) >
     {b.intro && <p class="centre intro">{b.intro}</p>}
     <div class="tarifs">
       {tiers.map((t: any) => (
-        <article class:list={[t.highlight && 'mis-en-avant']} data-until={day(t.until) || undefined}>
+        <article class:list={[t.highlight && 'mis-en-avant']} data-from={day(t.from) || undefined} data-until={day(t.until) || undefined} hidden={later(t)}>
           <h3>{t.name}</h3>
           <p class="prix">{t.price}</p>
           {t.details && <div class="details" set:html={md(t.details)} />}
@@ -32,7 +34,10 @@ const tiers = (b.tiers ?? []).filter((t: any) => !day(t.until) || day(t.until) >
     <script is:inline>
       (function () {
         var d = new Date(), today = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
-        document.querySelectorAll('.tarifs article[data-until]').forEach(function (a) { if (a.dataset.until < today) a.remove(); });
+        document.querySelectorAll('.tarifs article').forEach(function (a) {
+          if (a.dataset.until && a.dataset.until < today) a.remove();
+          else a.hidden = !!(a.dataset.from && a.dataset.from > today);
+        });
       })();
     </script>
     {b.facts?.length > 0 && <dl class="infos">{b.facts.map((f: any) => <div><dt>{f.label}</dt><dd set:html={md(f.value)} /></div>)}</dl>}

@@ -879,6 +879,7 @@ sections:
           ou 3 × 479 € · total : 1 437 €
         button_label: Je prends la mer
         promo_code: VEN7_EARLY
+        from: 2026-12-07
         until: 2027-02-07
         highlight: false
       - name: Tarif plein
@@ -887,7 +888,7 @@ sections:
           À partir du 8 février 2027
           ou 3 × 663 € · total : 1 989 €
         button_label: Je prends la mer
-        until: 2026-11-29
+        from: 2027-02-08
         highlight: false
     notes_title: Paiement en plusieurs fois
     notes: >-
