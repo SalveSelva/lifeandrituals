@@ -27,7 +27,7 @@ sections:
     show_dates: true
     buttons:
       - label: Je prends la mer avec vous
-        url: "#rejoindre"
+        url: "#invest"
         style: plein
       - label: En savoir plus
         url: "#ecole"
@@ -930,7 +930,8 @@ sections:
         pratique et d’intégration entre les rencontres.
     background: clair
     type: list
-  - title: Investissement
+  - anchor: invest
+    title: Investissement
     intro: >-
       Venus Odyssée est exactement la même traversée pour toutes. Les différents
       tarifs récompensent simplement celles qui choisissent de s’engager plus
