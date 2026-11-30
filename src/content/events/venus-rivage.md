@@ -27,7 +27,7 @@ sections:
     show_dates: true
     buttons:
       - label: Je rencontre la Mère avec vous
-        url: "#rejoindre"
+        url: "#invest"
         style: plein
       - label: En savoir plus
         url: "#rivage"
@@ -991,6 +991,7 @@ sections:
     background: clair
     type: list
   - hidden: false
+    anchor: invest
     title: Investissement
     intro: L'offre arrive bientôt ...
     background: blanc
