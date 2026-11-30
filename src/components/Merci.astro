@@ -21,6 +21,8 @@ const cfg = { ev: d.tracking_event, value: d.value, currency: d.currency, item: 
     var data = { event: cfg.ev, transaction_id: sid, value: isNaN(amount) ? cfg.value : amount, currency: cfg.currency, item_name: cfg.item };
     if (q.get('tarif')) data.item_variant = q.get('tarif');
     window.dataLayer.push(data);
+    // TikTok : achat envoyé depuis le navigateur (Meta, lui, reçoit l'achat par le serveur).
+    if (window.ttq) window.ttq.track('CompletePayment', { content_id: cfg.item, value: data.value, currency: cfg.currency }, { event_id: sid });
   })();
 </script>
 <section class="merci section fond-sable centre">
