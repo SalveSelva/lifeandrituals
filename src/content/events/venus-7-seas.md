@@ -1003,7 +1003,6 @@ sections:
         button_label: Je prends la mer
         button_url: https://buy.stripe.com/aFa9AS5cS3iD2gvgtieIw0h
         from: 2027-02-08
-        until: 2026-11-30
         button2_label: Payer un acompte (1/3)
         button2_url: https://buy.stripe.com/28EaEWaxcdXh3kzfpeeIw0k
         highlight: false
