@@ -4,6 +4,7 @@ import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Blocks from '../../components/Blocks.astro';
 import Merci from '../../components/Merci.astro';
+import Conversion from '../../components/Conversion.astro';
 
 export async function getStaticPaths() {
   const events = await getCollection('events', (e) => e.data.published);
@@ -20,6 +21,7 @@ const { kind, d, version, main } = Astro.props as { kind: 'event' | 'merci'; d: 
 {kind === 'event' ? (
   <Base title={`${d.title} ${d.title_line2 ?? ''}`.trim()} description={d.seo_description ?? d.card_summary} image={d.card_image} noindex={!!d.variant_of} version={version} abPage={`/events/${main}/`}>
     <Blocks sections={d.sections} event={d} />
+    <Conversion event={`${d.title} ${d.title_line2 ?? ''}`.trim()} />
   </Base>
 ) : (
   <Base title={d.title} noindex>

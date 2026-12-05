@@ -1,0 +1,186 @@
+---
+// Pages d'événement : bouton « Une question ? » (WhatsApp avec message prérempli)
+// et petite fenêtre de sortie (sondage, ou inscription à la liste si la personne part avant les tarifs).
+// Réglages dans « Réglages du site » : whatsapp, exit_popup, newsletter_signup.
+import site from '../data/site.json';
+const { event = '' } = Astro.props;
+const wa = String((site as any).whatsapp ?? '').replace(/[^0-9]/g, '');
+const cfg = { wa, event, exit: (site as any).exit_popup !== false, news: !!(site as any).newsletter_signup };
+const raisons = [
+  'Ce n’est pas le bon moment pour moi',
+  'Le prix',
+  'La durée (treize lunes)',
+  'Je ne suis pas sûre que ce soit pour moi',
+  'Je n’ai pas trouvé ce que je cherchais',
+];
+---
+{wa && (
+  <button type="button" class="question-flottante" data-ouvre="contact" aria-label="Une question ? Écrire à Jana">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z" /></svg>
+    <span>Une question ?</span>
+  </button>
+)}
+
+{wa && (
+  <dialog class="fenetre" id="fenetre-contact">
+    <button type="button" class="fermer" aria-label="Fermer">×</button>
+    <p class="surtitre">Écrire à Jana</p>
+    <h3>Comment puis-je vous aider ?</h3>
+    <p>Choisissez ce qui vous correspond, WhatsApp s'ouvre avec un message prêt à envoyer.</p>
+    <div class="choix">
+      <button type="button" class="bouton contour" data-wa="tarif">J'ai une difficulté avec le tarif</button>
+      <button type="button" class="bouton contour" data-wa="contenu">J'ai une question sur le contenu</button>
+      <button type="button" class="bouton contour" data-wa="entretien">Je souhaite un entretien individuel</button>
+    </div>
+  </dialog>
+)}
+
+{cfg.exit && (
+  <dialog class="fenetre" id="fenetre-sortie">
+    <button type="button" class="fermer" aria-label="Fermer">×</button>
+    <div data-etape="liste" hidden>
+      <p class="surtitre">Avant de partir</p>
+      <h3>Restons en lien</h3>
+      <p>Recevez les prochaines dates, les ouvertures du Temple et quelques textes de Jana. Pas plus d'un ou deux emails par mois.</p>
+      <form class="liste-form">
+        <input class="saisie" name="prenom" placeholder="Votre prénom" autocomplete="given-name" />
+        <input class="saisie" name="email" type="email" required placeholder="Votre email" autocomplete="email" />
+        <button class="bouton" type="submit">Je m'inscris</button>
+        <p class="petit erreur" hidden></p>
+      </form>
+    </div>
+    <div data-etape="sondage" hidden>
+      <p class="surtitre">Avant de partir</p>
+      <h3>Qu'est-ce qui vous retient ?</h3>
+      <p>Votre réponse, anonyme, nous aide à mieux présenter ce que nous proposons.</p>
+      <div class="choix">
+        {raisons.map((r) => <button type="button" class="bouton contour" data-raison={r}>{r}</button>)}
+        {wa && <button type="button" class="bouton contour" data-raison="J'ai une question" data-ouvre="contact">J'ai une question à poser à Jana</button>}
+      </div>
+      <textarea class="saisie" maxlength="300" rows="2" placeholder="Autre chose ? (facultatif)"></textarea>
+      <button type="button" class="bouton" data-envoie>Envoyer</button>
+    </div>
+    <div data-etape="merci" hidden>
+      <h3>Merci !</h3>
+      <p data-texte></p>
+    </div>
+  </dialog>
+)}
+
+<script is:inline define:vars={{ cfg }}>
+  (function () {
+    var html = document.documentElement, ver = html.dataset.version || 'A', page = html.dataset.abPage || location.pathname;
+    function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+    function note(kind, reason, comment) {
+      var body = JSON.stringify({ p: page, v: ver, k: kind, r: reason || '', c: comment || '', m: depth });
+      if (!(navigator.sendBeacon && navigator.sendBeacon('/api/feedback', body))) fetch('/api/feedback', { method: 'POST', body: body, keepalive: true }).catch(function () {});
+    }
+    function open(d) { if (!d) return; document.querySelectorAll('dialog[open]').forEach(function (x) { x.close(); }); d.showModal(); }
+    document.querySelectorAll('dialog.fenetre').forEach(function (d) {
+      d.querySelector('.fermer').addEventListener('click', function () { d.close(); });
+      d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
+    });
+
+    // --- Contacter Jana par WhatsApp ---
+    var contact = document.getElementById('fenetre-contact');
+    var msgs = {
+      tarif: 'Bonjour Jana, je suis très intéressée par ' + cfg.event + ' mais le tarif est difficile pour moi en ce moment. Pouvons-nous en parler ?',
+      contenu: 'Bonjour Jana, j’ai une question sur le contenu de ' + cfg.event + ' : ',
+      entretien: 'Bonjour Jana, j’aimerais un entretien individuel avant de m’inscrire à ' + cfg.event + '. Quand serais-tu disponible ?',
+    };
+    document.addEventListener('click', function (e) {
+      var t = e.target.closest && e.target.closest('[data-ouvre="contact"]');
+      if (t && contact) { open(contact); if (t.classList.contains('question-flottante')) note('contact', 'ouverture'); }
+    });
+    if (contact) contact.querySelectorAll('[data-wa]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        note('whatsapp', b.dataset.wa);
+        window.open('https://wa.me/' + cfg.wa + '?text=' + encodeURIComponent(msgs[b.dataset.wa]), '_blank', 'noopener');
+        contact.close();
+      });
+    });
+
+    // --- Fenêtre de sortie ---
+    var sortie = document.getElementById('fenetre-sortie');
+    var depth = 0, price = -1, start = Date.now(), paid = false;
+    var marks = [].slice.call(document.querySelectorAll('.suivi-bloc'));
+    marks.forEach(function (m, i) { if (price < 0 && /^Tarifs/.test(m.dataset.nom || '')) price = i; });
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) depth = Math.max(depth, +e.target.dataset.i); }); }, { rootMargin: '0px 0px -25% 0px' });
+      marks.forEach(function (m) { io.observe(m); });
+    }
+    document.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('a[href*="buy.stripe.com"]')) paid = true; }, true);
+    window.conversionEtat = function () { return { depth: depth, price: price, paid: paid, secs: Math.round((Date.now() - start) / 1000) }; };
+    if (!sortie) return;
+    var seen = +store('sortie-vue') || 0;
+    function ready() {
+      return !paid && !document.querySelector('dialog[open]') && Date.now() - start > 45000 && depth >= 3 && Date.now() - seen > 30 * 864e5;
+    }
+    function show() {
+      if (!ready()) return;
+      seen = Date.now(); store('sortie-vue', String(seen));
+      var etape = cfg.news && (price < 0 || depth < price) ? 'liste' : 'sondage';
+      sortie.querySelectorAll('[data-etape]').forEach(function (x) { x.hidden = x.dataset.etape !== etape; });
+      note('sortie', etape === 'liste' ? 'proposition liste' : 'sondage affiché');
+      open(sortie);
+    }
+    // Ordinateur : la souris quitte la page par le haut (vers les onglets ou la croix).
+    document.addEventListener('mouseout', function (e) { if (!e.relatedTarget && e.clientY <= 0) show(); });
+    // Mobile : remontée rapide après une bonne lecture (geste typique avant de quitter).
+    var lastY = scrollY, lastT = Date.now();
+    addEventListener('scroll', function () {
+      var now = Date.now();
+      if (now - lastT > 250) {
+        if (matchMedia('(pointer: coarse)').matches && lastY - scrollY > innerHeight * 1.2 && scrollY > innerHeight) show();
+        lastY = scrollY; lastT = now;
+      }
+    }, { passive: true });
+
+    function merci(texte) {
+      sortie.querySelectorAll('[data-etape]').forEach(function (x) { x.hidden = x.dataset.etape !== 'merci'; });
+      sortie.querySelector('[data-texte]').textContent = texte;
+      setTimeout(function () { sortie.close(); }, 2500);
+    }
+    var choix = '';
+    sortie.querySelectorAll('[data-raison]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        choix = b.dataset.raison;
+        sortie.querySelectorAll('[data-raison]').forEach(function (x) { x.classList.toggle('choisi', x === b); });
+        if (b.dataset.ouvre === 'contact') note('raison', choix);
+      });
+    });
+    var envoi = sortie.querySelector('[data-envoie]');
+    if (envoi) envoi.addEventListener('click', function () {
+      var c = sortie.querySelector('textarea').value.trim();
+      if (!choix && !c) return;
+      note('raison', choix || 'Autre', c);
+      merci('Votre réponse nous aide beaucoup.');
+    });
+    var form = sortie.querySelector('.liste-form');
+    if (form) form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var err = form.querySelector('.erreur'); err.hidden = true;
+      fetch('/api/newsletter', { method: 'POST', headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ prenom: form.prenom.value.trim(), email: form.email.value.trim(), source: 'sortie ' + page + ' ' + ver }) })
+        .then(function (r) { if (!r.ok) throw 0; note('liste', 'inscription'); merci('Vérifiez votre boîte mail pour confirmer votre inscription.'); })
+        .catch(function () { err.textContent = 'L’inscription n’a pas fonctionné. Réessayez dans un instant.'; err.hidden = false; });
+    });
+  })();
+</script>
+
+<style is:global>
+  .question-flottante { position: fixed; right: 16px; bottom: 16px; z-index: 30; display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px 10px 12px; border-radius: 999px; border: 0; background: var(--c-prune); color: var(--c-creme); font: 400 15px var(--f-texte); letter-spacing: .03em; box-shadow: 0 6px 20px rgba(0,0,0,.18); cursor: pointer; }
+  .question-flottante:hover { background: var(--c-prune-fonce); }
+  @media (max-width: 600px) { .question-flottante span { display: none; } .question-flottante { padding: 12px; } }
+  dialog.fenetre { width: min(520px, calc(100vw - 32px)); border: 0; padding: 36px 28px 28px; background: var(--c-creme); color: var(--c-encre); text-align: center; box-shadow: 0 20px 60px rgba(0,0,0,.25); }
+  dialog.fenetre::backdrop { background: rgba(40, 25, 32, .55); }
+  dialog.fenetre h3 { font-size: 30px; margin: 4px 0 10px; }
+  dialog.fenetre .fermer { position: absolute; top: 8px; right: 12px; border: 0; background: none; font-size: 28px; line-height: 1; color: var(--c-prune); cursor: pointer; }
+  dialog.fenetre .choix { display: grid; gap: 10px; margin: 18px 0; }
+  dialog.fenetre .choix .bouton { width: 100%; }
+  dialog.fenetre .choix .bouton.choisi { background: var(--c-prune); color: var(--c-creme); }
+  dialog.fenetre .saisie { display: block; width: 100%; box-sizing: border-box; margin: 0 0 10px; font: inherit; font-size: 16px; padding: 11px 14px; border: 1px solid var(--c-sable); background: #fff; color: var(--c-encre); }
+  dialog.fenetre .liste-form { margin-top: 18px; }
+  dialog.fenetre .petit { font-size: 14px; }
+  dialog.fenetre .erreur { color: #a3324e; }
+</style>

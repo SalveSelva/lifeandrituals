@@ -15,6 +15,8 @@ async function setup(db) {
     db.prepare(`CREATE TABLE IF NOT EXISTS purchases (session TEXT PRIMARY KEY, sid TEXT, page TEXT, version TEXT,
       amount INTEGER, currency TEXT, day TEXT, created INTEGER)`),
   ]);
+  await db.prepare(`CREATE TABLE IF NOT EXISTS feedback (id INTEGER PRIMARY KEY AUTOINCREMENT, page TEXT, version TEXT,
+    kind TEXT, reason TEXT, comment TEXT, max_block INTEGER, day TEXT, created INTEGER)`).run();
   // Colonne « version » (test A/B) ajoutée après coup : sans effet si elle existe déjà.
   await db.prepare("ALTER TABLE visits ADD COLUMN version TEXT NOT NULL DEFAULT 'A'").run().catch(() => {});
   ready = true;
@@ -50,6 +52,22 @@ export async function track(request, env) {
   }
   if (Math.random() < 0.01) stmts.push(db.prepare('DELETE FROM visits WHERE updated < ?1').bind(now - 400 * 864e5));
   await db.batch(stmts);
+  return new Response(null, { status: 204 });
+}
+
+// Fenêtre de sortie et bouton WhatsApp : raisons de départ, inscriptions, contacts.
+export async function feedback(request, env) {
+  if (request.method !== 'POST' || !env.STATS) return new Response(null, { status: 204 });
+  let d;
+  try { d = JSON.parse((await request.text()).slice(0, 4000)); } catch { return new Response(null, { status: 204 }); }
+  const page = String(d.p || '');
+  const kind = String(d.k || '');
+  if (!/^\/[\w\-/.]{0,150}$/.test(page) || !['sortie', 'raison', 'liste', 'contact', 'whatsapp'].includes(kind)) return new Response(null, { status: 204 });
+  await setup(env.STATS);
+  const now = Date.now();
+  await env.STATS.prepare('INSERT INTO feedback (page, version, kind, reason, comment, max_block, day, created) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8)')
+    .bind(page, String(d.v || 'A').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 3) || 'A', kind, String(d.r || '').slice(0, 80),
+      String(d.c || '').replace(/\s+/g, ' ').trim().slice(0, 300), int(d.m, 200), new Date(now).toISOString().slice(0, 10), now).run();
   return new Response(null, { status: 204 });
 }
 
@@ -161,6 +179,20 @@ export async function dashboard(request, env) {
       rows += `<tr class="${lossPct >= 15 && i > 0 ? 'alerte' : ''}"><td>${i + 1}</td><td>${esc(names[i] ?? 'Bloc ' + (i + 1))}</td>
         <td><div class="barre"><span style="width:${r}%"></span></div></td><td>${r} %</td><td>${i ? (lost ? `−${lossPct} %` : '—') : ''}</td><td>${stop[i]}</td></tr>`;
       prev = reach; reach -= stop[i];
+    }
+    // Fenêtre de sortie et contacts
+    const fb = (await db.prepare(`SELECT kind, reason, count(*) AS n FROM feedback WHERE page = ?1 AND day >= ?2 GROUP BY kind, reason ORDER BY n DESC`).bind(sel, since).all()).results;
+    const comments = (await db.prepare(`SELECT day, version, reason, comment FROM feedback WHERE page = ?1 AND day >= ?2 AND comment != '' ORDER BY created DESC LIMIT 20`).bind(sel, since).all()).results;
+    if (fb.length) {
+      const count = (k, r) => fb.filter((x) => x.kind === k && (r == null || x.reason === r)).reduce((s, x) => s + x.n, 0);
+      const waLabel = { tarif: 'Difficulté avec le tarif', contenu: 'Question sur le contenu', entretien: 'Entretien individuel' };
+      const shown = count('sortie');
+      body += `<h2>Avant de partir</h2>
+      <p class="resume">Fenêtre de sortie affichée <b>${shown}</b> fois · <b>${count('raison')}</b> réponses · <b>${count('liste')}</b> inscriptions à la liste</p>
+      <table class="liste"><tr><th>Raison donnée</th><th>Réponses</th></tr>${fb.filter((x) => x.kind === 'raison').map((x) => `<tr><td>${esc(x.reason)}</td><td>${x.n}</td></tr>`).join('') || '<tr><td colspan="2">Pas encore de réponse.</td></tr>'}</table>
+      ${comments.length ? `<table class="liste"><tr><th>Date</th><th>Version</th><th>Raison</th><th>Commentaire</th></tr>${comments.map((c) => `<tr><td>${esc(c.day)}</td><td>${esc(c.version)}</td><td>${esc(c.reason)}</td><td>${esc(c.comment)}</td></tr>`).join('')}</table>` : ''}
+      <h2>Contacts WhatsApp</h2>
+      <table class="liste"><tr><th>Choix</th><th>Clics</th></tr>${Object.keys(waLabel).map((k) => `<tr><td>${waLabel[k]}</td><td>${count('whatsapp', k)}</td></tr>`).join('')}</table>`;
     }
     body += `<h2>${esc(sel)}${vers.length > 1 ? ' · version ' + esc(curV) : ''}</h2>
     <p class="resume"><b>${tot.v}</b> visites · <b>${tot.p ?? 0}</b> clics vers le paiement (${pct(tot.p, tot.v)} %) · temps moyen <b>${Math.round((tot.t ?? 0) / 60 * 10) / 10}</b> min</p>

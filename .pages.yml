@@ -348,6 +348,9 @@ content:
       - { name: instagram_widget_id, label: "Identifiant du widget Instagram (Behold)", type: string }
       - { name: turnstile_site_key, label: "Clé de site Cloudflare Turnstile (anti-robots)", type: string }
       - { name: footer_text, label: "Texte du pied de page", type: string }
+      - { name: whatsapp, label: "Numéro WhatsApp de Jana pour le bouton « Une question ? » (format +55…, vide = bouton caché)", type: string }
+      - { name: exit_popup, label: "Pages d'événement : petite fenêtre quand une visiteuse s'apprête à partir", type: boolean }
+      - { name: newsletter_signup, label: "Dans cette fenêtre, proposer l'inscription à la liste (si elle part avant les tarifs)", type: boolean }
 
   - name: bio
     label: "Biographie de Jana"

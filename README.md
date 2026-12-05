@@ -115,3 +115,11 @@ Pour ne pas compter vos propres visites : ouvrez une fois `https://www.lifeandri
 6. Fin du test : décocher « Visible sur le site » sur la variante (ou la supprimer), et reporter la version gagnante dans la page principale.
 
 Les achats sont reliés grâce au paramètre `client_reference_id` ajouté automatiquement aux liens Stripe et lu par le webhook Stripe déjà en place.
+
+## Fenêtre de sortie et bouton « Une question ? » (pages d'événement)
+- **Fenêtre de sortie** : une seule fois par mois et par visiteuse, seulement après 45 s sur la page et un peu de lecture,
+  quand la souris part vers le haut (ordinateur) ou après une remontée rapide (mobile). Jamais après un clic vers le paiement.
+  Si la personne part avant les tarifs et que « proposer l'inscription à la liste » est coché : inscription (route `/api/newsletter`, Brevo).
+  Sinon : petit sondage « Qu'est-ce qui vous retient ? ». Réponses dans `/stats`.
+- **Bouton « Une question ? »** (en bas à droite) : affiché quand le numéro WhatsApp est rempli dans « Réglages du site ».
+  Trois choix (tarif, contenu, entretien) qui ouvrent WhatsApp avec un message prérempli. Clics comptés dans `/stats`.
