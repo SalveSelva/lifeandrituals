@@ -78,6 +78,8 @@ export async function purchaseEvent(session) {
   };
 }
 
+import { recordPurchase } from './stats.js';
+
 export async function stripeWebhook(request, env) {
   if (request.method !== 'POST') return new Response('Méthode non autorisée', { status: 405 });
   const payload = await request.text();
@@ -90,6 +92,8 @@ export async function stripeWebhook(request, env) {
     return ok('Ignoré : type');
   const session = evt.data?.object ?? {};
   if (session.payment_status !== 'paid') return ok('Ignoré : pas encore payé');
+  // Statistiques : relie l'achat à la visite (et à la version du test A/B) via client_reference_id.
+  await recordPurchase(env, session).catch((e) => console.error('stats achat', e));
   if (env.META_SITE_DOMAIN && !String(session.success_url ?? '').includes(env.META_SITE_DOMAIN))
     return ok('Ignoré : autre site');
   if (!env.META_PIXEL_ID || !env.META_ACCESS_TOKEN) return ok('Ignoré : Meta pas configuré');

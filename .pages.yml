@@ -278,6 +278,8 @@ content:
       - { name: title, label: "Titre", type: string, required: true }
       - { name: title_line2, label: "Titre, 2e ligne", type: string }
       - { name: published, label: "Visible sur le site", type: boolean, default: true }
+      - { name: variant_of, label: "Test A/B : autre version de la page (nom du fichier, ex. venus-7-seas). Vide pour une page normale.", type: string }
+      - { name: variant_name, label: "Test A/B : nom de la version (B, C…)", type: string }
       - { name: date_start, label: "Date de début", type: date, required: true }
       - { name: date_end, label: "Date de fin (vide si un seul jour)", type: date }
       - { name: time, label: "Horaires (ex. 9h00 — 18h30)", type: string }

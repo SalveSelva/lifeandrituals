@@ -6,7 +6,7 @@ import Section from '../../components/Section.astro';
 import EventCard from '../../components/EventCard.astro';
 import { isUpcoming } from '../../lib/dates';
 // Les événements passés restent en ligne et apparaissent ici, sous les prochains.
-const past = (await getCollection('events', (e) => e.data.published && !isUpcoming(e.data)))
+const past = (await getCollection('events', (e) => e.data.published && !e.data.variant_of && !isUpcoming(e.data)))
   .sort((a, b) => +b.data.date_start - +a.data.date_start);
 ---
 <Base title="Événements">

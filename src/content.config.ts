@@ -19,6 +19,9 @@ const events = defineCollection({
     card_summary: z.string().optional(),
     card_image: z.string().optional(),
     seo_description: z.string().optional(),
+    // Test A/B : cette page est une autre version de la page indiquée (nom de fichier, ex. venus-7-seas).
+    variant_of: z.string().optional().nullable(),
+    variant_name: z.string().optional().nullable(),
     sections,
   }).passthrough(),
 });

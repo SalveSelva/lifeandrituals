@@ -12,7 +12,11 @@ async function setup(db) {
       secs INTEGER NOT NULL DEFAULT 0, src TEXT, dev TEXT, updated INTEGER NOT NULL, PRIMARY KEY (sid, page))`),
     db.prepare('CREATE INDEX IF NOT EXISTS visits_page_day ON visits (page, day)'),
     db.prepare('CREATE TABLE IF NOT EXISTS pages (page TEXT PRIMARY KEY, names TEXT NOT NULL, updated INTEGER NOT NULL)'),
+    db.prepare(`CREATE TABLE IF NOT EXISTS purchases (session TEXT PRIMARY KEY, sid TEXT, page TEXT, version TEXT,
+      amount INTEGER, currency TEXT, day TEXT, created INTEGER)`),
   ]);
+  // Colonne « version » (test A/B) ajoutée après coup : sans effet si elle existe déjà.
+  await db.prepare("ALTER TABLE visits ADD COLUMN version TEXT NOT NULL DEFAULT 'A'").run().catch(() => {});
   ready = true;
 }
 
@@ -26,25 +30,49 @@ export async function track(request, env) {
   const sid = String(d.s || '');
   if (!/^\/[\w\-/.]{0,150}$/.test(page) || !/^[a-z0-9]{6,40}$/.test(sid)) return new Response(null, { status: 204 });
   const n = int(d.n, 200);
+  const ver = String(d.v || 'A').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 3) || 'A';
   const now = Date.now();
   const db = env.STATS;
   await setup(db);
   const stmts = [
-    db.prepare(`INSERT INTO visits (sid, page, day, max_block, n_blocks, pay, secs, src, dev, updated)
-      VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10)
+    db.prepare(`INSERT INTO visits (sid, page, day, max_block, n_blocks, pay, secs, src, dev, updated, version)
+      VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11)
       ON CONFLICT (sid, page) DO UPDATE SET max_block = max(max_block, excluded.max_block),
-        n_blocks = excluded.n_blocks, pay = max(pay, excluded.pay), secs = max(secs, excluded.secs), updated = excluded.updated`)
+        n_blocks = excluded.n_blocks, pay = max(pay, excluded.pay), secs = max(secs, excluded.secs), updated = excluded.updated,
+        version = excluded.version`)
       .bind(sid, page, new Date(now).toISOString().slice(0, 10), Math.min(int(d.m, 200), n), n, d.c ? 1 : 0,
-        int(d.t, 86400), String(d.src || 'direct').slice(0, 40), d.d === 'mobile' ? 'mobile' : 'ordinateur', now),
+        int(d.t, 86400), String(d.src || 'direct').slice(0, 40), d.d === 'mobile' ? 'mobile' : 'ordinateur', now, ver),
   ];
   if (Array.isArray(d.names) && d.names.length === n) {
     const names = JSON.stringify(d.names.map((x) => String(x).slice(0, 90)));
     stmts.push(db.prepare(`INSERT INTO pages (page, names, updated) VALUES (?1, ?2, ?3)
-      ON CONFLICT (page) DO UPDATE SET names = excluded.names, updated = excluded.updated`).bind(page, names, now));
+      ON CONFLICT (page) DO UPDATE SET names = excluded.names, updated = excluded.updated`).bind(`${page}#${ver}`, names, now));
   }
   if (Math.random() < 0.01) stmts.push(db.prepare('DELETE FROM visits WHERE updated < ?1').bind(now - 400 * 864e5));
   await db.batch(stmts);
   return new Response(null, { status: 204 });
+}
+
+// Achat Stripe (appelé par le webhook) : client_reference_id = lr_<visite>_<page>_<version>, ajouté par le site.
+export async function recordPurchase(env, session) {
+  if (!env.STATS) return;
+  const m = String(session.client_reference_id || '').match(/^lr_([a-z0-9]{6,40})_([a-z0-9-]{1,120})_([A-Z0-9]{1,3})$/);
+  if (!m) return;
+  await setup(env.STATS);
+  const created = (session.created ? session.created * 1000 : Date.now());
+  await env.STATS.prepare(`INSERT OR IGNORE INTO purchases (session, sid, page, version, amount, currency, day, created)
+    VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8)`)
+    .bind(String(session.id), m[1], m[2] === 'site' ? '/' : `/events/${m[2]}/`, m[3], int(session.amount_total, 1e9),
+      String(session.currency || 'eur').toUpperCase(), new Date(created).toISOString().slice(0, 10), created).run();
+}
+
+// Test statistique simple (deux proportions) : la version fait-elle mieux ou moins bien que A ?
+function verdict(a, an, b, bn) {
+  if (an < 100 || bn < 100) return 'pas encore assez de visites';
+  const p = (a + b) / (an + bn), se = Math.sqrt(p * (1 - p) * (1 / an + 1 / bn));
+  if (!se) return 'pas de différence nette';
+  const z = (b / bn - a / an) / se;
+  return z > 1.96 ? 'meilleure que A' : z < -1.96 ? 'moins bonne que A' : 'pas de différence nette';
 }
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -76,25 +104,54 @@ export async function dashboard(request, env) {
 
   const pagesRes = await db.prepare(`SELECT page, count(*) AS v, sum(pay) AS p FROM visits WHERE ${w} GROUP BY page ORDER BY v DESC`).bind(...args).all();
   const pages = pagesRes.results;
+  const buys = Object.fromEntries((await db.prepare('SELECT page, count(*) AS n FROM purchases WHERE day >= ?1 GROUP BY page').bind(since).all()).results.map((r) => [r.page, r.n]));
   const sel = url.searchParams.get('page') || pages[0]?.page || '';
   const srcs = (await db.prepare('SELECT src, count(*) AS v FROM visits WHERE day >= ?1 GROUP BY src ORDER BY v DESC LIMIT 15').bind(since).all()).results;
 
-  const link = (o) => { const u = new URLSearchParams({ jours: days, page: sel, source: src, appareil: dev, ...o }); for (const [k, v] of [...u]) if (!v) u.delete(k); return '/stats?' + u; };
+  const verSel = (url.searchParams.get('version') || '').toUpperCase();
+  const link = (o) => { const u = new URLSearchParams({ jours: days, page: sel, source: src, appareil: dev, version: verSel, ...o }); for (const [k, v] of [...u]) if (!v) u.delete(k); return '/stats?' + u; };
   const opt = (k, v, label, cur) => `<a class="${String(cur) === String(v) ? 'on' : ''}" href="${esc(link({ [k]: v }))}">${esc(label)}</a>`;
   let body = `<h1>Lecture des pages</h1>
   <p class="filtres">Période : ${[7, 30, 90, 365].map((d) => opt('jours', d, d === 365 ? '1 an' : d + ' jours', days)).join('')}</p>
   <p class="filtres">Appareil : ${opt('appareil', '', 'tous', dev)}${opt('appareil', 'mobile', 'mobile', dev)}${opt('appareil', 'ordinateur', 'ordinateur', dev)}</p>
   <p class="filtres">Source : ${opt('source', '', 'toutes', src)}${srcs.map((s) => opt('source', s.src, `${s.src} (${s.v})`, src)).join('')}</p>
-  <table class="liste"><tr><th>Page</th><th>Visites</th><th>Clics paiement</th></tr>
-  ${pages.map((p) => `<tr class="${p.page === sel ? 'on' : ''}"><td><a href="${esc(link({ page: p.page }))}">${esc(p.page)}</a></td><td>${p.v}</td><td>${p.p} (${pct(p.p, p.v)} %)</td></tr>`).join('') || '<tr><td colspan="3">Aucune visite sur cette période.</td></tr>'}
+  <table class="liste"><tr><th>Page</th><th>Visites</th><th>Clics paiement</th><th>Achats</th></tr>
+  ${pages.map((p) => `<tr class="${p.page === sel ? 'on' : ''}"><td><a href="${esc(link({ page: p.page, version: '' }))}">${esc(p.page)}</a></td><td>${p.v}</td><td>${p.p} (${pct(p.p, p.v)} %)</td><td>${buys[p.page] ?? 0}</td></tr>`).join('') || '<tr><td colspan="4">Aucune visite sur cette période.</td></tr>'}
   </table>`;
 
   if (sel) {
-    const a2 = [...args, sel], ws = `${w} AND page = ?${a2.length}`;
+    // Comparaison des versions (test A/B)
+    const a1 = [...args, sel], w1 = `${w} AND page = ?${a1.length}`;
+    const vrows = (await db.prepare(`SELECT version, count(*) AS v, sum(pay) AS p, avg(secs) AS t FROM visits WHERE ${w1} GROUP BY version ORDER BY version`).bind(...a1).all()).results;
+    const prow = Object.fromEntries((await db.prepare('SELECT version, count(*) AS n, sum(amount) AS a FROM purchases WHERE page = ?1 AND day >= ?2 GROUP BY version').bind(sel, since).all()).results.map((r) => [r.version, r]));
+    const names0 = {};
+    for (const r of vrows) { const pg = await db.prepare('SELECT names FROM pages WHERE page = ?1 OR page = ?2 ORDER BY length(page) DESC LIMIT 1').bind(`${sel}#${r.version}`, r.version === 'A' ? sel : '-').first(); names0[r.version] = pg ? JSON.parse(pg.names) : []; }
+    const reachPrice = async (v) => {
+      const i = (names0[v] || []).findIndex((x) => x.startsWith('Tarifs'));
+      if (i < 0) return null;
+      const r = await db.prepare(`SELECT count(*) AS n FROM visits WHERE ${w1} AND version = ?${a1.length + 1} AND max_block >= ?${a1.length + 2}`).bind(...a1, v, i).first();
+      return r.n;
+    };
+    if (vrows.length > 1) {
+      const A = vrows.find((r) => r.version === 'A') || vrows[0];
+      let tr = '';
+      for (const r of vrows) {
+        const rp = await reachPrice(r.version), pr = prow[r.version] || { n: 0, a: 0 };
+        tr += `<tr><td><b>${esc(r.version)}</b></td><td>${r.v}</td><td>${rp == null ? '—' : pct(rp, r.v) + ' %'}</td><td>${r.p} (${pct(r.p, r.v)} %)</td>
+          <td>${pr.n} (${Math.round((pr.n / (r.v || 1)) * 1000) / 10} %)</td><td>${Math.round((pr.a || 0) / 100).toLocaleString('fr-FR')} €</td>
+          <td>${r === A ? 'référence' : esc(verdict(A.p, A.v, r.p, r.v))}</td></tr>`;
+      }
+      body += `<h2>Test A/B · ${esc(sel)}</h2>
+      <table class="liste"><tr><th>Version</th><th>Visites</th><th>Arrivent aux tarifs</th><th>Clics paiement</th><th>Achats</th><th>Montant</th><th>Verdict (clics paiement)</th></tr>${tr}</table>
+      <p class="note">Le verdict compare les clics vers le paiement de chaque version à ceux de A (seuil statistique de 95 %), à partir de 100 visites par version. Les achats sont comptés grâce au webhook Stripe.</p>`;
+    }
+    const vers = vrows.map((r) => r.version);
+    const curV = vers.includes(verSel) ? verSel : vers.includes('A') ? 'A' : vers[0] || 'A';
+    if (vers.length > 1) body += `<p class="filtres">Lecture bloc par bloc de la version : ${vers.map((v) => opt('version', v, v, curV)).join('')}</p>`;
+    const a2 = [...args, sel, curV], ws = `${w} AND page = ?${a2.length - 1} AND version = ?${a2.length}`;
     const tot = await db.prepare(`SELECT count(*) AS v, sum(pay) AS p, avg(secs) AS t FROM visits WHERE ${ws}`).bind(...a2).first();
     const deep = (await db.prepare(`SELECT max_block AS m, count(*) AS v, sum(pay) AS p FROM visits WHERE ${ws} GROUP BY max_block`).bind(...a2).all()).results;
-    const pg = await db.prepare('SELECT names FROM pages WHERE page = ?1').bind(sel).first();
-    const names = pg ? JSON.parse(pg.names) : [];
+    const names = names0[curV] || [];
     const n = Math.max(names.length, ...deep.map((r) => r.m + 1), 0);
     const stop = Array(n).fill(0), payAt = Array(n).fill(0);
     for (const r of deep) { stop[r.m] += r.v; payAt[r.m] += r.p; }
@@ -105,7 +162,7 @@ export async function dashboard(request, env) {
         <td><div class="barre"><span style="width:${r}%"></span></div></td><td>${r} %</td><td>${i ? (lost ? `−${lossPct} %` : '—') : ''}</td><td>${stop[i]}</td></tr>`;
       prev = reach; reach -= stop[i];
     }
-    body += `<h2>${esc(sel)}</h2>
+    body += `<h2>${esc(sel)}${vers.length > 1 ? ' · version ' + esc(curV) : ''}</h2>
     <p class="resume"><b>${tot.v}</b> visites · <b>${tot.p ?? 0}</b> clics vers le paiement (${pct(tot.p, tot.v)} %) · temps moyen <b>${Math.round((tot.t ?? 0) / 60 * 10) / 10}</b> min</p>
     <table class="blocs"><tr><th>#</th><th>Bloc</th><th colspan="2">Visites qui l’atteignent</th><th>Perte</th><th>S’arrêtent ici</th></tr>${rows}</table>
     <p class="note">« Perte » : part des visiteuses qui ont lu le bloc précédent mais n’arrivent pas à celui-ci. Les lignes en rose perdent 15 % ou plus.

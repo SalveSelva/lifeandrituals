@@ -105,3 +105,13 @@ Pour chaque page : nombre de visites, clics vers le paiement Stripe, et pour cha
 et celles qui s'arrêtent là. Filtres par période, appareil et source (facebook, tiktok, instagram…).
 Anonyme et sans cookie : pas d'adresse IP, pas d'identifiant durable (un onglet = une visite). Données dans la base D1 « lifeandrituals-stats ».
 Pour ne pas compter vos propres visites : ouvrez une fois `https://www.lifeandrituals.com/?nostats` sur chaque appareil (`?stats` pour annuler).
+
+## Test A/B (plusieurs versions d'une page)
+1. Dupliquer la page de l'événement (ou demander à Claude), par exemple `venus-7-seas-b.md`.
+2. Dans la copie, remplir « Test A/B : autre version de la page » = `venus-7-seas` et « nom de la version » = `B`, puis modifier ce que l'on veut tester.
+3. Toutes les pubs pointent vers l'adresse normale `/events/venus-7-seas`. Le site tire au sort A ou B pour chaque visiteuse (même version si elle revient, cookie de 30 jours sans donnée personnelle). La variante n'apparaît ni dans les listes, ni dans Google.
+4. Voir une version précise : `/events/venus-7-seas?version=b`.
+5. Résultats dans `/stats` : visites, arrivée aux tarifs, clics paiement, achats et montant par version, avec un verdict statistique à partir de 100 visites par version.
+6. Fin du test : décocher « Visible sur le site » sur la variante (ou la supprimer), et reporter la version gagnante dans la page principale.
+
+Les achats sont reliés grâce au paramètre `client_reference_id` ajouté automatiquement aux liens Stripe et lu par le webhook Stripe déjà en place.

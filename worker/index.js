@@ -13,6 +13,7 @@
 import { EmailMessage } from 'cloudflare:email';
 import { stripeWebhook } from './meta.js';
 import { track, dashboard } from './stats.js';
+import { abTest } from './ab.js';
 
 const json = (data, status = 200) =>
   new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json; charset=utf-8' } });
@@ -112,6 +113,10 @@ export default {
     if (url.pathname === '/api/stripe-webhook') return stripeWebhook(request, env);
     if (url.pathname === '/api/t') return track(request, env);
     if (url.pathname === '/stats' || url.pathname === '/stats/') return dashboard(request, env);
+    if (url.pathname.startsWith('/events/')) {
+      const ab = await abTest(request, env);
+      if (ab) return ab;
+    }
     return env.ASSETS.fetch(request);
   },
 };

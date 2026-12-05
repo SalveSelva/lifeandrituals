@@ -7,16 +7,18 @@ import Merci from '../../components/Merci.astro';
 
 export async function getStaticPaths() {
   const events = await getCollection('events', (e) => e.data.published);
+  // Test A/B : version de chaque page (A = page principale, B, C… = variantes cachées).
+  const ver = (e: any) => (e.data.variant_of ? String(e.data.variant_name || e.id.split('-').pop()).toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 3) || 'B' : 'A');
   const thanks = await getCollection('merci');
   return [
-    ...events.map((e) => ({ params: { slug: e.id }, props: { kind: 'event', d: e.data } })),
+    ...events.map((e) => ({ params: { slug: e.id }, props: { kind: 'event', d: e.data, version: ver(e), main: e.data.variant_of || e.id } })),
     ...thanks.map((t) => ({ params: { slug: t.id }, props: { kind: 'merci', d: t.data } })),
   ];
 }
-const { kind, d } = Astro.props as { kind: 'event' | 'merci'; d: any };
+const { kind, d, version, main } = Astro.props as { kind: 'event' | 'merci'; d: any; version?: string; main?: string };
 ---
 {kind === 'event' ? (
-  <Base title={`${d.title} ${d.title_line2 ?? ''}`.trim()} description={d.seo_description ?? d.card_summary} image={d.card_image}>
+  <Base title={`${d.title} ${d.title_line2 ?? ''}`.trim()} description={d.seo_description ?? d.card_summary} image={d.card_image} noindex={!!d.variant_of} version={version} abPage={`/events/${main}/`}>
     <Blocks sections={d.sections} event={d} />
   </Base>
 ) : (

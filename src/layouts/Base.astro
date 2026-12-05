@@ -2,8 +2,8 @@
 import Suivi from '../components/Suivi.astro';
 import '../styles/theme.css';
 import site from '../data/site.json';
-interface Props { title: string; description?: string; noindex?: boolean; image?: string }
-const { title, description = site.description, noindex = false, image } = Astro.props;
+interface Props { title: string; description?: string; noindex?: boolean; image?: string; version?: string; abPage?: string }
+const { title, description = site.description, noindex = false, image, version, abPage } = Astro.props;
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 const gtm = site.gtm_id;
 // Pixels publicitaires (visites). Les achats Meta sont envoyés par le serveur (worker/meta.js),
@@ -13,7 +13,7 @@ const tiktokPixel = (site as any).tiktok_pixel_id;
 const fullTitle = title === 'Accueil' ? site.name : `${title} | ${site.name}`;
 ---
 <!doctype html>
-<html lang="fr">
+<html lang="fr" data-version={version} data-ab-page={abPage}>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />

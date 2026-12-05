@@ -7,23 +7,29 @@
 ---
 <script is:inline>
   (function () {
+    var html = document.documentElement, ver = html.dataset.version || '', page = html.dataset.abPage || location.pathname;
+    var sid;
+    try { sid = sessionStorage.getItem('sid'); if (!sid) { sid = Math.random().toString(36).slice(2, 14) + Date.now().toString(36); sessionStorage.setItem('sid', sid); } } catch (e) { sid = Math.random().toString(36).slice(2, 14); }
+    // Liens Stripe : on ajoute une référence anonyme (visite + page + version) pour relier l'achat aux statistiques.
+    var slug = (page.match(/^\/events\/([a-z0-9-]+)/) || [])[1] || 'site';
+    document.querySelectorAll('a[href*="buy.stripe.com"]').forEach(function (a) {
+      try { var u = new URL(a.href); u.searchParams.set('client_reference_id', ('lr_' + sid + '_' + slug + '_' + (ver || 'A')).slice(0, 200)); a.href = u.href; } catch (e) {}
+    });
+    var q = new URLSearchParams(location.search);
     try {
-      var q = new URLSearchParams(location.search);
       if (q.has('nostats')) localStorage.setItem('nostats', '1');
       if (q.has('stats')) localStorage.removeItem('nostats');
       if (localStorage.getItem('nostats')) return;
     } catch (e) {}
     var marks = [].slice.call(document.querySelectorAll('.suivi-bloc'));
     if (!marks.length || !('IntersectionObserver' in window) || /bot|crawl|spider|preview/i.test(navigator.userAgent)) return;
-    var sid;
-    try { sid = sessionStorage.getItem('sid'); if (!sid) { sid = Math.random().toString(36).slice(2, 14) + Date.now().toString(36); sessionStorage.setItem('sid', sid); } } catch (e) { sid = Math.random().toString(36).slice(2, 14); }
     var src = '';
     try {
       src = q.get('utm_source') || (q.has('fbclid') ? 'facebook' : q.has('ttclid') ? 'tiktok' : q.has('gclid') ? 'google' : '');
       if (!src && document.referrer && new URL(document.referrer).hostname !== location.hostname) src = new URL(document.referrer).hostname.replace(/^www\./, '');
       if (src) sessionStorage.setItem('src', src); else src = sessionStorage.getItem('src') || 'direct';
     } catch (e) { src = src || 'direct'; }
-    var st = { p: location.pathname, s: sid, m: 0, n: marks.length, c: 0, t: 0, src: src.slice(0, 40), d: innerWidth < 768 ? 'mobile' : 'ordinateur', names: marks.map(function (m) { return m.dataset.nom; }) };
+    var st = { p: page, v: ver, s: sid, m: 0, n: marks.length, c: 0, t: 0, src: src.slice(0, 40), d: innerWidth < 768 ? 'mobile' : 'ordinateur', names: marks.map(function (m) { return m.dataset.nom; }) };
     var active = Date.now(), timer = null, sentNames = false;
     function tick() { if (active) { st.t += Math.round((Date.now() - active) / 1000); active = document.hidden ? 0 : Date.now(); } }
     function send() {
@@ -33,6 +39,7 @@
       if (!ok) fetch('/api/t', { method: 'POST', body: JSON.stringify(body), keepalive: true }).catch(function () {});
       sentNames = true;
     }
+    window.suiviSend = send; window.suiviEtat = st;
     function later() { clearTimeout(timer); timer = setTimeout(send, 2500); }
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (e) { if (e.isIntersecting) { var i = +e.target.dataset.i; if (i > st.m) { st.m = i; later(); } io.unobserve(e.target); } });
