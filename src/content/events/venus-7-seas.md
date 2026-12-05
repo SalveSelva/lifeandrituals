@@ -979,7 +979,7 @@ sections:
         button_label: Je prends la mer
         button_url: https://buy.stripe.com/5kQ4gy5cS1avaN15OEeIw0j
         from: 2026-11-30
-        until: 2026-12-06
+        until: 2026-12-08
         button2_label: Payer un acompte (1/3)
         button2_url: https://buy.stripe.com/7sY28q6gWbP9f3helaeIw0m
         highlight: true
@@ -990,7 +990,7 @@ sections:
           ou 3 × 479 € · total : 1 437 €
         button_label: Je prends la mer
         button_url: https://buy.stripe.com/6oUbJ0fRw4mH9IX90QeIw0i
-        from: 2026-12-07
+        from: 2026-12-04
         until: 2027-02-07
         button2_label: Payer un acompte (1/3)
         button2_url: https://buy.stripe.com/14A4gy20G3iDbR53GweIw0l
@@ -1002,8 +1002,8 @@ sections:
           ou 3 × 663 € · total : 1 989 €
         button_label: Je prends la mer
         button_url: https://buy.stripe.com/aFa9AS5cS3iD2gvgtieIw0h
-        from: 2027-02-08
-        until: 2026-11-30
+        from: 2026-12-03
+        until: 2027-12-31
         button2_label: Payer un acompte (1/3)
         button2_url: https://buy.stripe.com/28EaEWaxcdXh3kzfpeeIw0k
         highlight: false
