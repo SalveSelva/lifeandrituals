@@ -46,6 +46,7 @@ const raisons = [
         <input class="saisie" name="prenom" placeholder="Votre prénom" autocomplete="given-name" />
         <input class="saisie" name="email" type="email" required placeholder="Votre email" autocomplete="email" />
         <button class="bouton" type="submit">Je m'inscris</button>
+        <p class="petit">Désinscription en un clic, à tout moment.</p>
         <p class="petit erreur" hidden></p>
       </form>
     </div>
@@ -162,7 +163,7 @@ const raisons = [
       var err = form.querySelector('.erreur'); err.hidden = true;
       fetch('/api/newsletter', { method: 'POST', headers: { 'content-type': 'application/json' },
         body: JSON.stringify({ prenom: form.prenom.value.trim(), email: form.email.value.trim(), source: 'sortie ' + page + ' ' + ver }) })
-        .then(function (r) { if (!r.ok) throw 0; note('liste', 'inscription'); merci('Vérifiez votre boîte mail pour confirmer votre inscription.'); })
+        .then(function (r) { if (!r.ok) throw 0; note('liste', 'inscription'); merci('Merci, c\'est noté ! Vous recevrez les prochaines nouvelles de Life&Rituals.'); })
         .catch(function () { err.textContent = 'L’inscription n’a pas fonctionné. Réessayez dans un instant.'; err.hidden = false; });
     });
   })();
