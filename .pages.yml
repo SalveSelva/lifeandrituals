@@ -271,7 +271,7 @@ content:
     path: src/content/events
     filename: "{fields.title}-{fields.title_line2}.md"
     view:
-      fields: [title, title_line2, date_start, published]
+      fields: [title, title_line2, variant_name, date_start, published]
       primary: title
       sort: [date_start]
     fields:
