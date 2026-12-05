@@ -44,9 +44,12 @@ Changer une variable en haut du fichier change tout le site.
   `…/events/venus-7-seas-merci?session_id={CHECKOUT_SESSION_ID}&tarif=early-bird&montant=1347`
 
 ## Tarifs datés
-Dans le bloc « Tarifs », chaque tarif a un « Premier jour » et un « Dernier jour » : il n'est visible qu'entre les deux.
-Pensez aussi à désactiver le lien Stripe d'un tarif expiré (sinon quelqu'un qui a gardé le lien peut encore payer ce prix).
-- Mettre l'identifiant `GTM-…` dans « Réglages du site ».
+Dans le bloc « Tarifs », chaque tarif a une date « Offre valable jusqu'au » : il est affiché jusqu'à ce jour inclus, puis disparaît.
+Sans date, il est affiché en permanence.
+
+Mode dynamique (champ « Mode dynamique : heures offertes… », ex. 48) : une visiteuse qui a vu un tarif avant sa fin
+et revient après reçoit, pour elle seule, 48 h de plus (une fois, pour le dernier tarif expiré qu'elle a vu),
+avec la mention « Offre prolongée pour vous : encore X heures ». Le lien Stripe de ce tarif doit donc rester actif.
 
 ## API Conversions Meta (achats envoyés par le serveur)
 En plus du pixel (dans le navigateur, via Google Tag Manager), chaque paiement Stripe réussi est envoyé

@@ -1,9 +1,11 @@
 ---
 import { md } from '../../lib/md';
 const { b } = Astro.props;
-// Tarifs datés : « from » = premier jour du tarif, « until » = dernier jour.
-// Le tarif n'est visible qu'entre ces deux dates (vérifié au chargement de la page,
-// et dès la reconstruction suivante du site). Chaque tarif a son propre lien Stripe.
+// « Offre valable jusqu'au » (until) : le tarif est affiché jusqu'à ce jour inclus, puis disparaît.
+// Sans date, le tarif est affiché en permanence.
+// Mode dynamique (extension_hours, ex. 48) : une visiteuse qui a déjà vu un tarif avant sa fin
+// et revient après reçoit, pour elle seule, ce nombre d'heures en plus (une seule fois, et seulement
+// pour le dernier tarif expiré qu'elle a vu). Mémorisé dans son navigateur.
 // « promo_code » (facultatif) : code promo Stripe déjà rempli dans le lien de paiement.
 const today = new Date().toISOString().slice(0, 10);
 const day = (d: any) => (d ? (d instanceof Date ? d.toISOString() : String(d)).slice(0, 10) : '');
@@ -12,8 +14,9 @@ const payUrl = (t: any) => {
   if (!url || !t.promo_code) return url;
   return `${url}${url.includes('?') ? '&' : '?'}prefilled_promo_code=${encodeURIComponent(t.promo_code)}`;
 };
-const tiers = (b.tiers ?? []).filter((t: any) => !day(t.until) || day(t.until) >= today);
-const later = (t: any) => !!day(t.from) && day(t.from) > today;
+const ext = Number(b.extension_hours) > 0 ? Number(b.extension_hours) : 0;
+// En mode dynamique, les tarifs expirés restent dans la page (cachés) pour pouvoir être prolongés.
+const tiers = (b.tiers ?? []).filter((t: any) => ext || !day(t.until) || day(t.until) >= today);
 ---
 <section id={b.anchor || undefined} class:list={['section', `fond-${b.background ?? 'blanc'}`]}>
   <div class="conteneur">
@@ -22,22 +25,38 @@ const later = (t: any) => !!day(t.from) && day(t.from) > today;
     {b.intro && <p class="centre intro">{b.intro}</p>}
     <div class="tarifs">
       {tiers.map((t: any) => (
-        <article class:list={[t.highlight && 'mis-en-avant']} data-from={day(t.from) || undefined} data-until={day(t.until) || undefined} hidden={later(t)}>
+        <article class:list={[t.highlight && 'mis-en-avant']} data-until={day(t.until) || undefined} hidden={ext > 0 && !!day(t.until) && day(t.until) < today}>
           <h3>{t.name}</h3>
           <p class="prix">{t.price}</p>
+          <p class="prolongation" hidden></p>
           {t.details && <div class="details" set:html={md(t.details)} />}
           {t.button_label && payUrl(t) && <a class="bouton" href={payUrl(t)}>{t.button_label}</a>}
           {t.button2_label && t.button2_url && <p class="bouton2"><a class="bouton contour" href={t.button2_url}>{t.button2_label}</a></p>}
         </article>
       ))}
     </div>
-    <script is:inline>
+    <script is:inline define:vars={{ ext }}>
       (function () {
-        var d = new Date(), today = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
-        document.querySelectorAll('.tarifs article').forEach(function (a) {
-          if (a.dataset.until && a.dataset.until < today) a.remove();
-          else a.hidden = !!(a.dataset.from && a.dataset.from > today);
+        var root = document.currentScript.closest('.conteneur'), now = Date.now(), path = location.pathname;
+        var arts = [].slice.call(root.querySelectorAll('.tarifs article[data-until]'));
+        function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+        function end(u) { var p = u.split('-'); return new Date(+p[0], p[1] - 1, +p[2], 23, 59, 59).getTime(); }
+        function key(a) { return 'tarif|' + path + '|' + a.querySelector('h3').textContent.trim(); }
+        var best = null;
+        arts.forEach(function (a) {
+          var k = key(a);
+          if (now <= end(a.dataset.until)) { a.hidden = false; store(k + '|vu', '1'); return; }
+          a.hidden = true;
+          if (ext && store(k + '|vu') && (!best || a.dataset.until > best.dataset.until)) best = a;
         });
+        arts.forEach(function (a) { if (a.hidden && a !== best) a.remove(); });
+        if (!best) return;
+        var k = key(best), lim = +store(k + '|jusqua');
+        if (!lim) { lim = now + ext * 3600e3; store(k + '|jusqua', String(lim)); }
+        if (now >= lim) { best.remove(); return; }
+        var h = Math.ceil((lim - now) / 3600e3), note = best.querySelector('.prolongation');
+        note.textContent = 'Offre prolongée pour vous : encore ' + (h > 1 ? h + ' heures' : 'moins d’une heure');
+        note.hidden = false; best.hidden = false;
       })();
     </script>
     {b.facts?.length > 0 && <dl class="infos">{b.facts.map((f: any) => <div><dt>{f.label}</dt><dd set:html={md(f.value)} /></div>)}</dl>}
@@ -57,6 +76,7 @@ const later = (t: any) => !!day(t.from) && day(t.from) > today;
   .mis-en-avant { border: 2px solid var(--c-prune); }
   .prix { font-family: var(--f-prix); font-weight: 300; font-size: 34px; letter-spacing: .01em; font-variant-numeric: lining-nums; color: var(--c-prune); margin: 10px 0; line-height: 1.2; }
   .details { font-size: 16px; margin-bottom: 18px; }
+  .prolongation { display: inline-block; margin: 0 0 14px; padding: 4px 14px; border-radius: 999px; background: var(--c-prune); color: var(--c-creme); font-size: 14px; letter-spacing: .03em; }
   .bouton2 { margin: 12px 0 0; }
   .infos { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px; text-align: center; margin: 0 0 40px; }
   dt { text-transform: uppercase; letter-spacing: .1em; font-size: var(--t-petit); color: var(--c-or); font-weight: 600; }

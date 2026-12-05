@@ -188,8 +188,7 @@ components:
               - { name: details, label: "Détails", type: text }
               - { name: button_label, label: "Texte du bouton", type: string }
               - { name: button_url, label: "Lien de paiement Stripe (vide = lien du bouton général)", type: string }
-              - { name: from, label: "Premier jour du tarif (caché avant)", type: date }
-              - { name: until, label: "Dernier jour du tarif (le tarif disparaît ensuite)", type: date }
+              - { name: until, label: "Offre valable jusqu'au (vide = toujours affiché)", type: date }
               - { name: button2_label, label: "Texte du 2e bouton (ex. Payer un acompte)", type: string }
               - { name: button2_url, label: "Lien du 2e bouton (ex. lien Stripe de l'acompte)", type: string }
               - { name: highlight, label: "Mettre en avant", type: boolean }
@@ -200,6 +199,7 @@ components:
             fields:
               - { name: label, label: "Libellé", type: string }
               - { name: value, label: "Valeur", type: text }
+          - { name: extension_hours, label: "Mode dynamique : heures offertes à une visiteuse qui revient après la fin d'un tarif (ex. 48, vide = désactivé)", type: number }
           - { name: notes_title, label: "Titre des remarques", type: string }
           - { name: notes, label: "Remarques", type: text }
           - { name: button_label, label: "Texte du bouton général", type: string }
