@@ -26,8 +26,21 @@ const map: Record<string, any> = {
   schedule: Schedule, faq: Faq, quotes: Quotes, events: Events, instagram: Instagram, contact: Contact,
 };
 const { sections = [], event } = Astro.props;
+// Repère invisible avant chaque bloc, pour les statistiques de lecture (voir src/components/Suivi.astro).
+const noms: Record<string, string> = {
+  hero: 'En-tête', tags: 'Mots-clés', text: 'Texte', list: 'Liste', items: 'Rubriques', cards: 'Cartes', gallery: 'Galerie',
+  stats: 'Chiffres clés', testimonials: 'Témoignages', bio: 'Biographie', people: 'Personnes', pricing: 'Tarifs',
+  schedule: 'Calendrier', faq: 'Questions fréquentes', quotes: 'Citation', events: 'Événements', instagram: 'Instagram', contact: 'Contact',
+};
+const plain = (s: any) => String(s ?? '').replace(/[*_#>`\[\]]/g, '').replace(/\s+/g, ' ').trim();
+const nom = (b: any) => {
+  const t = plain(b.title || b.eyebrow || b.subtitle || b.items?.[0]?.text || '');
+  const base = noms[b.type] ?? b.type;
+  return t ? `${base} · ${t.length > 60 ? t.slice(0, 57) + '…' : t}` : base;
+};
+const visibles = sections.filter((b: any) => b && !b.hidden && map[b.type]);
 ---
-{sections.filter((b: any) => !b?.hidden).map((b: any) => {
+{visibles.map((b: any, i: number) => {
   const C = map[b.type];
-  return C ? <C b={b} event={event} /> : null;
+  return <><div class="suivi-bloc" data-i={i} data-nom={nom(b)} aria-hidden="true"></div><C b={b} event={event} /></>;
 })}

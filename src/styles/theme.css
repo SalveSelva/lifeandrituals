@@ -113,3 +113,6 @@ p { margin: 0 0 1em; }
 .anim .apparition { opacity: 0; transform: translateY(var(--apparition-distance)); transition: opacity var(--apparition-duree) ease-out, transform var(--apparition-duree) ease-out; transition-delay: var(--delai, 0s); }
 .anim .apparition.visible { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .anim .apparition { opacity: 1; transform: none; transition: none; } }
+
+/* Repères invisibles pour les statistiques de lecture */
+.suivi-bloc { height: 0; margin: 0; }

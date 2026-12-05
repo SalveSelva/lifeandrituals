@@ -7,12 +7,14 @@
     "directory": "./dist",
     "binding": "ASSETS",
     "not_found_handling": "404-page",
-    "run_worker_first": ["/api/*"]
+    "run_worker_first": ["/api/*", "/stats", "/stats/"]
   },
   "workers_dev": true,
   "preview_urls": true,
   // API Conversions Meta (worker/meta.js). Les secrets META_ACCESS_TOKEN et STRIPE_WEBHOOK_SECRET
   // restent uniquement dans Cloudflare → Settings → Variables and Secrets.
+  // Statistiques de lecture (worker/stats.js) : base D1 gratuite, créée automatiquement au déploiement.
+  "d1_databases": [{ "binding": "STATS", "database_name": "lifeandrituals-stats" }],
   "vars": {
     "META_PIXEL_ID": "1340038148021350",
     "META_SITE_DOMAIN": "lifeandrituals"

@@ -98,3 +98,10 @@ npm install
 npm run dev     # aperçu local
 npm run build   # site final dans dist/
 ```
+
+## Statistiques de lecture
+Tableau : `https://www.lifeandrituals.com/stats` (mot de passe = secret Cloudflare `STATS_PASSWORD`, nom d'utilisateur au choix).
+Pour chaque page : nombre de visites, clics vers le paiement Stripe, et pour chaque bloc la part des visiteuses qui l'atteignent
+et celles qui s'arrêtent là. Filtres par période, appareil et source (facebook, tiktok, instagram…).
+Anonyme et sans cookie : pas d'adresse IP, pas d'identifiant durable (un onglet = une visite). Données dans la base D1 « lifeandrituals-stats ».
+Pour ne pas compter vos propres visites : ouvrez une fois `https://www.lifeandrituals.com/?nostats` sur chaque appareil (`?stats` pour annuler).
