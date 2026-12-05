@@ -15,7 +15,8 @@ seo_description: >-
   Un voyage initiatique d'une année entière, rythmé par des cérémonies profondes
   et des rituels qui les intègrent.
 sections:
-  - kicker: Cycle des Mystères du Temple Féminin
+  - hidden: false
+    kicker: Cycle des Mystères du Temple Féminin
     intro: >-
       Un voyage initiatique d'une année entière, rythmé par des cérémonies
       profondes et des rituels qui les intègrent.
@@ -33,14 +34,16 @@ sections:
         url: "#ecole"
         style: contour
     type: hero
-  - items:
+  - hidden: false
+    items:
       - Féminin
       - Médecine
       - Corps
       - Conscience
       - Transmission
     type: tags
-  - anchor: ecole
+  - hidden: false
+    anchor: ecole
     eyebrow: Arts du Temple
     title: >-
       L’étude des sagesses anciennes, l’incarnation des connaissances, la
@@ -66,7 +69,8 @@ sections:
     lettrine: false
     background: clair
     type: text
-  - items:
+  - hidden: false
+    items:
       - text: >-
           « Un cercle de femmes peut être la force la plus puissante connue de
           l'humanité. Si tu en as un, chéris-le. Si tu en as besoin, cherche-le.
@@ -78,7 +82,8 @@ sections:
         author: Jeanette LeBlanc
     background: clair
     type: quotes
-  - title: Une vie d’études et de manifestations du grand mystère
+  - hidden: false
+    title: Une vie d’études et de manifestations du grand mystère
     body: >-
       Venus in the Seven Seas est née d'un corpus de vie, de traversées réelles,
       de recherches approfondies et de transmissions reçues sur plusieurs
@@ -99,7 +104,8 @@ sections:
     lettrine: false
     background: blanc
     type: text
-  - images:
+  - hidden: false
+    images:
       - /images/27659e93.webp
       - /images/f60ac979.webp
       - /images/0c90c0c5.webp
@@ -113,7 +119,8 @@ sections:
       - /images/697a6198.webp
       - /images/0c80d420.webp
     type: gallery
-  - eyebrow: Une formation de treize lunes
+  - hidden: false
+    eyebrow: Une formation de treize lunes
     title: Au rythme des lunes, des cycles et des métamorphoses
     body: >-
       La formation se déploie sur treize lunes, un cycle complet respectant les
@@ -136,7 +143,8 @@ sections:
     lettrine: false
     background: blanc
     type: text
-  - title: Vénus, un principe d'intelligence du vivant
+  - hidden: false
+    title: Vénus, un principe d'intelligence du vivant
     intro: >-
       La lignée vénusienne est une voie de connaissance du féminin qui traverse
       les cultures, les civilisations et les médecines. Elle reconnaît Vénus
@@ -154,7 +162,8 @@ sections:
     button_url: "#rejoindre"
     background: clair
     type: list
-  - items:
+  - hidden: false
+    items:
       - text: >-
           « Les cercles de femmes qui nous entourent tissent des réseaux d’amour
           invisibles qui nous portent lorsque nous sommes faibles et chantent
@@ -162,7 +171,8 @@ sections:
         author: Susan Ariel Rainbow Kennedy
     background: clair
     type: quotes
-  - eyebrow: Les médecines transmises
+  - hidden: false
+    eyebrow: Les médecines transmises
     title: Une médecine vénusienne intégrée, archétypale, transversale
     intro: >-
       *« Ce travail ne sépare pas les médecines. Il les relie, les incarne, les
@@ -210,7 +220,8 @@ sections:
       l'accompagnement et de la transmission.
     background: blanc
     type: list
-  - eyebrow: Axes de formation
+  - hidden: false
+    eyebrow: Axes de formation
     title: Les grands territoires de la connaissance vénusienne
     items:
       - >-
@@ -242,7 +253,8 @@ sections:
         l’accompagnement initiatique
     background: sable
     type: list
-  - anchor: a-qui
+  - hidden: false
+    anchor: a-qui
     eyebrow: À qui s'adresse cette école
     title: >-
       Aux femmes habitées par la soif de connaissance et le désir d’incarner les
@@ -266,7 +278,8 @@ sections:
       Former des femmes capables d'honorer le vivant et la lumière.
     background: clair
     type: list
-  - title: Le Temple vénusien
+  - hidden: false
+    title: Le Temple vénusien
     subtitle: 13 lunes · 7 mers · Une année de transmission
     body: >-
       Il est temps de reprendre la mer et de partir à la rencontre de cet
@@ -372,15 +385,16 @@ sections:
 
 
       Chaque mer deviendra ainsi un territoire d’étude autant qu’un territoire
-      d’expérience, dans l’incarnation de nos vies quotidiennes, que notre
-      œuvre de tisserande continue à travailler dans les jours qui suivent,
-      entrer dans nos relations, nos choix, nos rêves, notre créativité, notre
-      manière d’habiter le corps et, certainement, déplacer quelque chose que
-      nous pensions immuable et figé.
+      d’expérience, dans l’incarnation de nos vies quotidiennes, que notre œuvre
+      de tisserande continue à travailler dans les jours qui suivent, entrer
+      dans nos relations, nos choix, nos rêves, notre créativité, notre manière
+      d’habiter le corps et, certainement, déplacer quelque chose que nous
+      pensions immuable et figé.
     lettrine: true
     background: clair
     type: text
-  - images:
+  - hidden: false
+    images:
       - /images/51a8f3b8.webp
       - /images/4f0aaeec.webp
       - /images/49c4df4b.webp
@@ -396,7 +410,8 @@ sections:
       - /images/65142e6f.webp
       - /images/c66cd1b3.webp
     type: gallery
-  - title: Les sept mers
+  - hidden: false
+    title: Les sept mers
     intro: >-
       Les Sept Mers de la lignée vénusienne suivent une cartographie du corps et
       de la conscience que nous parcourrons pendant treize lunes, depuis les
@@ -473,7 +488,8 @@ sections:
           plus vaste d’habiter notre existence.
     background: prune
     type: items
-  - items:
+  - hidden: false
+    items:
       - text: >-
           « Nous sommes toutes les choses, chères femmes. Nous sommes tellement
           de choses. Nous sommes de grandes larmes et de grands rêves. Nous
@@ -484,7 +500,8 @@ sections:
         author: Carrie-Anne Moss
     background: clair
     type: quotes
-  - title: Treize lunes dans le Temple
+  - hidden: false
+    title: Treize lunes dans le Temple
     body: >-
       Venus Odyssée se déroule entièrement en ligne, pendant treize lunes, afin
       de laisser à chaque territoire le temps d’être étudié, pratiqué et intégré
@@ -511,7 +528,8 @@ sections:
     lettrine: false
     background: clair
     type: text
-  - items:
+  - hidden: false
+    items:
       - value: "13"
         label: lunes, un cycle complet
       - value: 77h+
@@ -524,7 +542,8 @@ sections:
     button_url: "#rejoindre"
     background: clair
     type: stats
-  - items:
+  - hidden: false
+    items:
       - text: >-
           « Les portes vers le monde du Soi sauvage sont peu nombreuses mais
           précieuses. Une cicatrice profonde est une porte. Une très vieille
@@ -534,7 +553,8 @@ sections:
         author: Clarissa Pinkola Estés, Women Who Run With the Wolves
     background: clair
     type: quotes
-  - title: Les Arts de vivre du Temple vénusien
+  - hidden: false
+    title: Les Arts de vivre du Temple vénusien
     body: >-
       Le Temple Vénusien est né il y a plus de 11 ans et n’a jamais cessé de
       grandir depuis. Il s’est construit au fil de mes voyages, de mes
@@ -602,7 +622,8 @@ sections:
     lettrine: true
     background: blanc
     type: text
-  - title: Paroles de Vénusiennes
+  - hidden: false
+    title: Paroles de Vénusiennes
     intro: >-
       Elles sont des centaines à avoir traversé le Temple au fil des années,
       certaines pour quelques jours, d’autres pendant plusieurs lunes,
@@ -620,16 +641,19 @@ sections:
         author: Jessica B.
     facebook_link_label: Découvrir de nombreux autres témoignages sur notre page Facebook
     type: testimonials
-  - short: false
+  - hidden: false
+    short: false
     type: bio
-  - items:
+  - hidden: false
+    items:
       - text: >-
           « Être nous-mêmes nous exile de beaucoup d’autres ; nous conformer à
           ce que les autres attendent nous exile de nous-mêmes. »
         author: Clarissa Pinkola Estés
     background: clair
     type: quotes
-  - anchor: manifestation
+  - hidden: false
+    anchor: manifestation
     title: De l’étude à la manifestation
     body: >
       Venus Odyssée — In the Seven Seas est le fruit de quinze années consacrées
@@ -655,7 +679,8 @@ sections:
     lettrine: false
     background: clair
     type: text
-  - title: Qui prend la mer ?
+  - hidden: false
+    title: Qui prend la mer ?
     body: >-
       Venus Odyssée rassemble des femmes d’âges, de cultures et de chemins très
       différents. Certaines accompagnent déjà les autres — thérapeutes,
@@ -707,7 +732,8 @@ sections:
     lettrine: false
     background: clair
     type: text
-  - title: Les médecines & les arts de l’Odyssée
+  - hidden: false
+    title: Les médecines & les arts de l’Odyssée
     intro: >-
       Au fil des treize lunes, nous rencontrerons un vaste ensemble de
       médecines, de pratiques, de savoirs et d’arts rituels qui nourrissent
@@ -771,7 +797,8 @@ sections:
       auprès d’autres personnes.
     background: sable
     type: items
-  - anchor: immersion
+  - hidden: false
+    anchor: immersion
     eyebrow: Module optionnel · Immersion au Brésil
     title: Vénus pose l'ancre sur le rivage des origines
     subtitle: >-
@@ -786,7 +813,8 @@ sections:
     lettrine: false
     background: prune
     type: text
-  - numbered: false
+  - hidden: false
+    numbered: false
     items:
       - title: Dates
         keywords: 6 février — 4 mars 2028
@@ -815,14 +843,16 @@ sections:
       cérémonies, certaines avec les plantes, d'autres sans.
     background: sable
     type: items
-  - items:
+  - hidden: false
+    items:
       - text: >-
           « Lorsqu’une femme dit la vérité, elle crée autour d’elle la
           possibilité de davantage de vérité. »
         author: Adrienne Rich
     background: clair
     type: quotes
-  - title: Les plantes, des alliées vivantes
+  - hidden: false
+    title: Les plantes, des alliées vivantes
     items:
       - Tabac
       - Rose
@@ -842,7 +872,8 @@ sections:
       initiatiques.
     background: clair
     type: list
-  - title: Chaque journée, rythmée par le corps et la respiration
+  - hidden: false
+    title: Chaque journée, rythmée par le corps et la respiration
     items:
       - Yoga quotidien
       - Chants
@@ -886,14 +917,16 @@ sections:
     button_url: "#rejoindre"
     background: blanc
     type: list
-  - items:
+  - hidden: false
+    items:
       - text: >-
           « L’âme est comme un château tout entier fait de diamant ou de cristal
           très clair, dans lequel il y a de nombreuses demeures. »
         author: Thérèse d’Ávila, Le Château intérieur
     background: clair
     type: quotes
-  - anchor: rejoindre
+  - hidden: false
+    anchor: rejoindre
     eyebrow: Rejoindre Venus Odyssée
     title: Treize lunes au cœur du Temple vénusien
     intro: >-
@@ -930,7 +963,8 @@ sections:
         pratique et d’intégration entre les rencontres.
     background: clair
     type: list
-  - anchor: invest
+  - hidden: false
+    anchor: invest
     title: Investissement
     intro: >-
       Venus Odyssée est exactement la même traversée pour toutes. Les différents
@@ -943,7 +977,7 @@ sections:
           Jusqu’au 6 décembre 2026
           ou 3 × 396 € · total : 1 188 €
         button_label: Je prends la mer
-        button_url: https://buy.stripe.com/aFa9AS5cS3iD2gvgtieIw0h
+        button_url: https://buy.stripe.com/5kQ4gy5cS1avaN15OEeIw0j
         from: 2026-11-30
         until: 2026-12-06
         button2_label: Payer un acompte (1/3)
@@ -993,14 +1027,16 @@ sections:
     button_url: https://buy.stripe.com/aFa9AS5cS3iD2gvgtieIw0h
     background: blanc
     type: pricing
-  - items:
+  - hidden: false
+    items:
       - text: >-
           « Où, dans mon corps, est l’intégrité qui me permet de parler depuis
           cet endroit ? »
         author: Marion Woodman
     background: clair
     type: quotes
-  - title: Possibilités exceptionnelles
+  - hidden: false
+    title: Possibilités exceptionnelles
     body: >-
       Je sais aussi que certaines femmes peuvent ressentir un appel immense pour
       cette Odyssée et traverser, au même moment, une réalité financière qui
@@ -1025,7 +1061,8 @@ sections:
     button_url: /contact
     background: sable
     type: text
-  - title: Le calendrier de l’Odyssée
+  - hidden: false
+    title: Le calendrier de l’Odyssée
     intro: >-
       Venus Odyssée commence le 28 février 2027 et nous accompagnera jusqu’au 26
       janvier 2028.
@@ -1098,7 +1135,8 @@ sections:
             finale · 20h00 — 22h00
     background: clair
     type: schedule
-  - eyebrow: Venus Rivage
+  - hidden: false
+    eyebrow: Venus Rivage
     title: Le Rivage des Origines
     subtitle: 28 jours d’immersion et de formation en présentiel · 12 femmes seulement
     body: >-
@@ -1154,7 +1192,8 @@ sections:
     lettrine: false
     background: prune
     type: text
-  - title: Questions fréquentes
+  - hidden: false
+    title: Questions fréquentes
     items:
       - question: >-
           À qui s’adresse Venus Odyssée ? Faut-il avoir déjà travaillé avec Jana
@@ -1483,7 +1522,8 @@ sections:
           adaptation puisse être proposée.
     background: blanc
     type: faq
-  - title: Si tu sens que ce temple est le tien
+  - hidden: false
+    title: Si tu sens que ce temple est le tien
     body: Contacte-moi et réserve ta place dans l'Odyssée.
     lettrine: false
     align: centre
@@ -1491,14 +1531,16 @@ sections:
     button_url: "#rejoindre"
     background: sable
     type: text
-  - items:
+  - hidden: false
+    items:
       - text: >-
           « Il y a tant de choses en moi au-delà de ce que je connais, tant de
           choses toujours silencieuses. »
         author: Clarice Lispector, Perto do coração selvagem
     background: sable
     type: quotes
-  - title: Contactez-moi
+  - hidden: false
+    title: Contactez-moi
     text: >-
       Pour toute question, écrivez-moi via ce formulaire, je vous répondrai dans
       les meilleurs délais.
