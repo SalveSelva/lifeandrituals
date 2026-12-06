@@ -223,9 +223,9 @@ sections:
       - /images/galeries/gallerie-1b/20261206-101058.webp
       - /images/galeries/gallerie-1b/20261206-101101.webp
       - /images/galeries/gallerie-1b/20261206-101100-1.webp
+      - /images/galeries/gallerie-1b/20261206-101102-1.webp
       - /images/galeries/gallerie-1b/20261206-101057.webp
       - /images/galeries/gallerie-1b/20261206-101101-1.webp
-      - /images/galeries/gallerie-1b/20261206-101102-1.webp
     type: gallery
   - bloc_nom: Les médecines transmises
     hidden: false
