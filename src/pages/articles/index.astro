@@ -1,0 +1,43 @@
+---
+// Liste des articles, du plus récent au plus ancien, avec filtre par catégorie.
+import Base from '../../layouts/Base.astro';
+import Section from '../../components/Section.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import { articlesPublies, cleCategorie } from '../../lib/articles';
+const articles = await articlesPublies();
+const categories = [...new Map(articles.filter((a) => a.data.categorie).map((a) => [cleCategorie(a.data.categorie), a.data.categorie!.trim()])).entries()];
+---
+<Base title="Articles" description="Articles de Jana Yana : féminin sacré, rituels, médecines et transmission.">
+  <Section b={{ eyebrow: 'Arts du Temple · École des Mystères Féminins', title: 'Articles', background: 'clair' }} wide>
+    {articles.length === 0 ? <p>Les premiers articles arrivent bientôt.</p> : (
+      <>
+        {categories.length > 1 && (
+          <div class="filtres" role="group" aria-label="Filtrer par catégorie">
+            <button type="button" data-cat="" aria-pressed="true">Tous</button>
+            {categories.map(([k, nom]) => <button type="button" data-cat={k} aria-pressed="false">{nom}</button>)}
+          </div>
+        )}
+        <div class="liste">{articles.map((a) => <ArticleCard a={a} />)}</div>
+      </>
+    )}
+  </Section>
+  <script is:inline>
+    (function () {
+      var boutons = document.querySelectorAll('.filtres button');
+      if (!boutons.length) return;
+      function choisir(cat) {
+        boutons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.cat === cat)); });
+        document.querySelectorAll('.carte-article').forEach(function (c) { c.hidden = !!cat && c.dataset.cat !== cat; });
+      }
+      boutons.forEach(function (b) { b.addEventListener('click', function () { choisir(b.dataset.cat); history.replaceState(null, '', b.dataset.cat ? '#' + b.dataset.cat : location.pathname); }); });
+      var h = decodeURIComponent(location.hash.slice(1));
+      if (h && document.querySelector('.filtres button[data-cat="' + h + '"]')) choisir(h);
+    })();
+  </script>
+</Base>
+<style>
+  .liste { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 32px; margin-top: 32px; }
+  .filtres { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+  .filtres button { font: inherit; font-size: 14px; letter-spacing: .05em; padding: 7px 16px; border-radius: 999px; border: 1px solid var(--c-prune); background: transparent; color: var(--c-prune); cursor: pointer; }
+  .filtres button[aria-pressed="true"], .filtres button:hover { background: var(--c-prune); color: var(--c-creme); }
+</style>

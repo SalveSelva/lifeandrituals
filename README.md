@@ -133,3 +133,10 @@ Les achats sont reliés grâce au paramètre `client_reference_id` ajouté autom
 - La **date de début** est facultative : sans date, l'offre est « continue » (toujours affichée, sans date sur la carte ni dans l'en-tête).
 - Les catégories sont listées dans `src/lib/offres.ts` et dans `.pages.yml` (champ Catégorie). Pour en ajouter une, il faut la mettre aux deux endroits.
 - L'ancienne adresse /events redirige vers /offres.
+
+## Articles (/articles)
+
+- Dans l'éditeur : section **Articles**. Un article reste invisible tant que **Brouillon** est coché.
+- Champs : titre, date, catégorie (texte libre ; même nom = même filtre), image de couverture, résumé, texte (éditeur riche), offre liée (proposée en bas de l'article), auteur (vide = Jana Yana).
+- En bas de chaque article : l'offre liée puis 3 articles de la même catégorie (ou les plus récents).
+- Les anciennes adresses du blog Wix (/blog, /post/…) redirigent vers /articles.

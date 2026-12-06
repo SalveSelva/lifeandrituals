@@ -1,0 +1,79 @@
+---
+// Page d'un article. En bas : offre liée (si choisie) et articles de la même catégorie.
+import { getCollection, getEntry, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import EventCard from '../../components/EventCard.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import { frDate } from '../../lib/dates';
+import { articlesPublies, cleCategorie, tempsLecture, slugOffre } from '../../lib/articles';
+import site from '../../data/site.json';
+export async function getStaticPaths() {
+  const articles = await getCollection('articles', (a) => !a.data.brouillon);
+  return articles.map((a) => ({ params: { slug: a.id }, props: { a } }));
+}
+const { a } = Astro.props as any;
+const d = a.data;
+const { Content } = await render(a);
+const minutes = tempsLecture(a.body);
+const offreId = slugOffre(d.offre);
+const offre = offreId ? await getEntry('events', offreId) : undefined;
+const tous = (await articlesPublies()).filter((x) => x.id !== a.id);
+const memeCat = d.categorie ? tous.filter((x) => cleCategorie(x.data.categorie) === cleCategorie(d.categorie)) : [];
+const suggestions = [...memeCat, ...tous.filter((x) => !memeCat.includes(x))].slice(0, 3);
+const auteur = d.auteur || 'Jana Yana';
+const description = d.seo_description || d.resume || undefined;
+const jsonld = JSON.stringify({
+  '@context': 'https://schema.org', '@type': 'BlogPosting', headline: d.title, datePublished: d.date.toISOString().slice(0, 10),
+  author: { '@type': 'Person', name: auteur }, publisher: { '@type': 'Organization', name: site.name },
+  ...(d.couverture ? { image: new URL(d.couverture, Astro.site).href } : {}), ...(description ? { description } : {}),
+});
+---
+<Base title={d.title} description={description} image={d.couverture || undefined}>
+  <script slot="head" type="application/ld+json" set:html={jsonld} />
+  <article class="article">
+    <header class="etroit tete">
+      {d.categorie && <a class="surtitre" href={`/articles#${cleCategorie(d.categorie)}`}>{d.categorie}</a>}
+      <h1>{d.title}</h1>
+      <p class="infos">{auteur} · {frDate(d.date)} · {minutes} min de lecture</p>
+    </header>
+    {d.couverture && <img class="couverture" src={d.couverture} alt="" fetchpriority="high" />}
+    <div class="etroit texte"><Content /></div>
+  </article>
+  {offre && offre.data.published && (
+    <section class="section fond-sable">
+      <div class="etroit centre">
+        <p class="surtitre">Pour aller plus loin</p>
+        <div class="offre"><EventCard e={offre} /></div>
+      </div>
+    </section>
+  )}
+  {suggestions.length > 0 && (
+    <section class="section fond-clair">
+      <div class="conteneur">
+        <h2>{memeCat.length > 0 ? 'Dans la même veine' : 'À lire aussi'}</h2>
+        <div class="liste">{suggestions.map((x) => <ArticleCard a={x} />)}</div>
+        <p class="centre retour"><a href="/articles">← Tous les articles</a></p>
+      </div>
+    </section>
+  )}
+</Base>
+<style>
+  .article { background: var(--c-blanc); padding-block: var(--marge-section); }
+  .tete { text-align: center; margin-bottom: 36px; }
+  .tete .surtitre { text-decoration: none; display: inline-block; }
+  h1 { font-size: clamp(34px, 5vw, 54px); line-height: 1.1; margin: 10px 0 14px; }
+  .infos { font-size: 14px; letter-spacing: .06em; color: var(--c-prune); margin: 0; }
+  .couverture { display: block; width: min(1100px, 100%); margin: 0 auto 44px; aspect-ratio: 16 / 9; object-fit: cover; }
+  .texte { font-size: 18px; line-height: 1.75; }
+  .texte :global(h2) { font-size: clamp(28px, 3.4vw, 36px); margin: 1.6em 0 .5em; }
+  .texte :global(h3) { font-size: 24px; margin: 1.4em 0 .4em; }
+  .texte :global(img) { display: block; max-width: 100%; height: auto; margin: 1.6em auto; }
+  .texte :global(blockquote) { margin: 1.6em 0; padding: 0 0 0 24px; border-left: 2px solid var(--c-or); font-family: var(--f-titre, inherit); font-style: italic; font-size: 24px; line-height: 1.5; color: var(--c-prune); }
+  .texte :global(a) { color: var(--c-prune); text-decoration-color: var(--c-or); text-underline-offset: 3px; }
+  .texte :global(ul), .texte :global(ol) { padding-left: 1.3em; }
+  .texte :global(hr) { border: 0; border-top: 1px solid var(--c-sable); margin: 2.4em auto; width: 40%; }
+  .offre { max-width: 380px; margin: 20px auto 0; }
+  .liste { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 32px; margin-top: 28px; }
+  .retour { margin-top: 36px; }
+  .retour a { color: var(--c-prune); }
+</style>

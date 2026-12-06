@@ -52,4 +52,21 @@ const merci = defineCollection({
   }),
 });
 
-export const collections = { events, pages, merci };
+// Articles (écrits par Jana dans l'éditeur) : un fichier par article → /articles/<nom-du-fichier>
+// Le texte de l'article est le contenu du fichier (HTML produit par l'éditeur de texte).
+const articles = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/articles' }),
+  schema: z.object({
+    title: z.string(),
+    date: z.coerce.date(),
+    brouillon: z.boolean().optional().nullable(),
+    auteur: z.string().optional().nullable(),
+    categorie: z.string().optional().nullable(),
+    couverture: z.string().optional().nullable(),
+    resume: z.string().optional().nullable(),
+    offre: z.string().optional().nullable(),
+    seo_description: z.string().optional().nullable(),
+  }).passthrough(),
+});
+
+export const collections = { events, pages, merci, articles };

@@ -382,6 +382,31 @@ content:
       - { name: seo_description, label: "Description pour Google", type: text }
       - { name: sections, component: sections }
 
+  - name: articles
+    label: Articles
+    type: collection
+    path: src/content/articles
+    filename: "{fields.title}.md"
+    view:
+      fields: [title, date, categorie, brouillon]
+      primary: title
+      sort: [date]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, label: "Titre", type: string, required: true }
+      - { name: date, label: "Date de publication", type: date, required: true }
+      - { name: brouillon, label: "Brouillon (coché = pas encore visible sur le site)", type: boolean, default: true }
+      - { name: categorie, label: "Catégorie (ex. Féminin sacré, Rituels, Plantes…)", type: string }
+      - { name: couverture, label: "Image de couverture", type: image }
+      - { name: resume, label: "Résumé (2-3 lignes, affiché dans la liste et sur les réseaux sociaux)", type: text }
+      - { name: body, label: "Texte de l'article", type: rich-text }
+      - name: offre
+        label: "Offre liée, proposée en bas de l'article (facultatif)"
+        type: reference
+        options: { collection: events, search: "title", value: "{path}", label: "{title}" }
+      - { name: auteur, label: "Auteur (vide = Jana Yana)", type: string }
+      - { name: seo_description, label: "Description pour Google (vide = résumé)", type: text }
+
   - name: pages
     label: Pages
     type: collection

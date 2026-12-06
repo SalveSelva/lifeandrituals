@@ -1,6 +1,6 @@
 # Anciennes adresses Wix supprimées → accueil
 /accueil /  301
 /reservations /  301
-/blog /  301
-/post/* /  301
-/blog/* /  301
+/blog /articles  301
+/post/* /articles  301
+/blog/* /articles  301

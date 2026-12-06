@@ -1,0 +1,25 @@
+---
+import { frDate } from '../lib/dates';
+import { cleCategorie } from '../lib/articles';
+const { a } = Astro.props;
+const d = a.data;
+---
+<a class="carte-article" href={`/articles/${a.id}`} data-cat={cleCategorie(d.categorie)}>
+  {d.couverture && <img src={d.couverture} alt="" loading="lazy" />}
+  <div>
+    <p class="quand">{frDate(d.date)}{d.categorie && ` · ${d.categorie}`}</p>
+    <h3>{d.title}</h3>
+    {d.resume && <p>{d.resume}</p>}
+    <span class="lire">Lire l'article →</span>
+  </div>
+</a>
+<style>
+  .carte-article { text-decoration: none; background: var(--c-blanc); display: flex; flex-direction: column; text-align: left; transition: transform .2s; }
+  .carte-article:hover { transform: translateY(-3px); }
+  .carte-article[hidden] { display: none; }
+  img { aspect-ratio: 3 / 2; object-fit: cover; width: 100%; }
+  div { padding: 20px 22px 24px; }
+  h3 { margin: 4px 0 8px; }
+  .quand { margin: 0; font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: var(--c-or); font-weight: 600; }
+  .lire { color: var(--c-prune); font-size: 15px; letter-spacing: .05em; }
+</style>
