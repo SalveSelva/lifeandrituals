@@ -652,20 +652,61 @@ sections:
           sacrés et ancestraux qu'elle réinvestit dans la modernité avec beauté,
           magie et spiritualité juste.
         author: Jessica B.
-      - quote: "Jana, entourée de ses gardiennes, transmet et partage ses savoirs et rituels avec une présence unique. Elle est venue révéler et réveiller des facettes de mon féminin dont je n'avais plus conscience. Avec douceur, amour, fermeté, sensualité, humour, joie et authenticité."
-        author: "Jessica C."
-      - quote: "Cela fait 5 mois que je chemine avec Jana et c'est un des plus beaux cadeaux que je me suis offert. Son accompagnement est puissant et généreux. Jana est terriblement investie et soutenante ce qui m'encourage à évoluer concrètement sur différents pans de ma vie. Jana ne m'impose rien, elle éclaire mon chemin de sa guidance et au travers de nombreux outils qu'elle maîtrise parfaitement. La bienveillance règne dans nos entrevues et me permet de garder mon libre arbitre. Ça dépote par moment, comme tout travail introspectif mais je me sens respectée dans ma sensibilité profonde."
-        author: "Laetitia"
-      - quote: "Entre l'attente que j avais du voyage avec les Venus et l'étendue de ce que cela m'apporte aujourd’hui, il y a un décalage. Jana s'investit tellement dans ce qu'elle offre à partager, qu'elle m'a révélé d'autres attentes enfouies, auxquelles je n'avais même pas songé. Il est là le décalage, tant cela va au-delà de ce que j'espérais. Jana est d'une immense générosité, sincérité, authenticité et mène son cycle des Venus in the Seven Seas d'une main douce, ferme, mais surtout ivre d'une immense tendresse."
-        author: "Carole"
-      - quote: "Merci à Jana pour son accompagnement des Venus rempli d'amour et de bienveillance. Cette année a été remplie d'émotions et d'expériences extraordinaires. Les enseignements sont précieux et plein de sagesse. Je ne peux que recommander les Venus Date à toutes les femmes qui veulent se reconnecter à leur féminin sacré dans un cadre sécurisé de sororité. Gratitude!"
-        author: "Tuyen"
-      - quote: "Depuis notre rencontre, je suis beaucoup plus à l'écoute de mon énergie et de mes phases. Je traverse une période extrêmement créative et productive, je crée avec plus d'intuition, plus de reconnexion à la terre. Je ne me suis jamais sentie aussi consciente de mes cycles."
-        author: "Murielle"
-      - quote: "Toute personne qui est sur son chemin de développement personnel et spirituel ou qui désire l’entamer devrait rencontrer Jana. Elle incarne l’amour inconditionnel, le non jugement, la bienveillance et l’empathie. La rencontrer vous permet de vous reconnecter à vous-memes, a tous vos champs énergétiques, a prendre conscience de vos noeuds et difficultés et d’évoluer vers votre mission de vie et de vous connecter avec votre âme et votre coeur"
-        author: "Aurore"
-      - quote: "Une femme lumineuse et bienveillante. Douce et forte à la fois. Elle nous accompagne dans la reconnexion à la Femme en nous avec amour et magie. Je recommande à toutes les femmes d'y aller en toute confiance."
-        author: "Mayté"
+      - quote: >-
+          Jana, entourée de ses gardiennes, transmet et partage ses savoirs et
+          rituels avec une présence unique. Elle est venue révéler et réveiller
+          des facettes de mon féminin dont je n'avais plus conscience. Avec
+          douceur, amour, fermeté, sensualité, humour, joie et authenticité.
+        author: Jessica C.
+      - quote: >-
+          Cela fait 5 mois que je chemine avec Jana et c'est un des plus beaux
+          cadeaux que je me suis offert. Son accompagnement est puissant et
+          généreux. Jana est terriblement investie et soutenante ce qui
+          m'encourage à évoluer concrètement sur différents pans de ma vie. Jana
+          ne m'impose rien, elle éclaire mon chemin de sa guidance et au travers
+          de nombreux outils qu'elle maîtrise parfaitement. La bienveillance
+          règne dans nos entrevues et me permet de garder mon libre arbitre. Ça
+          dépote par moment, comme tout travail introspectif mais je me sens
+          respectée dans ma sensibilité profonde.
+        author: Laetitia
+      - quote: >-
+          Entre l'attente que j avais du voyage avec les Venus et l'étendue de
+          ce que cela m'apporte aujourd’hui, il y a un décalage. Jana s'investit
+          tellement dans ce qu'elle offre à partager, qu'elle m'a révélé
+          d'autres attentes enfouies, auxquelles je n'avais même pas songé. Il
+          est là le décalage, tant cela va au-delà de ce que j'espérais. Jana
+          est d'une immense générosité, sincérité, authenticité et mène son
+          cycle des Venus in the Seven Seas d'une main douce, ferme, mais
+          surtout ivre d'une immense tendresse.
+        author: Carole
+      - quote: >-
+          Merci à Jana pour son accompagnement des Venus rempli d'amour et de
+          bienveillance. Cette année a été remplie d'émotions et d'expériences
+          extraordinaires. Les enseignements sont précieux et plein de sagesse.
+          Je ne peux que recommander les Venus Date à toutes les femmes qui
+          veulent se reconnecter à leur féminin sacré dans un cadre sécurisé de
+          sororité. Gratitude!
+        author: Tuyen
+      - quote: >-
+          Depuis notre rencontre, je suis beaucoup plus à l'écoute de mon
+          énergie et de mes phases. Je traverse une période extrêmement créative
+          et productive, je crée avec plus d'intuition, plus de reconnexion à la
+          terre. Je ne me suis jamais sentie aussi consciente de mes cycles.
+        author: Murielle
+      - quote: >-
+          Toute personne qui est sur son chemin de développement personnel et
+          spirituel ou qui désire l’entamer devrait rencontrer Jana. Elle
+          incarne l’amour inconditionnel, le non jugement, la bienveillance et
+          l’empathie. La rencontrer vous permet de vous reconnecter à
+          vous-memes, a tous vos champs énergétiques, a prendre conscience de
+          vos noeuds et difficultés et d’évoluer vers votre mission de vie et de
+          vous connecter avec votre âme et votre coeur
+        author: Aurore
+      - quote: >-
+          Une femme lumineuse et bienveillante. Douce et forte à la fois. Elle
+          nous accompagne dans la reconnexion à la Femme en nous avec amour et
+          magie. Je recommande à toutes les femmes d'y aller en toute confiance.
+        author: Mayté
     carousel: true
     interval: 8
     facebook_link_label: Découvrir de nombreux autres témoignages sur notre page Facebook
@@ -894,8 +935,8 @@ sections:
     items:
       - Tabac
       - Rose
-      - Bobinsana
-      - Bufo
+      - Ruda
+      - Incilius Alvarius
       - Ayahuasca
     outro: >-
       Les plantes ne seront pas abordées comme des substances, mais comme des
