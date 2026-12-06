@@ -131,6 +131,23 @@ sections:
       - /images/bd523f79.webp
       - /images/697a6198.webp
       - /images/0c80d420.webp
+      - /images/galeries/gallerie-1/19943518-16222965841nzweekend.webp
+      - /images/galeries/gallerie-1/20261129-180252.webp
+      - /images/galeries/gallerie-1/20261129-180252-1.webp
+      - /images/galeries/gallerie-1/20261129-180253.webp
+      - /images/galeries/gallerie-1/20261129-180254-1.webp
+      - /images/galeries/gallerie-1/20261129-180255.webp
+      - /images/galeries/gallerie-1/20261129-180256.webp
+      - /images/galeries/gallerie-1/20261129-180257-1.webp
+      - /images/galeries/gallerie-1/20261129-180257-2.webp
+      - /images/galeries/gallerie-1/20261129-180258.webp
+      - /images/galeries/gallerie-1/20261129-180300-3.webp
+      - /images/galeries/gallerie-1/20261129-180301.webp
+      - /images/galeries/gallerie-1/20261129-180302-2.webp
+      - /images/galeries/gallerie-1/20261129-180303-2.webp
+      - /images/galeries/gallerie-1/20261206-102148-2.webp
+      - /images/galeries/gallerie-1/20261206-102149.webp
+      - /images/galeries/gallerie-1/20261206-102151-2.webp
     type: gallery
   - bloc_nom: Une formation de treize lune
     hidden: false
@@ -189,6 +206,28 @@ sections:
     type: quotes
   - bloc_nom: Gallerie  1b
     hidden: false
+    images:
+      - /images/galeries/gallerie-1b/19763996-1621676143gdncolage-01-02.webp
+      - /images/galeries/gallerie-1b/19874052-1622065110yhzcolage-01-01.webp
+      - /images/galeries/gallerie-1b/19874062-16220651320i3colage-01-03.webp
+      - /images/galeries/gallerie-1b/19943511-1622296555bc4facebook-venus.webp
+      - /images/galeries/gallerie-1b/19946915-1622309861prbcolage-02-03.webp
+      - /images/galeries/gallerie-1b/19946919-1622309875bwicolage-02-01.webp
+      - /images/galeries/gallerie-1b/19958159-1622381520erumockup-venus-en-ligne.webp
+      - /images/galeries/gallerie-1b/19958222-1622381923smvportail.webp
+      - /images/galeries/gallerie-1b/19979713-1622473534qtugrimoire-jana.webp
+      - /images/galeries/gallerie-1b/20261206-101053.webp
+      - /images/galeries/gallerie-1b/20261206-101055.webp
+      - /images/galeries/gallerie-1b/20261206-101056.webp
+      - /images/galeries/gallerie-1b/20261206-101056-2.webp
+      - /images/galeries/gallerie-1b/20261206-101057.webp
+      - /images/galeries/gallerie-1b/20261206-101058.webp
+      - /images/galeries/gallerie-1b/20261206-101058-1.webp
+      - /images/galeries/gallerie-1b/20261206-101100.webp
+      - /images/galeries/gallerie-1b/20261206-101100-1.webp
+      - /images/galeries/gallerie-1b/20261206-101101.webp
+      - /images/galeries/gallerie-1b/20261206-101101-1.webp
+      - /images/galeries/gallerie-1b/20261206-101102-1.webp
     type: gallery
   - bloc_nom: Les médecines transmises
     hidden: false
@@ -418,6 +457,29 @@ sections:
     type: text
   - bloc_nom: Gallerie 2
     hidden: false
+    images:
+      - /images/galeries/gallerie-2/19946917-16223098686rzcolage-02-02.webp
+      - /images/galeries/gallerie-2/20261129-180306-3.webp
+      - /images/galeries/gallerie-2/20261129-180308.webp
+      - /images/galeries/gallerie-2/20261129-180316-3.webp
+      - /images/galeries/gallerie-2/20261129-180317.webp
+      - /images/galeries/gallerie-2/20261206-090135-1.webp
+      - /images/galeries/gallerie-2/20261206-090150.webp
+      - /images/galeries/gallerie-2/20261206-090150-1.webp
+      - /images/galeries/gallerie-2/20261206-090150-3.webp
+      - /images/galeries/gallerie-2/20261206-090152-3.webp
+      - /images/galeries/gallerie-2/20261206-090153-2.webp
+      - /images/galeries/gallerie-2/20261206-090153-3.webp
+      - /images/galeries/gallerie-2/20261206-090154-2.webp
+      - /images/galeries/gallerie-2/20261206-090154-3.webp
+      - /images/galeries/gallerie-2/20261206-090155-1.webp
+      - /images/galeries/gallerie-2/20261206-090155-2.webp
+      - /images/galeries/gallerie-2/20261206-090155-3.webp
+      - /images/galeries/gallerie-2/20261206-090157-2.webp
+      - /images/galeries/gallerie-2/20261206-090157-3.webp
+      - /images/galeries/gallerie-2/20261206-090157-4.webp
+      - /images/galeries/gallerie-2/20261206-090158-4.webp
+      - /images/galeries/gallerie-2/20261206-102148-4.webp
     type: gallery
   - bloc_nom: Les sept mers
     hidden: false
@@ -569,6 +631,66 @@ sections:
     type: quotes
   - bloc_nom: Gallerie 2b
     hidden: false
+    images:
+      - /images/galeries/gallerie-2b/20261025-102011-1.mp4
+      - /images/galeries/gallerie-2b/20261129-180303.webp
+      - /images/galeries/gallerie-2b/20261129-180304.webp
+      - /images/galeries/gallerie-2b/20261129-180304-1.webp
+      - /images/galeries/gallerie-2b/20261129-180307-1.webp
+      - /images/galeries/gallerie-2b/20261129-180308-1.webp
+      - /images/galeries/gallerie-2b/20261129-180309-1.webp
+      - /images/galeries/gallerie-2b/20261129-180309-2.webp
+      - /images/galeries/gallerie-2b/20261129-180309-3.webp
+      - /images/galeries/gallerie-2b/20261129-180310-2.webp
+      - /images/galeries/gallerie-2b/20261129-180311-3.webp
+      - /images/galeries/gallerie-2b/20261129-180312-2.webp
+      - /images/galeries/gallerie-2b/20261129-180313-2.webp
+      - /images/galeries/gallerie-2b/20261129-180316-2.webp
+      - /images/galeries/gallerie-2b/20261206-090132.webp
+      - /images/galeries/gallerie-2b/20261206-090151.webp
+      - /images/galeries/gallerie-2b/20261206-090152-2.webp
+      - /images/galeries/gallerie-2b/20261206-090152-4.webp
+      - /images/galeries/gallerie-2b/20261206-090154.webp
+      - /images/galeries/gallerie-2b/20261206-090154-4.webp
+      - /images/galeries/gallerie-2b/20261206-090155-4.webp
+      - /images/galeries/gallerie-2b/20261206-090156-3.webp
+      - /images/galeries/gallerie-2b/20261206-090157.webp
+      - /images/galeries/gallerie-2b/20261206-090158-1.webp
+      - /images/galeries/gallerie-2b/20261206-090158-2.webp
+      - /images/galeries/gallerie-2b/20261206-090158-3.webp
+      - /images/galeries/gallerie-2b/20261206-090159-1.webp
+      - /images/galeries/gallerie-2b/20261206-090159-2.webp
+      - /images/galeries/gallerie-2b/20261206-090159-3.webp
+      - /images/galeries/gallerie-2b/20261206-090200-1.webp
+      - /images/galeries/gallerie-2b/20261206-090200-2.webp
+      - /images/galeries/gallerie-2b/20261206-090201-2.webp
+      - /images/galeries/gallerie-2b/20261206-090202-1.webp
+      - /images/galeries/gallerie-2b/20261206-090203-2.webp
+      - /images/galeries/gallerie-2b/20261206-090203-4.webp
+      - /images/galeries/gallerie-2b/20261206-090204.webp
+      - /images/galeries/gallerie-2b/20261206-090204-1.webp
+      - /images/galeries/gallerie-2b/20261206-090205-2.webp
+      - /images/galeries/gallerie-2b/20261206-090206.webp
+      - /images/galeries/gallerie-2b/20261206-101054.webp
+      - /images/galeries/gallerie-2b/20261206-101054-2.webp
+      - /images/galeries/gallerie-2b/20261206-101059.webp
+      - /images/galeries/gallerie-2b/20261206-101100-2.webp
+      - /images/galeries/gallerie-2b/20261206-102141.webp
+      - /images/galeries/gallerie-2b/20261206-102142.webp
+      - /images/galeries/gallerie-2b/20261206-102143-1.webp
+      - /images/galeries/gallerie-2b/20261206-102146.webp
+      - /images/galeries/gallerie-2b/20261206-102146-1.webp
+      - /images/galeries/gallerie-2b/20261206-102146-2.webp
+      - /images/galeries/gallerie-2b/20261206-102146-3.webp
+      - /images/galeries/gallerie-2b/20261206-102147-3.webp
+      - /images/galeries/gallerie-2b/20261206-102148-1.webp
+      - /images/galeries/gallerie-2b/20261206-102149-1.webp
+      - /images/galeries/gallerie-2b/20261206-102151-1.webp
+      - /images/galeries/gallerie-2b/20261206-102153.webp
+      - /images/galeries/gallerie-2b/20261206-102153-1.webp
+      - /images/galeries/gallerie-2b/20261206-102153-2.webp
+      - /images/galeries/gallerie-2b/20261206-102154.webp
+      - /images/galeries/gallerie-2b/20261206-102154-1.webp
     type: gallery
   - bloc_nom: Les Arts de vivre
     hidden: false
@@ -814,6 +936,21 @@ sections:
     type: text
   - bloc_nom: Gallerie 3
     hidden: false
+    images:
+      - /images/galeries/gallerie-3/20261206-101102.webp
+      - /images/galeries/gallerie-3/20261206-101102-2.webp
+      - /images/galeries/gallerie-3/20261206-101102-3.webp
+      - /images/galeries/gallerie-3/20261206-101103.webp
+      - /images/galeries/gallerie-3/20261206-101103-1.webp
+      - /images/galeries/gallerie-3/20261206-101103-2.webp
+      - /images/galeries/gallerie-3/20261206-101103-3.webp
+      - /images/galeries/gallerie-3/20261206-101103-4.webp
+      - /images/galeries/gallerie-3/20261206-101104.webp
+      - /images/galeries/gallerie-3/20261206-101104-1.webp
+      - /images/galeries/gallerie-3/20261206-101104-2.webp
+      - /images/galeries/gallerie-3/20261206-102148-3.webp
+      - /images/galeries/gallerie-3/20261206-102151.webp
+      - /images/galeries/gallerie-3/20261206-102151-3.webp
     type: gallery
   - bloc_nom: Les médecines & les arts de l’Odyssée
     hidden: false
@@ -931,6 +1068,24 @@ sections:
     type: items
   - bloc_nom: Gallerie 4
     hidden: false
+    images:
+      - /images/galeries/gallerie-4/20261025-101901.mp4
+      - /images/galeries/gallerie-4/20261025-102009.mp4
+      - /images/galeries/gallerie-4/20261025-102009-1.mp4
+      - /images/galeries/gallerie-4/20261025-102009-2.mp4
+      - /images/galeries/gallerie-4/20261025-102010-1.mp4
+      - /images/galeries/gallerie-4/20261025-102010-2.mp4
+      - /images/galeries/gallerie-4/20261025-102010-4.mp4
+      - /images/galeries/gallerie-4/20261025-102011.mp4
+      - /images/galeries/gallerie-4/20261025-102012-1.mp4
+      - /images/galeries/gallerie-4/20261129-180258-2.webp
+      - /images/galeries/gallerie-4/20261129-180304-3.webp
+      - /images/galeries/gallerie-4/20261129-180305-1.webp
+      - /images/galeries/gallerie-4/20261129-180305-2.webp
+      - /images/galeries/gallerie-4/20261129-180305-3.webp
+      - /images/galeries/gallerie-4/20261129-180313.webp
+      - /images/galeries/gallerie-4/20261206-090135-2.webp
+      - /images/galeries/gallerie-4/20261206-090136-1.webp
     type: gallery
   - bloc_nom: Citation Lorsqu’une femme dit
     hidden: false
@@ -1020,6 +1175,21 @@ sections:
     type: quotes
   - bloc_nom: Gallerie 5
     hidden: false
+    images:
+      - /images/galeries/gallerie-5/20261025-101859.mp4
+      - /images/galeries/gallerie-5/20261025-102009-3.mp4
+      - /images/galeries/gallerie-5/20261025-102010.mp4
+      - /images/galeries/gallerie-5/20261025-102010-3.mp4
+      - /images/galeries/gallerie-5/20261129-180255-1.webp
+      - /images/galeries/gallerie-5/20261129-180255-2.webp
+      - /images/galeries/gallerie-5/20261129-180303-3.webp
+      - /images/galeries/gallerie-5/20261129-180304-2.webp
+      - /images/galeries/gallerie-5/20261129-180312-3.webp
+      - /images/galeries/gallerie-5/20261129-180314-3.webp
+      - /images/galeries/gallerie-5/20261129-180315.webp
+      - /images/galeries/gallerie-5/20261129-181625.webp
+      - /images/galeries/gallerie-5/20261206-101053-1.webp
+      - /images/galeries/gallerie-5/20261206-101056-1.webp
     type: gallery
   - bloc_nom: Rejoindre Venus Odyssée
     hidden: false

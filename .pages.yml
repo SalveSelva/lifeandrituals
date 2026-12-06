@@ -131,7 +131,7 @@ components:
         fields:
           - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
-          - { name: images, label: "Photos", type: image, list: true }
+          - { name: images, label: "Photos et vidéos (.mp4)", type: image, list: true, options: { extensions: [jpg, jpeg, png, webp, gif, svg, avif, mp4, webm] } }
       - name: stats
         label: "Chiffres clés"
         fields:
