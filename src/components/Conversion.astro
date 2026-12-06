@@ -72,6 +72,7 @@ const raisons = [
     var html = document.documentElement, ver = html.dataset.version || 'A', page = html.dataset.abPage || location.pathname;
     function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
     function note(kind, reason, comment) {
+      if (store('nostats')) return; // visites de Laurent et Jana exclues (?nostats)
       var body = JSON.stringify({ p: page, v: ver, k: kind, r: reason || '', c: comment || '', m: depth });
       if (!(navigator.sendBeacon && navigator.sendBeacon('/api/feedback', body))) fetch('/api/feedback', { method: 'POST', body: body, keepalive: true }).catch(function () {});
     }
