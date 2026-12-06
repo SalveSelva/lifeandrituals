@@ -39,6 +39,7 @@ sections:
       La souveraineté n'est pas l'art de régner sur le monde, mais celui de ne
       plus lui abandonner son royaume intérieur.
     quote_author: Jana Yana
+    quote_signature: police
     type: hero
   - hidden: false
     items:
