@@ -1338,7 +1338,8 @@ sections:
       dans lequel elle se trouvera. Toute modification éventuelle sera
       communiquée suffisamment à l’avance.
     groups:
-      - title: 🌿 OUVERTURE & TERRE
+      - icon: /images/icones/icone-terre-gold.svg
+        title: OUVERTURE & TERRE
         items:
           - >-
             Dimanche 28 février · Cérémonie d’ouverture & de préparation · 14h00
@@ -1348,45 +1349,55 @@ sections:
             Mercredi 31 mars · Love Integration Call · 20h00 — 22h00 · Cette
             rencontre pourra exceptionnellement être déplacée au week-end du 3
             ou 4 avril.
-      - title: 🌊 EAU
+      - icon: /images/icones/icone-eau-gold.svg
+        title: EAU
         items:
           - Samedi 17 avril · Cérémonie de l’Eau · 14h00 — 18h30
           - Mercredi 28 avril · Love Integration Call · 20h00 — 22h00
-      - title: 🔥 FEU
+      - icon: /images/icones/icone-feu-gold.svg
+        title: FEU
         items:
           - Dimanche 16 mai · Cérémonie du Feu · 14h00 — 18h30
           - Mercredi 26 mai · Love Integration Call · 20h00 — 22h00
-      - title: 🌺 VENUS SISTAR — MULADHARA IMPACT
+      - icon: /images/icones/icone-venus-gold.svg
+        title: VENUS SISTAR — MULADHARA IMPACT
         items:
           - Samedi 19 juin · 14h00 — 18h00
           - Mercredi 30 juin · Love Integration Call · 20h00 — 22h00
-      - title: 🌺 VENUS SISTAR — SVADHISTHANA IMPACT
+      - icon: /images/icones/icone-venus-gold.svg
+        title: VENUS SISTAR — SVADHISTHANA IMPACT
         items:
           - Dimanche 18 juillet · 14h00 — 18h00
           - Mercredi 28 juillet · Love Integration Call · 20h00 — 22h00
-      - title: 🌺 VENUS SISTAR — MANIPURA IMPACT
+      - icon: /images/icones/icone-venus-gold.svg
+        title: VENUS SISTAR — MANIPURA IMPACT
         items:
           - Samedi 14 août · 14h00 — 18h00
           - Mercredi 25 août · Love Integration Call · 20h00 — 22h00
-      - title: 🌬 SOUFFLE
+      - icon: /images/icones/icone-air-lin.svg
+        title: SOUFFLE
         items:
           - Dimanche 19 septembre · Cérémonie du Souffle · 14h00 — 18h30
           - Mercredi 29 septembre · Love Integration Call · 20h00 — 22h00
-      - title: 🔔 SON
+      - icon: /images/icones/icone-rose-gold.svg
+        title: SON
         items:
           - Samedi 16 octobre · Cérémonie du Son · 14h00 — 18h30
           - Mercredi 27 octobre · Love Integration Call · 20h00 — 22h00
-      - title: ✧ VISION CRISTALLINE
+      - icon: /images/icones/icone-vision-gold.svg
+        title: VISION CRISTALLINE
         items:
           - >-
             Dimanche 14 novembre · Cérémonie de la Vision Cristalline · 14h00 —
             18h30
           - Mercredi 24 novembre · Love Integration Call · 20h00 — 22h00
-      - title: ✨ INTÉGRATION
+      - icon: /images/icones/icone-formation-gold.svg
+        title: INTÉGRATION
         items:
           - Samedi 18 décembre · Cérémonie d’Intégration · 14h00 — 18h00
           - Mercredi 29 décembre · Love Integration Call · 20h00 — 22h00
-      - title: 👑 COURONNEMENT
+      - icon: /images/icones/icone-tabac-gold.svg
+        title: COURONNEMENT
         items:
           - Dimanche 16 janvier 2028 · Cérémonie de Couronnement · 14h00 — 18h30
           - >-
