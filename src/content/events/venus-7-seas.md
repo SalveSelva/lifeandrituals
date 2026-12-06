@@ -458,22 +458,22 @@ sections:
     images:
       - /images/galeries/gallerie-2/19946917-16223098686rzcolage-02-02.webp
       - /images/galeries/gallerie-2/20261129-180306-3.webp
-      - /images/galeries/gallerie-2/20261129-180308.webp
       - /images/galeries/gallerie-2/20261129-180316-3.webp
       - /images/galeries/gallerie-2/20261129-180317.webp
       - /images/galeries/gallerie-2/20261206-090135-1.webp
+      - /images/galeries/gallerie-2/20261129-180308.webp
       - /images/galeries/gallerie-2/20261206-090150.webp
-      - /images/galeries/gallerie-2/20261206-090150-1.webp
       - /images/galeries/gallerie-2/20261206-090150-3.webp
-      - /images/galeries/gallerie-2/20261206-090152-3.webp
+      - /images/galeries/gallerie-2/20261206-090150-1.webp
       - /images/galeries/gallerie-2/20261206-090153-2.webp
+      - /images/galeries/gallerie-2/20261206-090152-3.webp
       - /images/galeries/gallerie-2/20261206-090153-3.webp
-      - /images/galeries/gallerie-2/20261206-090154-2.webp
-      - /images/galeries/gallerie-2/20261206-090154-3.webp
-      - /images/galeries/gallerie-2/20261206-090155-1.webp
       - /images/galeries/gallerie-2/20261206-090155-2.webp
-      - /images/galeries/gallerie-2/20261206-090155-3.webp
+      - /images/galeries/gallerie-2/20261206-090154-2.webp
+      - /images/galeries/gallerie-2/20261206-090155-1.webp
+      - /images/galeries/gallerie-2/20261206-090154-3.webp
       - /images/galeries/gallerie-2/20261206-090157-2.webp
+      - /images/galeries/gallerie-2/20261206-090155-3.webp
       - /images/galeries/gallerie-2/20261206-090157-3.webp
       - /images/galeries/gallerie-2/20261206-090157-4.webp
       - /images/galeries/gallerie-2/20261206-090158-4.webp
