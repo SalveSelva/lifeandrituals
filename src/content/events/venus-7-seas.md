@@ -120,36 +120,36 @@ sections:
     hidden: false
     images:
       - /images/27659e93.webp
-      - /images/f60ac979.webp
       - /images/0c90c0c5.webp
-      - /images/df6b059f.webp
+      - /images/galeries/gallerie-1/20261129-180259-1.webp
       - /images/221e7ad2.webp
-      - /images/f2079790.webp
+      - /images/f60ac979.webp
+      - /images/galeries/gallerie-1/20261129-180257.webp
       - /images/bb2bc8e5.webp
-      - /images/6f1f75d0.webp
-      - /images/2e660a64.webp
-      - /images/bd523f79.webp
-      - /images/697a6198.webp
-      - /images/0c80d420.webp
-      - /images/galeries/gallerie-1/19943518-16222965841nzweekend.webp
-      - /images/galeries/gallerie-1/20261129-180252.webp
-      - /images/galeries/gallerie-1/20261129-180252-1.webp
       - /images/galeries/gallerie-1/20261129-180254-1.webp
       - /images/galeries/gallerie-1/20261129-180255.webp
+      - /images/df6b059f.webp
+      - /images/2e660a64.webp
+      - /images/galeries/gallerie-1/20261129-180300-3.webp
+      - /images/galeries/gallerie-1/19943518-16222965841nzweekend.webp
+      - /images/galeries/gallerie-1/20261129-180257-1.webp
+      - /images/f2079790.webp
+      - /images/697a6198.webp
+      - /images/galeries/gallerie-1/20261129-180252.webp
+      - /images/0c80d420.webp
+      - /images/6f1f75d0.webp
+      - /images/galeries/gallerie-1/20261129-180302-2.webp
+      - /images/galeries/gallerie-1/20261129-180306-1.webp
+      - /images/galeries/gallerie-1/20261206-102149.webp
+      - /images/galeries/gallerie-1/20261129-180303-1.webp
+      - /images/bd523f79.webp
+      - /images/galeries/gallerie-1/20261129-180303-3.webp
+      - /images/galeries/gallerie-1/20261129-180252-1.webp
       - /images/galeries/gallerie-1/20261129-180255-1.webp
       - /images/galeries/gallerie-1/20261129-180255-2.webp
-      - /images/galeries/gallerie-1/20261129-180257.webp
-      - /images/galeries/gallerie-1/20261129-180257-1.webp
-      - /images/galeries/gallerie-1/20261129-180259-1.webp
-      - /images/galeries/gallerie-1/20261129-180300-3.webp
       - /images/galeries/gallerie-1/20261129-180301.webp
-      - /images/galeries/gallerie-1/20261129-180302-2.webp
-      - /images/galeries/gallerie-1/20261129-180303-1.webp
-      - /images/galeries/gallerie-1/20261129-180303-3.webp
-      - /images/galeries/gallerie-1/20261129-180306-1.webp
       - /images/galeries/gallerie-1/20261129-180314-2.webp
       - /images/galeries/gallerie-1/20261206-102148-2.webp
-      - /images/galeries/gallerie-1/20261206-102149.webp
       - /images/galeries/gallerie-1/20261206-102151-2.webp
     type: gallery
   - bloc_nom: Une formation de treize lune
