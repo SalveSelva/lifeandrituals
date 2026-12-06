@@ -52,6 +52,22 @@ sections:
   outro: 'Aucun prérequis : inutile d''avoir déjà suivi Jana ou d''avoir une pratique spirituelle.'
   background: clair
   type: list
+- bloc_nom: B · Galerie cercle
+  hidden: false
+  images:
+  - /images/galeries/gallerie-2/19946917-16223098686rzcolage-02-02.webp
+  - /images/galeries/gallerie-2/20261129-180306-3.webp
+  - /images/galeries/gallerie-2/20261129-180316-3.webp
+  - /images/galeries/gallerie-2/20261129-180317.webp
+  - /images/galeries/gallerie-2/20261206-090135-1.webp
+  - /images/galeries/gallerie-2/20261129-180308.webp
+  - /images/galeries/gallerie-2/20261206-090150.webp
+  - /images/galeries/gallerie-2/20261206-090150-3.webp
+  - /images/galeries/gallerie-2/20261206-090150-1.webp
+  - /images/galeries/gallerie-2/20261206-090153-2.webp
+  - /images/galeries/gallerie-2/20261206-090152-3.webp
+  - /images/galeries/gallerie-2/20261206-090153-3.webp
+  type: gallery
 - bloc_nom: B · 3 témoignages
   hidden: false
   title: Ce qu’elles en disent
@@ -143,23 +159,28 @@ sections:
     text: Rassembler le chemin parcouru et habiter votre vie de façon plus vaste et plus libre.
   background: prune
   type: items
-- bloc_nom: B · Galerie
+- bloc_nom: B · Galerie vidéos
   hidden: false
   images:
-  - /images/27659e93.webp
-  - /images/0c90c0c5.webp
-  - /images/galeries/gallerie-1/20261129-180259-1.webp
-  - /images/221e7ad2.webp
-  - /images/f60ac979.webp
-  - /images/galeries/gallerie-1/20261129-180257.webp
-  - /images/bb2bc8e5.webp
-  - /images/galeries/gallerie-1/20261129-180254-1.webp
-  - /images/galeries/gallerie-1/20261129-180255.webp
-  - /images/df6b059f.webp
-  - /images/2e660a64.webp
-  - /images/galeries/gallerie-1/20261129-180300-3.webp
-  - /images/galeries/gallerie-1/19943518-16222965841nzweekend.webp
-  - /images/galeries/gallerie-1/20261129-180257-1.webp
+  - /images/galeries/gallerie-4/20261025-101901.mp4
+  - /images/galeries/gallerie-4/20261129-180305-1.webp
+  - /images/galeries/gallerie-4/20261025-102009.mp4
+  - /images/galeries/gallerie-4/20261129-180305-2.webp
+  - /images/galeries/gallerie-4/20261025-102009-1.mp4
+  - /images/galeries/gallerie-4/20261129-180305-3.webp
+  - /images/galeries/gallerie-4/20261025-102009-2.mp4
+  - /images/galeries/gallerie-4/20261129-180313.webp
+  - /images/galeries/gallerie-4/20261025-102010-1.mp4
+  - /images/galeries/gallerie-4/20261206-090135-2.webp
+  - /images/galeries/gallerie-4/20261025-102010-2.mp4
+  - /images/galeries/gallerie-4/20261206-090136-1.webp
+  - /images/galeries/gallerie-4/20261025-102010-4.mp4
+  - /images/galeries/gallerie-4/20261025-102011.mp4
+  - /images/galeries/gallerie-4/20261025-102012-1.mp4
+  - /images/galeries/gallerie-5/20261025-101859.mp4
+  - /images/galeries/gallerie-5/20261025-102009-3.mp4
+  - /images/galeries/gallerie-5/20261025-102010.mp4
+  - /images/galeries/gallerie-5/20261025-102010-3.mp4
   type: gallery
 - bloc_nom: B · Jana
   hidden: false
@@ -183,6 +204,24 @@ sections:
   button_url: /jana-yana
   background: clair
   type: text
+- bloc_nom: B · Galerie Temple
+  hidden: false
+  images:
+  - /images/27659e93.webp
+  - /images/0c90c0c5.webp
+  - /images/galeries/gallerie-1/20261129-180259-1.webp
+  - /images/221e7ad2.webp
+  - /images/f60ac979.webp
+  - /images/galeries/gallerie-1/20261129-180257.webp
+  - /images/bb2bc8e5.webp
+  - /images/galeries/gallerie-1/20261129-180254-1.webp
+  - /images/galeries/gallerie-1/20261129-180255.webp
+  - /images/df6b059f.webp
+  - /images/2e660a64.webp
+  - /images/galeries/gallerie-1/20261129-180300-3.webp
+  - /images/galeries/gallerie-1/19943518-16222965841nzweekend.webp
+  - /images/galeries/gallerie-1/20261129-180257-1.webp
+  type: gallery
 - bloc_nom: B · Autres témoignages
   hidden: false
   title: Paroles de Vénusiennes
