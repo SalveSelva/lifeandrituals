@@ -17,6 +17,7 @@ seo_description: >-
 sections:
   - hidden: false
     top_image: /images/19873629_1622063998x4LGold-15.png
+    top_image_size: moyenne
     kicker: Cycle des Mystères du Temple Féminin
     intro: >-
       Un voyage initiatique d'une année entière, rythmé par des cérémonies
@@ -34,11 +35,10 @@ sections:
       - label: En savoir plus
         url: "#ecole"
         style: contour
-    note: >-
+    quote: >-
       La souveraineté n'est pas l'art de régner sur le monde, mais celui de ne
       plus lui abandonner son royaume intérieur.
-
-      - Jana yana -
+    quote_author: Jana Yana
     type: hero
   - hidden: false
     items:
