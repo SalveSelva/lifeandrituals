@@ -2,6 +2,7 @@
 title: Venus Odyssée
 title_line2: In The 7 Seas
 published: true
+test_actif: true
 categorie: Transmissions
 ordre: 2
 menu_label: Venus Odyssée
@@ -22,6 +23,7 @@ sections:
   - bloc_nom: Header
     hidden: false
     top_image: /images/lune-doree-b99a5b.png
+    mobile_compact: false
     top_image_size: petite
     kicker: Cycle des Mystères du Temple Féminin
     intro: >-
@@ -216,7 +218,7 @@ sections:
       - Archétype de souveraineté incarnée
       - Matrice de beauté fonctionnelle et structurante
     button_label: Je prends la mer avec vous
-    button_url: "#rejoindre"
+    button_url: "#invest"
     background: clair
     type: list
   - bloc_nom: Les cercles de femmes
@@ -639,7 +641,7 @@ sections:
       - value: 30h+
         label: de playlist de chants médecine
     button_label: Je rejoins le cercle
-    button_url: "#rejoindre"
+    button_url: "#invest"
     background: clair
     type: stats
   - bloc_nom: Citation Les portes vers le monde du Soi
@@ -1151,7 +1153,7 @@ sections:
       vie. Comme un rappel puissant que la spiritualité n'est pas une fuite du
       monde. Elle est une manière d'habiter la vie pleinement.
     button_label: Réserver ma place dans l'Odyssée
-    button_url: "#rejoindre"
+    button_url: "#invest"
     background: blanc
     type: list
   - bloc_nom: Citation L’âme est comme un château
@@ -1292,11 +1294,19 @@ sections:
       Avant de vous engager, voici en clair ce qui s’applique si vous devez
       annuler votre participation.
     items:
-      - "Jusqu’à 2 semaines après votre premier paiement : vous pouvez demander l’annulation de votre inscription, avec possibilité de remboursement."
+      - >-
+        Jusqu’à 2 semaines après votre premier paiement : vous pouvez demander
+        l’annulation de votre inscription, avec possibilité de remboursement.
       - "À partir du 28 janvier 2027 : plus aucun remboursement n’est possible."
-      - "Une fois Venus Odyssée commencée : l’arrêt volontaire du parcours ne donne pas droit à un remboursement."
-      - "Paiement en plusieurs fois : l’inscription engage sur l’intégralité du montant du parcours, et pas seulement sur les versements déjà effectués."
-      - "Les conditions détaillées d’annulation et d’inscription sont reprises dans les conditions acceptées au moment de l’inscription."
+      - >-
+        Une fois Venus Odyssée commencée : l’arrêt volontaire du parcours ne
+        donne pas droit à un remboursement.
+      - >-
+        Paiement en plusieurs fois : l’inscription engage sur l’intégralité du
+        montant du parcours, et pas seulement sur les versements déjà effectués.
+      - >-
+        Les conditions détaillées d’annulation et d’inscription sont reprises
+        dans les conditions acceptées au moment de l’inscription.
     background: sable
     type: list
   - bloc_nom: Citation Où, dans mon corps
@@ -1830,7 +1840,7 @@ sections:
     lettrine: false
     align: centre
     button_label: Réserver ma place
-    button_url: "#rejoindre"
+    button_url: "#invest"
     background: sable
     type: text
   - bloc_nom: Citation Il existe une connaissance
