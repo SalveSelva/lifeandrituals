@@ -274,6 +274,7 @@ components:
           - { name: decor_taille, label: "Taille des décors", type: select, options: { values: [petite, moyenne, grande] } }
           - { name: title, label: "Titre", type: string }
           - { name: intro, label: "Introduction", type: text }
+          - { name: titres_fond, label: "Titres des étapes sur fond aubergine (fait ressortir les icônes dorées)", type: boolean }
           - name: groups
             label: "Étapes"
             type: object

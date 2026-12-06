@@ -7,7 +7,7 @@ const sansEmoji = (t: string) => String(t ?? '').replace(/^[^\p{L}\p{N}]+/u, '')
 ---
 <Section b={b}>
   {b.intro && <div set:html={md(b.intro)} />}
-  <div class="calendrier">
+  <div class:list={['calendrier', b.titres_fond && 'titres-fond']}>
     {b.groups?.map((g: any) => (
       <div class="groupe">
         <h3 class:list={[g.icon && 'avec-icone']}>{g.icon && <img class="icone" src={g.icon} alt="" loading="lazy" />}{g.icon ? sansEmoji(g.title) : g.title}</h3>
@@ -22,5 +22,9 @@ const sansEmoji = (t: string) => String(t ?? '').replace(/^[^\p{L}\p{N}]+/u, '')
   h3 { font-size: 24px; margin-bottom: 6px; }
   .avec-icone { display: flex; align-items: center; gap: 12px; }
   .icone { flex: 0 0 auto; width: 40px; height: 40px; object-fit: contain; }
+  /* Option « Titres des étapes sur fond aubergine » */
+  .titres-fond .groupe { border-left: 0; padding-left: 0; }
+  .titres-fond h3 { background: var(--c-prune-fonce); color: var(--c-creme); padding: 12px 20px; margin-bottom: 14px; font-size: 22px; letter-spacing: .04em; }
+  .titres-fond ul { padding-left: 20px; border-left: 2px solid var(--c-or); }
   ul { list-style: none; padding: 0; margin: 0; font-size: 16px; display: grid; gap: 4px; }
 </style>

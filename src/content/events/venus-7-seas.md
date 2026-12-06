@@ -1430,6 +1430,7 @@ sections:
             Mercredi 26 janvier 2028 · Love Integration Call & intégration
             finale · 20h00 — 22h00
     background: clair
+    titres_fond: true
     type: schedule
   - bloc_nom: Venus Rivage
     hidden: false
