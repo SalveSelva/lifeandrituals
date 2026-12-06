@@ -205,26 +205,25 @@ sections:
   - bloc_nom: Gallerie  1b
     hidden: false
     images:
-      - /images/galeries/gallerie-1b/19763996-1621676143gdncolage-01-02.webp
       - /images/galeries/gallerie-1b/19874052-1622065110yhzcolage-01-01.webp
-      - /images/galeries/gallerie-1b/19874062-16220651320i3colage-01-03.webp
       - /images/galeries/gallerie-1b/19943511-1622296555bc4facebook-venus.webp
-      - /images/galeries/gallerie-1b/19946915-1622309861prbcolage-02-03.webp
+      - /images/galeries/gallerie-1b/19763996-1621676143gdncolage-01-02.webp
       - /images/galeries/gallerie-1b/19946919-1622309875bwicolage-02-01.webp
+      - /images/galeries/gallerie-1b/19874062-16220651320i3colage-01-03.webp
       - /images/galeries/gallerie-1b/19958159-1622381520erumockup-venus-en-ligne.webp
-      - /images/galeries/gallerie-1b/19958222-1622381923smvportail.webp
-      - /images/galeries/gallerie-1b/19979713-1622473534qtugrimoire-jana.webp
-      - /images/galeries/gallerie-1b/20261129-180303-2.webp
+      - /images/galeries/gallerie-1b/19946915-1622309861prbcolage-02-03.webp
       - /images/galeries/gallerie-1b/20261206-101053.webp
       - /images/galeries/gallerie-1b/20261206-101055.webp
-      - /images/galeries/gallerie-1b/20261206-101056.webp
+      - /images/galeries/gallerie-1b/19958222-1622381923smvportail.webp
       - /images/galeries/gallerie-1b/20261206-101056-2.webp
-      - /images/galeries/gallerie-1b/20261206-101057.webp
-      - /images/galeries/gallerie-1b/20261206-101058.webp
-      - /images/galeries/gallerie-1b/20261206-101058-1.webp
+      - /images/galeries/gallerie-1b/19979713-1622473534qtugrimoire-jana.webp
+      - /images/galeries/gallerie-1b/20261206-101056.webp
       - /images/galeries/gallerie-1b/20261206-101100.webp
-      - /images/galeries/gallerie-1b/20261206-101100-1.webp
+      - /images/galeries/gallerie-1b/20261206-101058-1.webp
+      - /images/galeries/gallerie-1b/20261206-101058.webp
       - /images/galeries/gallerie-1b/20261206-101101.webp
+      - /images/galeries/gallerie-1b/20261206-101100-1.webp
+      - /images/galeries/gallerie-1b/20261206-101057.webp
       - /images/galeries/gallerie-1b/20261206-101101-1.webp
       - /images/galeries/gallerie-1b/20261206-101102-1.webp
     type: gallery
