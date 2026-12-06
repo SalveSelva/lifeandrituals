@@ -141,16 +141,11 @@ sections:
       - /images/galeries/gallerie-1/20261129-180302-2.webp
       - /images/galeries/gallerie-1/20261129-180306-1.webp
       - /images/galeries/gallerie-1/20261206-102149.webp
+      - /images/galeries/gallerie-1/20261129-180301.webp
       - /images/galeries/gallerie-1/20261129-180303-1.webp
       - /images/bd523f79.webp
       - /images/galeries/gallerie-1/20261129-180303-3.webp
-      - /images/galeries/gallerie-1/20261129-180252-1.webp
-      - /images/galeries/gallerie-1/20261129-180255-1.webp
-      - /images/galeries/gallerie-1/20261129-180255-2.webp
-      - /images/galeries/gallerie-1/20261129-180301.webp
       - /images/galeries/gallerie-1/20261129-180314-2.webp
-      - /images/galeries/gallerie-1/20261206-102148-2.webp
-      - /images/galeries/gallerie-1/20261206-102151-2.webp
     type: gallery
   - bloc_nom: Une formation de treize lune
     hidden: false
