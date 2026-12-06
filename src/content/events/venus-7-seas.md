@@ -927,19 +927,18 @@ sections:
     hidden: false
     images:
       - /images/galeries/gallerie-3/20261206-101102.webp
+      - /images/galeries/gallerie-3/20261206-102151-3.webp
       - /images/galeries/gallerie-3/20261206-101102-2.webp
+      - /images/galeries/gallerie-3/20261206-101104-1.webp
+      - /images/galeries/gallerie-3/20261206-101103-2.webp
       - /images/galeries/gallerie-3/20261206-101102-3.webp
+      - /images/galeries/gallerie-3/20261206-101104.webp
       - /images/galeries/gallerie-3/20261206-101103.webp
       - /images/galeries/gallerie-3/20261206-101103-1.webp
-      - /images/galeries/gallerie-3/20261206-101103-2.webp
       - /images/galeries/gallerie-3/20261206-101103-3.webp
       - /images/galeries/gallerie-3/20261206-101103-4.webp
-      - /images/galeries/gallerie-3/20261206-101104.webp
-      - /images/galeries/gallerie-3/20261206-101104-1.webp
       - /images/galeries/gallerie-3/20261206-101104-2.webp
-      - /images/galeries/gallerie-3/20261206-102148-3.webp
       - /images/galeries/gallerie-3/20261206-102151.webp
-      - /images/galeries/gallerie-3/20261206-102151-3.webp
     type: gallery
   - bloc_nom: Les médecines & les arts de l’Odyssée
     hidden: false
