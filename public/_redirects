@@ -4,3 +4,5 @@
 /blog /articles  301
 /post/* /articles  301
 /blog/* /articles  301
+/links /liens  301
+/link /liens  301

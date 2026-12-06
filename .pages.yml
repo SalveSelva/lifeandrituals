@@ -453,6 +453,28 @@ content:
       - { name: value, label: "Montant envoyé au suivi publicitaire", type: number }
       - { name: currency, label: "Devise", type: string, default: EUR }
 
+  - name: liens
+    label: "Page Liens (réseaux sociaux)"
+    type: file
+    path: src/data/liens.json
+    format: json
+    fields:
+      - { name: nom, label: "Nom", type: string }
+      - { name: signature, label: "Ligne en écriture manuscrite", type: string }
+      - { name: accroche, label: "Accroche (petites majuscules)", type: string }
+      - { name: photo, label: "Photo ronde", type: image }
+      - { name: offres_a_la_une, label: "Afficher les offres « À la une » (avec leur image de carte)", type: boolean, default: true }
+      - { name: titre_une, label: "Petit titre au-dessus des offres à la une", type: string }
+      - name: liens
+        label: "Boutons"
+        type: object
+        list: true
+        fields:
+          - { name: titre, label: "Texte du bouton", type: string }
+          - { name: sous_titre, label: "Petite ligne sous le texte", type: string }
+          - { name: url, label: "Lien (ex. /offres ou https://…)", type: string }
+          - { name: icone, label: "Icône (SVG)", type: image }
+          - { name: mis_en_avant, label: "Bouton doré (mis en avant)", type: boolean }
   - name: site
     label: "Réglages du site"
     type: file

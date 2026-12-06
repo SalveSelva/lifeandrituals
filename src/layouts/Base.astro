@@ -3,8 +3,9 @@ import Suivi from '../components/Suivi.astro';
 import '../styles/theme.css';
 import site from '../data/site.json';
 import { offresParCategorie, offresALaUne, lienOffre, nomOffre, ancre } from '../lib/offres';
-interface Props { title: string; description?: string; noindex?: boolean; image?: string; version?: string; abPage?: string }
-const { title, description = site.description, noindex = false, image, version, abPage } = Astro.props;
+interface Props { title: string; description?: string; noindex?: boolean; image?: string; version?: string; abPage?: string; nu?: boolean }
+// nu : page sans en-tête ni pied de page (ex. /liens, la page des réseaux sociaux).
+const { title, description = site.description, noindex = false, image, version, abPage, nu = false } = Astro.props;
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 const gtm = site.gtm_id;
 // Pixels publicitaires (visites). Les achats Meta sont envoyés par le serveur (worker/meta.js),
@@ -39,7 +40,7 @@ const fullTitle = title === 'Accueil' ? site.name : `${title} | ${site.name}`;
 </head>
 <body>
   {gtm && <noscript><iframe src={`https://www.googletagmanager.com/ns.html?id=${gtm}`} height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>}
-  <header class="entete">
+  {!nu && <header class="entete">
     <div class="conteneur">
       <a href="/" class="logo"><img src={site.logo} alt={site.name} width="150" height="56" /></a>
       <nav class="menu" aria-label="Menu principal">
@@ -70,9 +71,9 @@ const fullTitle = title === 'Accueil' ? site.name : `${title} | ${site.name}`;
         )}
       </nav>
     </div>
-  </header>
+  </header>}
   <main><slot /></main>
-  <footer class="pied">
+  {!nu && <footer class="pied">
     <div class="conteneur">
       <div class="reseaux">
         {site.socials.facebook && <a href={site.socials.facebook} target="_blank" rel="noopener">Facebook</a>}
@@ -84,7 +85,7 @@ const fullTitle = title === 'Accueil' ? site.name : `${title} | ${site.name}`;
       <p>{site.footer_text}</p>
       {(site as any).footer_legal && <p class="mentions">{(site as any).footer_legal}</p>}
     </div>
-  </footer>
+  </footer>}
   <script is:inline>
     // Sous-menu Offres : survol sur ordinateur, toucher sur mobile ; se ferme en cliquant ailleurs ou avec Échap.
     (function () {
