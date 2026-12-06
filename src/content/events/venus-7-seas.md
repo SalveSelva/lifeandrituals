@@ -116,36 +116,59 @@ sections:
     lettrine: false
     background: blanc
     type: text
-  - bloc_nom: Gallerie 1
+  - bloc_nom: Gallerie 2b
     hidden: false
     images:
-      - /images/27659e93.webp
-      - /images/0c90c0c5.webp
-      - /images/galeries/gallerie-1/20261129-180259-1.webp
-      - /images/221e7ad2.webp
-      - /images/f60ac979.webp
-      - /images/galeries/gallerie-1/20261129-180257.webp
-      - /images/bb2bc8e5.webp
-      - /images/galeries/gallerie-1/20261129-180254-1.webp
-      - /images/galeries/gallerie-1/20261129-180255.webp
-      - /images/df6b059f.webp
-      - /images/2e660a64.webp
-      - /images/galeries/gallerie-1/20261129-180300-3.webp
-      - /images/galeries/gallerie-1/19943518-16222965841nzweekend.webp
-      - /images/galeries/gallerie-1/20261129-180257-1.webp
-      - /images/f2079790.webp
-      - /images/697a6198.webp
-      - /images/galeries/gallerie-1/20261129-180252.webp
-      - /images/0c80d420.webp
-      - /images/6f1f75d0.webp
-      - /images/galeries/gallerie-1/20261129-180302-2.webp
-      - /images/galeries/gallerie-1/20261129-180306-1.webp
-      - /images/galeries/gallerie-1/20261206-102149.webp
-      - /images/galeries/gallerie-1/20261129-180301.webp
-      - /images/galeries/gallerie-1/20261129-180303-1.webp
-      - /images/bd523f79.webp
-      - /images/galeries/gallerie-1/20261129-180303-3.webp
-      - /images/galeries/gallerie-1/20261129-180314-2.webp
+      - /images/galeries/gallerie-2b/20261025-102011-1.mp4
+      - /images/galeries/gallerie-2b/20261129-180303.webp
+      - /images/galeries/gallerie-2b/20261129-180304.webp
+      - /images/galeries/gallerie-2b/20261129-180307-1.webp
+      - /images/galeries/gallerie-2b/20261129-180304-1.webp
+      - /images/galeries/gallerie-2b/20261129-180308-1.webp
+      - /images/galeries/gallerie-2b/20261129-180309-1.webp
+      - /images/galeries/gallerie-2b/20261129-180310-2.webp
+      - /images/galeries/gallerie-2b/20261129-180309-2.webp
+      - /images/galeries/gallerie-2b/20261129-180309-3.webp
+      - /images/galeries/gallerie-2b/20261129-180311-3.webp
+      - /images/galeries/gallerie-2b/20261129-180312-2.webp
+      - /images/galeries/gallerie-2b/20261129-180313-2.webp
+      - /images/galeries/gallerie-2b/20261206-090132.webp
+      - /images/galeries/gallerie-2b/20261206-090151.webp
+      - /images/galeries/gallerie-2b/20261206-090152-2.webp
+      - /images/galeries/gallerie-2b/20261206-090152-4.webp
+      - /images/galeries/gallerie-2b/20261206-090154.webp
+      - /images/galeries/gallerie-2b/20261206-090154-4.webp
+      - /images/galeries/gallerie-2b/20261206-090157.webp
+      - /images/galeries/gallerie-2b/20261206-090155-4.webp
+      - /images/galeries/gallerie-2b/20261206-090158-1.webp
+      - /images/galeries/gallerie-2b/20261206-090156-3.webp
+      - /images/galeries/gallerie-2b/20261206-090158-2.webp
+      - /images/galeries/gallerie-2b/20261206-090159-1.webp
+      - /images/galeries/gallerie-2b/20261206-090158-3.webp
+      - /images/galeries/gallerie-2b/20261206-090159-3.webp
+      - /images/galeries/gallerie-2b/20261206-090159-2.webp
+      - /images/galeries/gallerie-2b/20261206-090200-1.webp
+      - /images/galeries/gallerie-2b/20261206-090200-2.webp
+      - /images/galeries/gallerie-2b/20261206-090201-2.webp
+      - /images/galeries/gallerie-2b/20261206-090202-1.webp
+      - /images/galeries/gallerie-2b/20261206-090206.webp
+      - /images/galeries/gallerie-2b/20261206-090203-2.webp
+      - /images/galeries/gallerie-2b/20261206-090203-4.webp
+      - /images/galeries/gallerie-2b/20261206-101059.webp
+      - /images/galeries/gallerie-2b/20261206-090204.webp
+      - /images/galeries/gallerie-2b/20261206-102142.webp
+      - /images/galeries/gallerie-2b/20261206-090204-1.webp
+      - /images/galeries/gallerie-2b/20261206-102146.webp
+      - /images/galeries/gallerie-2b/20261206-090205-2.webp
+      - /images/galeries/gallerie-2b/20261206-101054.webp
+      - /images/galeries/gallerie-2b/20261206-101054-2.webp
+      - /images/galeries/gallerie-2b/20261206-102146-3.webp
+      - /images/galeries/gallerie-2b/20261206-101100-2.webp
+      - /images/galeries/gallerie-2b/20261206-102143-1.webp
+      - /images/galeries/gallerie-2b/20261206-102146-2.webp
+      - /images/galeries/gallerie-2b/20261206-102153.webp
+      - /images/galeries/gallerie-2b/20261206-102153-1.webp
+      - /images/galeries/gallerie-2b/20261206-102153-2.webp
     type: gallery
   - bloc_nom: Une formation de treize lune
     hidden: false
@@ -627,59 +650,36 @@ sections:
         author: Clarissa Pinkola Estés, Women Who Run With the Wolves
     background: clair
     type: quotes
-  - bloc_nom: Gallerie 2b
+  - bloc_nom: Gallerie 1
     hidden: false
     images:
-      - /images/galeries/gallerie-2b/20261025-102011-1.mp4
-      - /images/galeries/gallerie-2b/20261129-180303.webp
-      - /images/galeries/gallerie-2b/20261129-180304.webp
-      - /images/galeries/gallerie-2b/20261129-180307-1.webp
-      - /images/galeries/gallerie-2b/20261129-180304-1.webp
-      - /images/galeries/gallerie-2b/20261129-180308-1.webp
-      - /images/galeries/gallerie-2b/20261129-180309-1.webp
-      - /images/galeries/gallerie-2b/20261129-180310-2.webp
-      - /images/galeries/gallerie-2b/20261129-180309-2.webp
-      - /images/galeries/gallerie-2b/20261129-180309-3.webp
-      - /images/galeries/gallerie-2b/20261129-180311-3.webp
-      - /images/galeries/gallerie-2b/20261129-180312-2.webp
-      - /images/galeries/gallerie-2b/20261129-180313-2.webp
-      - /images/galeries/gallerie-2b/20261206-090132.webp
-      - /images/galeries/gallerie-2b/20261206-090151.webp
-      - /images/galeries/gallerie-2b/20261206-090152-2.webp
-      - /images/galeries/gallerie-2b/20261206-090152-4.webp
-      - /images/galeries/gallerie-2b/20261206-090154.webp
-      - /images/galeries/gallerie-2b/20261206-090154-4.webp
-      - /images/galeries/gallerie-2b/20261206-090157.webp
-      - /images/galeries/gallerie-2b/20261206-090155-4.webp
-      - /images/galeries/gallerie-2b/20261206-090158-1.webp
-      - /images/galeries/gallerie-2b/20261206-090156-3.webp
-      - /images/galeries/gallerie-2b/20261206-090158-2.webp
-      - /images/galeries/gallerie-2b/20261206-090159-1.webp
-      - /images/galeries/gallerie-2b/20261206-090158-3.webp
-      - /images/galeries/gallerie-2b/20261206-090159-3.webp
-      - /images/galeries/gallerie-2b/20261206-090159-2.webp
-      - /images/galeries/gallerie-2b/20261206-090200-1.webp
-      - /images/galeries/gallerie-2b/20261206-090200-2.webp
-      - /images/galeries/gallerie-2b/20261206-090201-2.webp
-      - /images/galeries/gallerie-2b/20261206-090202-1.webp
-      - /images/galeries/gallerie-2b/20261206-090206.webp
-      - /images/galeries/gallerie-2b/20261206-090203-2.webp
-      - /images/galeries/gallerie-2b/20261206-090203-4.webp
-      - /images/galeries/gallerie-2b/20261206-101059.webp
-      - /images/galeries/gallerie-2b/20261206-090204.webp
-      - /images/galeries/gallerie-2b/20261206-102142.webp
-      - /images/galeries/gallerie-2b/20261206-090204-1.webp
-      - /images/galeries/gallerie-2b/20261206-102146.webp
-      - /images/galeries/gallerie-2b/20261206-090205-2.webp
-      - /images/galeries/gallerie-2b/20261206-101054.webp
-      - /images/galeries/gallerie-2b/20261206-101054-2.webp
-      - /images/galeries/gallerie-2b/20261206-102146-3.webp
-      - /images/galeries/gallerie-2b/20261206-101100-2.webp
-      - /images/galeries/gallerie-2b/20261206-102143-1.webp
-      - /images/galeries/gallerie-2b/20261206-102146-2.webp
-      - /images/galeries/gallerie-2b/20261206-102153.webp
-      - /images/galeries/gallerie-2b/20261206-102153-1.webp
-      - /images/galeries/gallerie-2b/20261206-102153-2.webp
+      - /images/27659e93.webp
+      - /images/0c90c0c5.webp
+      - /images/galeries/gallerie-1/20261129-180259-1.webp
+      - /images/221e7ad2.webp
+      - /images/f60ac979.webp
+      - /images/galeries/gallerie-1/20261129-180257.webp
+      - /images/bb2bc8e5.webp
+      - /images/galeries/gallerie-1/20261129-180254-1.webp
+      - /images/galeries/gallerie-1/20261129-180255.webp
+      - /images/df6b059f.webp
+      - /images/2e660a64.webp
+      - /images/galeries/gallerie-1/20261129-180300-3.webp
+      - /images/galeries/gallerie-1/19943518-16222965841nzweekend.webp
+      - /images/galeries/gallerie-1/20261129-180257-1.webp
+      - /images/f2079790.webp
+      - /images/697a6198.webp
+      - /images/galeries/gallerie-1/20261129-180252.webp
+      - /images/0c80d420.webp
+      - /images/6f1f75d0.webp
+      - /images/galeries/gallerie-1/20261129-180302-2.webp
+      - /images/galeries/gallerie-1/20261129-180306-1.webp
+      - /images/galeries/gallerie-1/20261206-102149.webp
+      - /images/galeries/gallerie-1/20261129-180301.webp
+      - /images/galeries/gallerie-1/20261129-180303-1.webp
+      - /images/bd523f79.webp
+      - /images/galeries/gallerie-1/20261129-180303-3.webp
+      - /images/galeries/gallerie-1/20261129-180314-2.webp
     type: gallery
   - bloc_nom: Les Arts de vivre
     hidden: false
