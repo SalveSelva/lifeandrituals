@@ -179,6 +179,8 @@ sections:
     background: clair
     type: quotes
   - hidden: false
+    type: gallery
+  - hidden: false
     eyebrow: Les médecines transmises
     title: Une médecine vénusienne intégrée, archétypale, transversale
     intro: >-
@@ -400,23 +402,6 @@ sections:
     lettrine: true
     background: clair
     type: text
-  - hidden: false
-    images:
-      - /images/51a8f3b8.webp
-      - /images/4f0aaeec.webp
-      - /images/49c4df4b.webp
-      - /images/210a5c8e.webp
-      - /images/07a49bb5.webp
-      - /images/30f626f2.webp
-      - /images/dcf6077b.webp
-      - /images/f9ae3f7b.webp
-      - /images/6b76b57f.webp
-      - /images/c594c9e5.webp
-      - /images/d67c1566.webp
-      - /images/d299f509.webp
-      - /images/65142e6f.webp
-      - /images/c66cd1b3.webp
-    type: gallery
   - hidden: false
     title: Les sept mers
     intro: >-
@@ -1197,6 +1182,18 @@ sections:
     lettrine: false
     background: prune
     type: text
+  - hidden: false
+    images:
+      - /images/4f0aaeec.webp
+      - /images/49c4df4b.webp
+      - /images/07a49bb5.webp
+      - /images/30f626f2.webp
+      - /images/c66cd1b3.webp
+      - /images/f9ae3f7b.webp
+      - /images/6b76b57f.webp
+      - /images/d67c1566.webp
+      - /images/d299f509.webp
+    type: gallery
   - hidden: false
     title: Questions fréquentes
     items:
