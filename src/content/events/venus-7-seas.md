@@ -17,7 +17,7 @@ seo_description: >-
 sections:
   - bloc_nom: Header
     hidden: false
-    top_image: /images/19873629_1622063998x4LGold-15.png
+    top_image: /images/lune-doree-b99a5b.png
     top_image_size: moyenne
     kicker: Cycle des Mystères du Temple Féminin
     intro: >-
