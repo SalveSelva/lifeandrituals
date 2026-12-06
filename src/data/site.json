@@ -26,14 +26,10 @@
     "instagram": "https://www.instagram.com/life.and.rituals/",
     "tiktok": "https://www.tiktok.com/@lifeandrituals"
   },
-  "gtm_id": "",
   "meta_pixel_id": "1340038148021350",
-  "tiktok_pixel_id": "",
-  "instagram_widget_id": "",
-  "turnstile_site_key": "",
   "footer_text": "©2026 Jana Yana Life And Rituals",
+  "signature_font_file": "/images/Amalfi Coast.ttf",
   "whatsapp": "+32485748988",
   "exit_popup": true,
-  "newsletter_signup": false,
-  "signature_font_file": ""
+  "newsletter_signup": false
 }
