@@ -633,62 +633,53 @@ sections:
       - /images/galeries/gallerie-2b/20261025-102011-1.mp4
       - /images/galeries/gallerie-2b/20261129-180303.webp
       - /images/galeries/gallerie-2b/20261129-180304.webp
-      - /images/galeries/gallerie-2b/20261129-180304-1.webp
       - /images/galeries/gallerie-2b/20261129-180307-1.webp
+      - /images/galeries/gallerie-2b/20261129-180304-1.webp
       - /images/galeries/gallerie-2b/20261129-180308-1.webp
       - /images/galeries/gallerie-2b/20261129-180309-1.webp
+      - /images/galeries/gallerie-2b/20261129-180310-2.webp
       - /images/galeries/gallerie-2b/20261129-180309-2.webp
       - /images/galeries/gallerie-2b/20261129-180309-3.webp
-      - /images/galeries/gallerie-2b/20261129-180310-2.webp
       - /images/galeries/gallerie-2b/20261129-180311-3.webp
       - /images/galeries/gallerie-2b/20261129-180312-2.webp
       - /images/galeries/gallerie-2b/20261129-180313-2.webp
-      - /images/galeries/gallerie-2b/20261129-180316-2.webp
       - /images/galeries/gallerie-2b/20261206-090132.webp
       - /images/galeries/gallerie-2b/20261206-090151.webp
       - /images/galeries/gallerie-2b/20261206-090152-2.webp
       - /images/galeries/gallerie-2b/20261206-090152-4.webp
       - /images/galeries/gallerie-2b/20261206-090154.webp
       - /images/galeries/gallerie-2b/20261206-090154-4.webp
-      - /images/galeries/gallerie-2b/20261206-090155-4.webp
-      - /images/galeries/gallerie-2b/20261206-090156-3.webp
       - /images/galeries/gallerie-2b/20261206-090157.webp
+      - /images/galeries/gallerie-2b/20261206-090155-4.webp
       - /images/galeries/gallerie-2b/20261206-090158-1.webp
+      - /images/galeries/gallerie-2b/20261206-090156-3.webp
       - /images/galeries/gallerie-2b/20261206-090158-2.webp
-      - /images/galeries/gallerie-2b/20261206-090158-3.webp
       - /images/galeries/gallerie-2b/20261206-090159-1.webp
-      - /images/galeries/gallerie-2b/20261206-090159-2.webp
+      - /images/galeries/gallerie-2b/20261206-090158-3.webp
       - /images/galeries/gallerie-2b/20261206-090159-3.webp
+      - /images/galeries/gallerie-2b/20261206-090159-2.webp
       - /images/galeries/gallerie-2b/20261206-090200-1.webp
       - /images/galeries/gallerie-2b/20261206-090200-2.webp
       - /images/galeries/gallerie-2b/20261206-090201-2.webp
       - /images/galeries/gallerie-2b/20261206-090202-1.webp
+      - /images/galeries/gallerie-2b/20261206-090206.webp
       - /images/galeries/gallerie-2b/20261206-090203-2.webp
       - /images/galeries/gallerie-2b/20261206-090203-4.webp
+      - /images/galeries/gallerie-2b/20261206-101059.webp
       - /images/galeries/gallerie-2b/20261206-090204.webp
+      - /images/galeries/gallerie-2b/20261206-102142.webp
       - /images/galeries/gallerie-2b/20261206-090204-1.webp
+      - /images/galeries/gallerie-2b/20261206-102146.webp
       - /images/galeries/gallerie-2b/20261206-090205-2.webp
-      - /images/galeries/gallerie-2b/20261206-090206.webp
       - /images/galeries/gallerie-2b/20261206-101054.webp
       - /images/galeries/gallerie-2b/20261206-101054-2.webp
-      - /images/galeries/gallerie-2b/20261206-101059.webp
-      - /images/galeries/gallerie-2b/20261206-101100-2.webp
-      - /images/galeries/gallerie-2b/20261206-102141.webp
-      - /images/galeries/gallerie-2b/20261206-102142.webp
-      - /images/galeries/gallerie-2b/20261206-102143-1.webp
-      - /images/galeries/gallerie-2b/20261206-102146.webp
-      - /images/galeries/gallerie-2b/20261206-102146-1.webp
-      - /images/galeries/gallerie-2b/20261206-102146-2.webp
       - /images/galeries/gallerie-2b/20261206-102146-3.webp
-      - /images/galeries/gallerie-2b/20261206-102147-3.webp
-      - /images/galeries/gallerie-2b/20261206-102148-1.webp
-      - /images/galeries/gallerie-2b/20261206-102149-1.webp
-      - /images/galeries/gallerie-2b/20261206-102151-1.webp
+      - /images/galeries/gallerie-2b/20261206-101100-2.webp
+      - /images/galeries/gallerie-2b/20261206-102143-1.webp
+      - /images/galeries/gallerie-2b/20261206-102146-2.webp
       - /images/galeries/gallerie-2b/20261206-102153.webp
       - /images/galeries/gallerie-2b/20261206-102153-1.webp
       - /images/galeries/gallerie-2b/20261206-102153-2.webp
-      - /images/galeries/gallerie-2b/20261206-102154.webp
-      - /images/galeries/gallerie-2b/20261206-102154-1.webp
     type: gallery
   - bloc_nom: Les Arts de vivre
     hidden: false
