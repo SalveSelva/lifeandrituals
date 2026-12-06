@@ -18,7 +18,7 @@ sections:
   - bloc_nom: Header
     hidden: false
     top_image: /images/lune-doree-b99a5b.png
-    top_image_size: moyenne
+    top_image_size: petite
     kicker: Cycle des Mystères du Temple Féminin
     intro: >-
       Un voyage initiatique d'une année entière, rythmé par des cérémonies
