@@ -26,6 +26,8 @@ components:
         label: "En-tête avec grande image"
         fields:
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
+          - { name: top_image, label: "Petite image au-dessus du surtitre (logo, symbole…)", type: image }
+          - { name: top_image_size, label: "Taille de cette image", type: select, options: { values: [petite, moyenne, grande] } }
           - { name: kicker, label: "Surtitre", type: string }
           - { name: intro, label: "Phrase d'accroche", type: text }
           - { name: eyebrow, label: "Petite ligne dorée", type: string }

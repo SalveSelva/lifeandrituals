@@ -8,6 +8,7 @@ const meta = b.show_dates && event
 <section class="hero">
   {b.image && <div class="hero-img"><img src={b.image} alt="" fetchpriority="high" /></div>}
   <div class="hero-texte">
+    {b.top_image && <img class:list={['image-haut', `taille-${b.top_image_size ?? 'moyenne'}`]} src={b.top_image} alt="" />}
     {b.kicker && <p class="kicker">{b.kicker}</p>}
     {b.intro && <p class="intro">{b.intro}</p>}
     {b.eyebrow && <p class="surtitre">{b.eyebrow}</p>}
@@ -24,6 +25,8 @@ const meta = b.show_dates && event
   .hero { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); background: var(--c-sable); min-height: 620px; }
   .hero-img img { width: 100%; height: 100%; object-fit: cover; }
   .hero-texte { padding: 64px clamp(20px, 6vw, 80px); display: flex; flex-direction: column; justify-content: center; }
+  .image-haut { display: block; height: auto; margin: 0 0 22px; }
+  .taille-petite { width: 120px; } .taille-moyenne { width: 200px; } .taille-grande { width: 320px; max-width: 100%; }
   .kicker { font-family: var(--f-titre); font-size: 26px; color: var(--c-prune); margin: 0 0 4px; }
   .intro { max-width: 46ch; margin-bottom: 24px; }
   h1 em { font-style: italic; color: var(--c-prune-fonce); }
