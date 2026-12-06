@@ -27,6 +27,9 @@ components:
         fields:
           - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
+          - { name: decor_haut, label: "Décor en haut du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_bas, label: "Décor en bas du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_taille, label: "Taille des décors", type: select, options: { values: [petite, moyenne, grande] } }
           - { name: top_image, label: "Petite image au-dessus du surtitre (logo, symbole…)", type: image }
           - { name: top_image_size, label: "Taille de cette image", type: select, options: { values: [petite, moyenne, grande] } }
           - { name: kicker, label: "Surtitre", type: string }
@@ -55,12 +58,18 @@ components:
         fields:
           - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
+          - { name: decor_haut, label: "Décor en haut du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_bas, label: "Décor en bas du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_taille, label: "Taille des décors", type: select, options: { values: [petite, moyenne, grande] } }
           - { name: items, label: "Mots", type: string, list: true }
       - name: text
         label: "Texte (avec image facultative)"
         fields:
           - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
+          - { name: decor_haut, label: "Décor en haut du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_bas, label: "Décor en bas du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_taille, label: "Taille des décors", type: select, options: { values: [petite, moyenne, grande] } }
           - { name: anchor, label: "Ancre (pour un lien #…)", type: string }
           - { name: eyebrow, label: "Petite ligne dorée", type: string }
           - { name: title, label: "Titre", type: string }
@@ -78,6 +87,9 @@ components:
         fields:
           - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
+          - { name: decor_haut, label: "Décor en haut du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_bas, label: "Décor en bas du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_taille, label: "Taille des décors", type: select, options: { values: [petite, moyenne, grande] } }
           - { name: anchor, label: "Ancre", type: string }
           - { name: eyebrow, label: "Petite ligne dorée", type: string }
           - { name: title, label: "Titre", type: string }
@@ -93,6 +105,9 @@ components:
         fields:
           - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
+          - { name: decor_haut, label: "Décor en haut du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_bas, label: "Décor en bas du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_taille, label: "Taille des décors", type: select, options: { values: [petite, moyenne, grande] } }
           - { name: anchor, label: "Ancre", type: string }
           - { name: eyebrow, label: "Petite ligne dorée", type: string }
           - { name: title, label: "Titre", type: string }
@@ -114,6 +129,9 @@ components:
         fields:
           - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
+          - { name: decor_haut, label: "Décor en haut du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_bas, label: "Décor en bas du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_taille, label: "Taille des décors", type: select, options: { values: [petite, moyenne, grande] } }
           - { name: eyebrow, label: "Petite ligne dorée", type: string }
           - { name: title, label: "Titre", type: string }
           - name: items
@@ -131,12 +149,18 @@ components:
         fields:
           - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
+          - { name: decor_haut, label: "Décor en haut du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_bas, label: "Décor en bas du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_taille, label: "Taille des décors", type: select, options: { values: [petite, moyenne, grande] } }
           - { name: images, label: "Photos et vidéos (.mp4)", type: image, list: true, options: { extensions: [jpg, jpeg, png, webp, gif, svg, avif, mp4, webm] } }
       - name: stats
         label: "Chiffres clés"
         fields:
           - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
+          - { name: decor_haut, label: "Décor en haut du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_bas, label: "Décor en bas du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_taille, label: "Taille des décors", type: select, options: { values: [petite, moyenne, grande] } }
           - { name: title, label: "Titre", type: string }
           - name: items
             label: "Chiffres"
@@ -154,6 +178,9 @@ components:
         fields:
           - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
+          - { name: decor_haut, label: "Décor en haut du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_bas, label: "Décor en bas du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_taille, label: "Taille des décors", type: select, options: { values: [petite, moyenne, grande] } }
           - { name: title, label: "Titre", type: string }
           - { name: intro, label: "Introduction", type: text }
           - name: items
@@ -171,12 +198,18 @@ components:
         fields:
           - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
+          - { name: decor_haut, label: "Décor en haut du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_bas, label: "Décor en bas du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_taille, label: "Taille des décors", type: select, options: { values: [petite, moyenne, grande] } }
           - { name: short, label: "Version courte avec « Lire la suite »", type: boolean }
       - name: people
         label: "Personnes (intervenantes)"
         fields:
           - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
+          - { name: decor_haut, label: "Décor en haut du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_bas, label: "Décor en bas du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_taille, label: "Taille des décors", type: select, options: { values: [petite, moyenne, grande] } }
           - { name: eyebrow, label: "Petite ligne dorée", type: string }
           - { name: title, label: "Titre", type: string }
           - name: items
@@ -194,6 +227,9 @@ components:
         fields:
           - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
+          - { name: decor_haut, label: "Décor en haut du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_bas, label: "Décor en bas du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_taille, label: "Taille des décors", type: select, options: { values: [petite, moyenne, grande] } }
           - { name: anchor, label: "Ancre", type: string }
           - { name: eyebrow, label: "Petite ligne dorée", type: string }
           - { name: title, label: "Titre", type: string }
@@ -230,6 +266,9 @@ components:
         fields:
           - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
+          - { name: decor_haut, label: "Décor en haut du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_bas, label: "Décor en bas du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_taille, label: "Taille des décors", type: select, options: { values: [petite, moyenne, grande] } }
           - { name: title, label: "Titre", type: string }
           - { name: intro, label: "Introduction", type: text }
           - name: groups
@@ -245,6 +284,9 @@ components:
         fields:
           - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
+          - { name: decor_haut, label: "Décor en haut du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_bas, label: "Décor en bas du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_taille, label: "Taille des décors", type: select, options: { values: [petite, moyenne, grande] } }
           - { name: title, label: "Titre", type: string }
           - name: items
             label: "Questions"
@@ -259,6 +301,9 @@ components:
         fields:
           - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
+          - { name: decor_haut, label: "Décor en haut du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_bas, label: "Décor en bas du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_taille, label: "Taille des décors", type: select, options: { values: [petite, moyenne, grande] } }
           - { name: title, label: "Titre", type: string }
           - name: items
             label: "Citations"
@@ -275,6 +320,9 @@ components:
         fields:
           - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
+          - { name: decor_haut, label: "Décor en haut du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_bas, label: "Décor en bas du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_taille, label: "Taille des décors", type: select, options: { values: [petite, moyenne, grande] } }
           - { name: eyebrow, label: "Petite ligne dorée", type: string }
           - { name: title, label: "Titre", type: string }
           - { name: background, component: fond }
@@ -283,12 +331,18 @@ components:
         fields:
           - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
+          - { name: decor_haut, label: "Décor en haut du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_bas, label: "Décor en bas du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_taille, label: "Taille des décors", type: select, options: { values: [petite, moyenne, grande] } }
           - { name: title, label: "Petite ligne", type: string }
       - name: contact
         label: "Formulaire de contact"
         fields:
           - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
+          - { name: decor_haut, label: "Décor en haut du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_bas, label: "Décor en bas du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_taille, label: "Taille des décors", type: select, options: { values: [petite, moyenne, grande] } }
           - { name: title, label: "Titre", type: string }
           - { name: text, label: "Texte", type: text }
 

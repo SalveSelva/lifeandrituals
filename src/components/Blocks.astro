@@ -43,5 +43,12 @@ const visibles = sections.filter((b: any) => b && !b.hidden && map[b.type]);
 ---
 {visibles.map((b: any, i: number) => {
   const C = map[b.type];
-  return <><div class="suivi-bloc" data-i={i} data-nom={nom(b)} aria-hidden="true"></div><C b={b} event={event} /></>;
+  // Décors facultatifs (SVG…) juste au-dessus et en dessous du bloc, sur le même fond que lui.
+  const fond = `fond-${b.background ?? 'clair'}`, taille = `decor-${b.decor_taille ?? 'moyenne'}`;
+  return <>
+    <div class="suivi-bloc" data-i={i} data-nom={nom(b)} aria-hidden="true"></div>
+    {b.decor_haut && <div class:list={['decor', 'decor-haut', fond, taille]} aria-hidden="true"><img src={b.decor_haut} alt="" loading="lazy" /></div>}
+    <C b={b} event={event} />
+    {b.decor_bas && <div class:list={['decor', 'decor-bas', fond, taille]} aria-hidden="true"><img src={b.decor_bas} alt="" loading="lazy" /></div>}
+  </>;
 })}

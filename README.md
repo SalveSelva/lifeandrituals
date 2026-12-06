@@ -26,6 +26,8 @@ citations, liste des événements, Instagram, formulaire de contact.
 
 Chaque bloc a une case « Cacher ce bloc » : coché, il reste dans l'éditeur mais n'apparaît plus sur le site.
 
+Chaque bloc peut aussi recevoir un **décor en haut** et un **décor en bas** (une icône SVG du dossier icones, ou n'importe quelle image), centré, sur le même fond que le bloc, en taille petite, moyenne ou grande.
+
 La biographie de Jana s'écrit une seule fois (« Biographie de Jana ») et apparaît partout où le bloc est placé.
 
 ## Le thème

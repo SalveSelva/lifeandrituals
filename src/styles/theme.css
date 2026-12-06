@@ -122,3 +122,14 @@ p { margin: 0 0 1em; }
 figcaption.signature { text-transform: none !important; letter-spacing: 0 !important; margin-top: 26px !important; line-height: 1; }
 .signature-texte { font-family: var(--f-signature); font-style: normal; font-weight: 400; font-size: 26px; line-height: 1.2; color: var(--c-prune); }
 .signature-image { display: inline-block; height: 44px; width: auto; max-width: 220px; }
+
+/* Décors (SVG…) en haut / en bas d'un bloc, choisis dans l'éditeur */
+.decor { display: flex; justify-content: center; }
+.decor img { height: var(--h-decor); width: auto; max-width: 80vw; }
+.decor-petite { --h-decor: clamp(36px, 5vw, 48px); }
+.decor-moyenne { --h-decor: clamp(56px, 8vw, 80px); }
+.decor-grande { --h-decor: clamp(90px, 13vw, 140px); }
+.decor-haut { padding-top: var(--marge-section); }
+.decor-bas { padding-bottom: var(--marge-section); }
+.decor-haut + .section { padding-top: 28px; }
+.section:has(+ .decor-bas) { padding-bottom: 28px; }
