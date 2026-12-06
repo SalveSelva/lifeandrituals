@@ -10,6 +10,9 @@ format: Traversée de deux jours
 card_summary: Deux jours pour franchir le seuil des Arts du Temple Vénusien, à Bruxelles.
 card_image: /images/b2fef68d.webp
 seo_description: Venus Rising, une traversée de deux jours. La première porte des Arts du Temple Vénusien et de l'École des Mystères Féminins.
+categorie: Retraites collectives
+ordre: 7
+menu_label: Venus Rising
 sections:
 - type: hero
   eyebrow: Arts du Temple · École des Mystères Féminins

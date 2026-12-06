@@ -2,6 +2,7 @@
 import Suivi from '../components/Suivi.astro';
 import '../styles/theme.css';
 import site from '../data/site.json';
+import { offresParCategorie, offresALaUne, lienOffre, nomOffre, ancre } from '../lib/offres';
 interface Props { title: string; description?: string; noindex?: boolean; image?: string; version?: string; abPage?: string }
 const { title, description = site.description, noindex = false, image, version, abPage } = Astro.props;
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
@@ -10,6 +11,9 @@ const gtm = site.gtm_id;
 // donc le pixel Meta n'envoie que les visites : aucun risque de double comptage.
 const metaPixel = (site as any).meta_pixel_id;
 const tiktokPixel = (site as any).tiktok_pixel_id;
+// Sous-menu automatique sous l'entrée de menu qui pointe vers /offres.
+const categories = await offresParCategorie();
+const aLaUne = await offresALaUne();
 const fullTitle = title === 'Accueil' ? site.name : `${title} | ${site.name}`;
 ---
 <!doctype html>
@@ -39,7 +43,26 @@ const fullTitle = title === 'Accueil' ? site.name : `${title} | ${site.name}`;
     <div class="conteneur">
       <a href="/" class="logo"><img src={site.logo} alt={site.name} width="150" height="56" /></a>
       <nav class="menu" aria-label="Menu principal">
-        {site.menu.filter((m) => m.label && m.url).map((m) => <a href={m.url} aria-current={path === m.url ? 'page' : undefined}>{m.label}</a>)}
+        {site.menu.filter((m) => m.label && m.url).map((m) => m.url === '/offres' && categories.length > 0 ? (
+          <details class="sous-menu">
+            <summary aria-current={path === '/offres' || path.startsWith('/events/') ? 'page' : undefined}>{m.label}<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg></summary>
+            <div class="panneau">
+              {aLaUne.length > 0 && (
+                <div class="colonne une">
+                  <a class="categorie" href="/offres">À la une</a>
+                  {aLaUne.map((e) => <a href={lienOffre(e)} aria-current={path === lienOffre(e) ? 'page' : undefined}>{nomOffre(e)}</a>)}
+                </div>
+              )}
+              {categories.map((c) => (
+                <div class="colonne">
+                  <a class="categorie" href={`/offres#${ancre(c.nom)}`}>{c.nom}</a>
+                  {c.offres.map((e) => <a href={lienOffre(e)} aria-current={path === lienOffre(e) ? 'page' : undefined}>{nomOffre(e)}</a>)}
+                </div>
+              ))}
+              <a class="toutes" href="/offres">Voir toutes les offres →</a>
+            </div>
+          </details>
+        ) : <a href={m.url} aria-current={path === m.url ? 'page' : undefined}>{m.label}</a>)}
         {site.login_url && (
           <a href={site.login_url} class="connexion" title="Espace Tribu : se connecter" aria-label="Espace Tribu : se connecter">
             <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="8" r="4" /><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" /></svg>
@@ -60,6 +83,19 @@ const fullTitle = title === 'Accueil' ? site.name : `${title} | ${site.name}`;
       <p>{site.footer_text}</p>
     </div>
   </footer>
+  <script is:inline>
+    // Sous-menu Offres : survol sur ordinateur, toucher sur mobile ; se ferme en cliquant ailleurs ou avec Échap.
+    (function () {
+      var sm = document.querySelector('.sous-menu');
+      if (!sm) return;
+      var survol = matchMedia('(hover: hover) and (pointer: fine)');
+      var t;
+      sm.addEventListener('mouseenter', function () { if (survol.matches) { clearTimeout(t); sm.open = true; } });
+      sm.addEventListener('mouseleave', function () { if (survol.matches) t = setTimeout(function () { sm.open = false; }, 250); });
+      document.addEventListener('click', function (e) { if (!sm.contains(e.target)) sm.open = false; });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') sm.open = false; });
+    })();
+  </script>
   <script is:inline>
     // Apparition au défilement (style dans theme.css, section « Apparition au défilement »).
     (function () {

@@ -13,6 +13,8 @@ card_image: /images/Venus Jungle.jpeg
 seo_description: >-
   Un voyage initiatique d'une année entière, rythmé par des cérémonies profondes
   et des rituels qui les intègrent.
+categorie: Transmissions
+ordre: 3
 sections:
   - hidden: false
     kicker: Retraite dans la jungle brésilienne

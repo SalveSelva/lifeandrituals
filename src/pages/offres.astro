@@ -1,0 +1,25 @@
+---
+// Page « Offres » : d'abord les offres « À la une », puis toutes les offres par catégorie.
+import Base from '../layouts/Base.astro';
+import Section from '../components/Section.astro';
+import EventCard from '../components/EventCard.astro';
+import { offresParCategorie, offresALaUne, ancre } from '../lib/offres';
+const une = await offresALaUne();
+const categories = await offresParCategorie();
+const fonds = ['blanc', 'clair'];
+---
+<Base title="Offres">
+  {une.length > 0 && (
+    <Section b={{ eyebrow: 'Arts du Temple · École des Mystères Féminins', title: 'À la une', background: 'clair' }} wide>
+      <div class="liste">{une.map((e) => <EventCard e={e} />)}</div>
+    </Section>
+  )}
+  {categories.map((c, i) => (
+    <Section b={{ title: c.nom, anchor: ancre(c.nom), background: fonds[(i + (une.length > 0 ? 0 : 1)) % 2] }} wide>
+      <div class="liste">{c.offres.map((e) => <EventCard e={e} />)}</div>
+    </Section>
+  ))}
+</Base>
+<style>
+  .liste { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 32px; margin-top: 32px; }
+</style>

@@ -133,3 +133,28 @@ figcaption.signature { text-transform: none !important; letter-spacing: 0 !impor
 .decor-bas { padding-bottom: var(--marge-section); }
 .decor-haut + .section { padding-top: 28px; }
 .section:has(+ .decor-bas) { padding-bottom: 28px; }
+
+/* ---------- Sous-menu « Offres » (catégories et pages, automatique) ---------- */
+.sous-menu { position: static; }
+.sous-menu summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; padding-block: 4px; border-bottom: 1px solid transparent; }
+.sous-menu summary::-webkit-details-marker { display: none; }
+.sous-menu summary:hover, .sous-menu summary[aria-current="page"] { border-bottom-color: var(--c-or); }
+.sous-menu summary svg { transition: transform .2s; }
+.sous-menu[open] summary svg { transform: rotate(180deg); }
+.sous-menu .panneau { position: absolute; left: 0; right: 0; top: 100%; background: var(--c-creme); color: var(--c-encre);
+  box-shadow: 0 18px 40px rgba(62, 42, 51, .18); border-top: 2px solid var(--c-or);
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 24px 32px;
+  padding: 28px max(24px, calc((100vw - 1180px) / 2)) 24px; max-height: calc(100vh - 90px); overflow-y: auto; }
+.sous-menu .colonne { display: flex; flex-direction: column; gap: 2px; }
+.sous-menu .panneau a { border: 0; padding: 4px 0; font-size: 15px; letter-spacing: .02em; color: var(--c-encre); }
+.sous-menu .panneau a:hover, .sous-menu .panneau a[aria-current="page"] { color: var(--c-prune); text-decoration: underline; text-decoration-color: var(--c-or); text-underline-offset: 4px; }
+.sous-menu .panneau a.categorie { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; color: var(--c-or); margin-bottom: 4px; }
+.sous-menu .une { padding-right: 24px; border-right: 1px solid var(--c-sable); }
+.sous-menu .panneau a.toutes { grid-column: 1 / -1; justify-self: center; margin-top: 4px; color: var(--c-prune); font-size: 14px; }
+.entete { position: sticky; }
+.entete .conteneur { position: static; }
+@media (max-width: 820px) {
+  .sous-menu .panneau { grid-template-columns: 1fr 1fr; gap: 20px; padding: 20px 16px; max-height: calc(100dvh - 110px); }
+  .sous-menu .une { border-right: 0; padding-right: 0; }
+}
+@media (max-width: 480px) { .sous-menu .panneau { grid-template-columns: 1fr; } }

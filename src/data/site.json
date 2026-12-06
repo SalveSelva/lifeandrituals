@@ -8,8 +8,12 @@
       "url": "/"
     },
     {
-      "label": "Événements",
-      "url": "/events"
+      "label": "Offres",
+      "url": "/offres"
+    },
+    {
+      "label": "Co-Création",
+      "url": "/co-creation"
     },
     {
       "label": "Jana Yana",

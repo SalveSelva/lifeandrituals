@@ -39,7 +39,7 @@ components:
           - { name: title_line2, label: "Titre, 2e ligne (italique)", type: string }
           - { name: subtitle, label: "Sous-titre", type: string }
           - { name: image, label: "Image", type: image }
-          - { name: show_dates, label: "Afficher format, dates et lieu de l'événement", type: boolean, default: true }
+          - { name: show_dates, label: "Afficher format, dates et lieu de l'offre", type: boolean, default: true }
           - name: buttons
             label: "Boutons"
             type: object
@@ -317,7 +317,7 @@ components:
               - { name: signature_image, label: "Image de signature (PNG transparent), si Signature = image", type: image }
           - { name: background, component: fond }
       - name: events
-        label: "Liste des prochains événements (automatique)"
+        label: "Liste des prochaines offres (automatique)"
         fields:
           - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
@@ -349,12 +349,12 @@ components:
 
 content:
   - name: events
-    label: Événements
+    label: Offres (landing pages)
     type: collection
     path: src/content/events
-    filename: "{fields.title}-{fields.title_line2}.md"
+    filename: "{fields.title}.md"
     view:
-      fields: [title, title_line2, variant_name, date_start, published]
+      fields: [title, title_line2, categorie, variant_name, date_start, a_la_une, published]
       primary: title
       sort: [date_start]
     fields:
@@ -363,14 +363,21 @@ content:
       - { name: published, label: "Visible sur le site", type: boolean, default: true }
       - { name: variant_of, label: "Test A/B : autre version de la page (nom du fichier, ex. venus-7-seas). Vide pour une page normale.", type: string }
       - { name: variant_name, label: "Test A/B : nom de la version (B, C…)", type: string }
-      - { name: date_start, label: "Date de début", type: date, required: true }
+      - name: categorie
+        label: "Catégorie (sous-menu Offres)"
+        type: select
+        options: { values: [Transmissions, "Immersions privées", "Retraites collectives", "Cérémonies (privées et collectives)", Accompagnements] }
+      - { name: ordre, label: "Ordre dans la catégorie (1, 2, 3… ; vide = à la fin)", type: number }
+      - { name: menu_label, label: "Nom dans le menu (vide = titre)", type: string }
+      - { name: a_la_une, label: "À la une (en tête de la page Offres et du menu)", type: boolean }
+      - { name: date_start, label: "Date de début (vide = offre continue)", type: date }
       - { name: date_end, label: "Date de fin (vide si un seul jour)", type: date }
       - { name: time, label: "Horaires (ex. 9h00 — 18h30)", type: string }
       - { name: location, label: "Lieu (ex. Bruxelles, ou En ligne)", type: string }
       - { name: format, label: "Format (ex. Formation en ligne)", type: string }
       - { name: duration, label: "Durée (ex. 13 Lunes)", type: string }
-      - { name: card_summary, label: "Résumé pour la liste des événements", type: text }
-      - { name: card_image, label: "Image pour la liste des événements", type: image }
+      - { name: card_summary, label: "Résumé pour la page Offres", type: text }
+      - { name: card_image, label: "Image pour la page Offres", type: image }
       - { name: seo_description, label: "Description pour Google", type: text }
       - { name: sections, component: sections }
 
@@ -392,7 +399,7 @@ content:
     view:
       fields: [title, event]
     fields:
-      - { name: event, label: "Événement concerné", type: string }
+      - { name: event, label: "Offre concernée", type: string }
       - { name: title, label: "Titre", type: string }
       - { name: details, label: "Rappel date et lieu", type: string }
       - { name: message, label: "Message", type: text }
@@ -433,7 +440,7 @@ content:
       - { name: footer_text, label: "Texte du pied de page", type: string }
       - { name: signature_font_file, label: "Police de signature (fichier .woff2, .woff, .ttf ou .otf) pour les citations signées « police »", type: file }
       - { name: whatsapp, label: "Numéro WhatsApp de Jana pour le bouton « Une question ? » (format +55…, vide = bouton caché)", type: string }
-      - { name: exit_popup, label: "Pages d'événement : petite fenêtre quand une visiteuse s'apprête à partir", type: boolean }
+      - { name: exit_popup, label: "Pages d'offre : petite fenêtre quand une visiteuse s'apprête à partir", type: boolean }
       - { name: newsletter_signup, label: "Dans cette fenêtre, proposer l'inscription à la liste (si elle part avant les tarifs)", type: boolean }
 
   - name: bio

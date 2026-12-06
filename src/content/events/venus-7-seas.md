@@ -14,6 +14,10 @@ card_image: /images/31c5dd1b.webp
 seo_description: >-
   Un voyage initiatique d'une année entière, rythmé par des cérémonies profondes
   et des rituels qui les intègrent.
+categorie: Transmissions
+ordre: 2
+menu_label: Venus Odyssée
+a_la_une: true
 sections:
   - bloc_nom: Header
     hidden: false

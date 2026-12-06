@@ -30,7 +30,7 @@ const { sections = [], event } = Astro.props;
 const noms: Record<string, string> = {
   hero: 'En-tête', tags: 'Mots-clés', text: 'Texte', list: 'Liste', items: 'Rubriques', cards: 'Cartes', gallery: 'Galerie',
   stats: 'Chiffres clés', testimonials: 'Témoignages', bio: 'Biographie', people: 'Personnes', pricing: 'Tarifs',
-  schedule: 'Calendrier', faq: 'Questions fréquentes', quotes: 'Citation', events: 'Événements', instagram: 'Instagram', contact: 'Contact',
+  schedule: 'Calendrier', faq: 'Questions fréquentes', quotes: 'Citation', events: 'Offres à venir', instagram: 'Instagram', contact: 'Contact',
 };
 const plain = (s: any) => String(s ?? '').replace(/[*_#>`\[\]]/g, '').replace(/\s+/g, ' ').trim();
 const nom = (b: any) => {

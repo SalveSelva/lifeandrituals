@@ -125,3 +125,11 @@ Les achats sont reliés grâce au paramètre `client_reference_id` ajouté autom
   Sinon : petit sondage « Qu'est-ce qui vous retient ? ». Réponses dans `/stats`.
 - **Bouton « Une question ? »** (en bas à droite) : affiché quand le numéro WhatsApp est rempli dans « Réglages du site ».
   Trois choix (tarif, contenu, entretien) qui ouvrent WhatsApp avec un message prérempli. Clics comptés dans `/stats`.
+
+## Offres (menu et page /offres)
+
+- Le menu « Offres » s'ouvre sur un sous-menu automatique : une colonne « À la une », puis une colonne par catégorie avec ses pages.
+- Sur chaque offre, dans l'éditeur : **Catégorie**, **Ordre dans la catégorie**, **Nom dans le menu** (vide = titre) et **À la une**.
+- La **date de début** est facultative : sans date, l'offre est « continue » (toujours affichée, sans date sur la carte ni dans l'en-tête).
+- Les catégories sont listées dans `src/lib/offres.ts` et dans `.pages.yml` (champ Catégorie). Pour en ajouter une, il faut la mettre aux deux endroits.
+- L'ancienne adresse /events redirige vers /offres.

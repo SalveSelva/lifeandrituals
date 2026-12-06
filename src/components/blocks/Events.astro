@@ -2,13 +2,13 @@
 import { getCollection } from 'astro:content';
 import Section from '../Section.astro';
 import EventCard from '../EventCard.astro';
-import { isUpcoming } from '../../lib/dates';
+import { isUpcoming, parDate } from '../../lib/dates';
 const { b } = Astro.props;
 const events = (await getCollection('events', (e) => e.data.published && !e.data.variant_of && isUpcoming(e.data)))
-  .sort((a, c) => +a.data.date_start - +c.data.date_start);
+  .sort(parDate);
 ---
 <Section b={b} wide>
-  {events.length === 0 ? <p>Aucun événement à venir pour le moment.</p> : (
+  {events.length === 0 ? <p>Aucune offre à venir pour le moment.</p> : (
     <div class="liste">{events.map((e) => <EventCard e={e} />)}</div>
   )}
 </Section>

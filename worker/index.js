@@ -114,6 +114,8 @@ export default {
     if (url.pathname === '/api/t') return track(request, env);
     if (url.pathname === '/api/feedback') return feedback(request, env);
     if (url.pathname === '/stats' || url.pathname === '/stats/') return dashboard(request, env);
+    // Ancienne liste « Événements » → page Offres.
+    if (url.pathname === '/events' || url.pathname === '/events/') return Response.redirect(new URL('/offres' + url.search, url), 301);
     if (url.pathname.startsWith('/events/')) {
       const ab = await abTest(request, env);
       if (ab) return ab;

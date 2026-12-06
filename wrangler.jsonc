@@ -7,7 +7,7 @@
     "directory": "./dist",
     "binding": "ASSETS",
     "not_found_handling": "404-page",
-    "run_worker_first": ["/api/*", "/stats", "/stats/", "/events/*"]
+    "run_worker_first": ["/api/*", "/stats", "/stats/", "/events", "/events/*"]
   },
   "workers_dev": true,
   "preview_urls": true,

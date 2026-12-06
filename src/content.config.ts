@@ -3,14 +3,15 @@ import { glob } from 'astro/loaders';
 
 const sections = z.array(z.object({ type: z.string() }).passthrough()).default([]);
 
-// Événements : un fichier par événement → /events/<nom-du-fichier>
+// Offres (landing pages) : un fichier par offre → /events/<nom-du-fichier>
 const events = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/events' }),
   schema: z.object({
     title: z.string(),
     title_line2: z.string().optional(),
     published: z.boolean().default(true),
-    date_start: z.coerce.date(),
+    // Facultative : une offre sans date est une offre continue.
+    date_start: z.coerce.date().optional().nullable(),
     date_end: z.coerce.date().optional().nullable(),
     time: z.string().optional(),
     location: z.string().optional(),
@@ -20,6 +21,10 @@ const events = defineCollection({
     card_image: z.string().optional(),
     seo_description: z.string().optional(),
     // Test A/B : cette page est une autre version de la page indiquée (nom de fichier, ex. venus-7-seas).
+    categorie: z.string().optional().nullable(),
+    ordre: z.coerce.number().optional().nullable(),
+    a_la_une: z.boolean().optional().nullable(),
+    menu_label: z.string().optional().nullable(),
     variant_of: z.string().optional().nullable(),
     variant_name: z.string().optional().nullable(),
     sections,

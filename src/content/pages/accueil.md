@@ -11,8 +11,8 @@ sections:
   image: /images/31c5dd1b.webp
   show_dates: false
   buttons:
-  - label: Voir les événements
-    url: /events
+  - label: Voir les offres
+    url: /offres
     style: plein
   - label: Découvrir Jana
     url: /jana-yana

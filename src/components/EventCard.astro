@@ -2,11 +2,12 @@
 import { dateRange } from '../lib/dates';
 const { e } = Astro.props;
 const d = e.data;
+const quand = [dateRange(d.date_start, d.date_end), d.location].filter(Boolean).join(' · ');
 ---
 <a class="carte" href={`/events/${e.id}`}>
   {d.card_image && <img src={d.card_image} alt="" loading="lazy" />}
   <div>
-    <p class="quand">{dateRange(d.date_start, d.date_end)}{d.location && ` · ${d.location}`}</p>
+    {quand && <p class="quand">{quand}</p>}
     <h3>{d.title} {d.title_line2}</h3>
     {d.card_summary && <p>{d.card_summary}</p>}
     <span class="lire">Découvrir →</span>
