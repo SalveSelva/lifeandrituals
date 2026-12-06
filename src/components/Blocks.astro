@@ -34,6 +34,7 @@ const noms: Record<string, string> = {
 };
 const plain = (s: any) => String(s ?? '').replace(/[*_#>`\[\]]/g, '').replace(/\s+/g, ' ').trim();
 const nom = (b: any) => {
+  if (b.bloc_nom) return plain(b.bloc_nom).slice(0, 80);
   const t = plain(b.title || b.eyebrow || b.subtitle || b.items?.[0]?.text || '');
   const base = noms[b.type] ?? b.type;
   return t ? `${base} · ${t.length > 60 ? t.slice(0, 57) + '…' : t}` : base;

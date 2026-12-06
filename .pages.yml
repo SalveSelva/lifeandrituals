@@ -19,12 +19,13 @@ components:
     list:
       collapsible:
         collapsed: true
-        summary: "{type} · {title}"
+        summary: "{type} · {bloc_nom} · {title}"
     blockKey: type
     blocks:
       - name: hero
         label: "En-tête avec grande image"
         fields:
+          - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: top_image, label: "Petite image au-dessus du surtitre (logo, symbole…)", type: image }
           - { name: top_image_size, label: "Taille de cette image", type: select, options: { values: [petite, moyenne, grande] } }
@@ -52,11 +53,13 @@ components:
       - name: tags
         label: "Bandeau de mots-clés"
         fields:
+          - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: items, label: "Mots", type: string, list: true }
       - name: text
         label: "Texte (avec image facultative)"
         fields:
+          - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: anchor, label: "Ancre (pour un lien #…)", type: string }
           - { name: eyebrow, label: "Petite ligne dorée", type: string }
@@ -73,6 +76,7 @@ components:
       - name: list
         label: "Liste à puces"
         fields:
+          - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: anchor, label: "Ancre", type: string }
           - { name: eyebrow, label: "Petite ligne dorée", type: string }
@@ -87,6 +91,7 @@ components:
       - name: items
         label: "Grille de rubriques (ex. les sept mers)"
         fields:
+          - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: anchor, label: "Ancre", type: string }
           - { name: eyebrow, label: "Petite ligne dorée", type: string }
@@ -107,6 +112,7 @@ components:
       - name: cards
         label: "Cartes avec photo"
         fields:
+          - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: eyebrow, label: "Petite ligne dorée", type: string }
           - { name: title, label: "Titre", type: string }
@@ -123,11 +129,13 @@ components:
       - name: gallery
         label: "Galerie de photos"
         fields:
+          - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: images, label: "Photos", type: image, list: true }
       - name: stats
         label: "Chiffres clés"
         fields:
+          - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: title, label: "Titre", type: string }
           - name: items
@@ -144,6 +152,7 @@ components:
       - name: testimonials
         label: "Témoignages"
         fields:
+          - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: title, label: "Titre", type: string }
           - { name: intro, label: "Introduction", type: text }
@@ -158,11 +167,13 @@ components:
       - name: bio
         label: "Biographie de Jana (réglée une fois dans Réglages)"
         fields:
+          - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: short, label: "Version courte avec « Lire la suite »", type: boolean }
       - name: people
         label: "Personnes (intervenantes)"
         fields:
+          - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: eyebrow, label: "Petite ligne dorée", type: string }
           - { name: title, label: "Titre", type: string }
@@ -179,6 +190,7 @@ components:
       - name: pricing
         label: "Tarifs"
         fields:
+          - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: anchor, label: "Ancre", type: string }
           - { name: eyebrow, label: "Petite ligne dorée", type: string }
@@ -214,6 +226,7 @@ components:
       - name: schedule
         label: "Calendrier"
         fields:
+          - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: title, label: "Titre", type: string }
           - { name: intro, label: "Introduction", type: text }
@@ -228,6 +241,7 @@ components:
       - name: faq
         label: "Questions fréquentes"
         fields:
+          - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: title, label: "Titre", type: string }
           - name: items
@@ -241,6 +255,7 @@ components:
       - name: quotes
         label: "Citations"
         fields:
+          - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: title, label: "Titre", type: string }
           - name: items
@@ -256,6 +271,7 @@ components:
       - name: events
         label: "Liste des prochains événements (automatique)"
         fields:
+          - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: eyebrow, label: "Petite ligne dorée", type: string }
           - { name: title, label: "Titre", type: string }
@@ -263,11 +279,13 @@ components:
       - name: instagram
         label: "Fil Instagram"
         fields:
+          - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: title, label: "Petite ligne", type: string }
       - name: contact
         label: "Formulaire de contact"
         fields:
+          - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
           - { name: hidden, label: "Cacher ce bloc", type: boolean }
           - { name: title, label: "Titre", type: string }
           - { name: text, label: "Texte", type: text }
