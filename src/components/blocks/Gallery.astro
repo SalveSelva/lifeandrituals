@@ -1,9 +1,49 @@
 ---
-// Bande de photos qui défile horizontalement (comme le carrousel de l'ancien site).
+// Bande de photos qui défile horizontalement.
+// Ordinateur : flèches de chaque côté. Mobile / tablette : on fait glisser avec le doigt.
 const { b } = Astro.props;
 ---
-<div class="galerie" tabindex="0" aria-label="Galerie de photos">{b.images?.map((src: string) => <img src={src} alt="" loading="lazy" />)}</div>
+<div class="galerie-cadre">
+  <div class="galerie" tabindex="0" aria-label="Galerie de photos">{b.images?.map((src: string) => <img src={src} alt="" loading="lazy" />)}</div>
+  <button type="button" class="fleche precedent" aria-label="Photos précédentes" hidden>
+    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+  </button>
+  <button type="button" class="fleche suivant" aria-label="Photos suivantes" hidden>
+    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+  </button>
+</div>
+<script is:inline>
+  (function () {
+    var cadre = document.currentScript.previousElementSibling;
+    var g = cadre.querySelector('.galerie'), prev = cadre.querySelector('.precedent'), next = cadre.querySelector('.suivant');
+    function maj() {
+      var max = g.scrollWidth - g.clientWidth - 2;
+      prev.hidden = g.scrollLeft <= 2;
+      next.hidden = g.scrollLeft >= max;
+    }
+    function pas(dir) {
+      var img = g.querySelector('img'), w = img ? img.getBoundingClientRect().width : 300;
+      g.scrollBy({ left: dir * Math.max(w, Math.floor(g.clientWidth / w) * w), behavior: 'smooth' });
+    }
+    prev.addEventListener('click', function () { pas(-1); });
+    next.addEventListener('click', function () { pas(1); });
+    g.addEventListener('scroll', maj, { passive: true });
+    addEventListener('resize', maj);
+    g.querySelectorAll('img').forEach(function (i) { i.addEventListener('load', maj); });
+    maj();
+  })();
+</script>
 <style>
-  .galerie { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin; }
+  .galerie-cadre { position: relative; }
+  .galerie { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .galerie::-webkit-scrollbar { display: none; }
   .galerie img { flex: 0 0 auto; width: clamp(200px, 24vw, 340px); aspect-ratio: 3 / 4; object-fit: cover; scroll-snap-align: start; }
+  .fleche { position: absolute; top: 50%; transform: translateY(-50%); width: 52px; height: 52px; border-radius: 50%; border: 0;
+    display: flex; align-items: center; justify-content: center; background: rgba(241, 235, 226, .88); color: var(--c-prune);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, .15); cursor: pointer; transition: background .2s, opacity .2s; }
+  .fleche:hover { background: var(--c-creme); }
+  .fleche[hidden] { display: none; }
+  .precedent { left: 18px; } .suivant { right: 18px; }
+  /* Écrans tactiles : pas de flèches, on glisse avec le doigt. */
+  @media (hover: none) and (pointer: coarse) { .fleche { display: none; } }
 </style>
