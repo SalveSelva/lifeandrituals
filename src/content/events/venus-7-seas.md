@@ -1163,14 +1163,13 @@ sections:
     hidden: false
     images:
       - /images/galeries/gallerie-5/20261025-101859.mp4
-      - /images/galeries/gallerie-5/20261025-102009-3.mp4
-      - /images/galeries/gallerie-5/20261025-102010.mp4
-      - /images/galeries/gallerie-5/20261025-102010-3.mp4
-      - /images/galeries/gallerie-5/20261129-180304-2.webp
-      - /images/galeries/gallerie-5/20261129-180312-3.webp
-      - /images/galeries/gallerie-5/20261129-180314-3.webp
-      - /images/galeries/gallerie-5/20261129-181625.webp
       - /images/galeries/gallerie-5/20261206-101053-1.webp
+      - /images/galeries/gallerie-5/20261025-102009-3.mp4
+      - /images/galeries/gallerie-5/20261129-180312-3.webp
+      - /images/galeries/gallerie-5/20261025-102010.mp4
+      - /images/galeries/gallerie-5/20261129-180314-3.webp
+      - /images/galeries/gallerie-5/20261025-102010-3.mp4
+      - /images/galeries/gallerie-5/20261129-181625.webp
       - /images/galeries/gallerie-5/20261206-101056-1.webp
     type: gallery
   - bloc_nom: Rejoindre Venus Odyssée
