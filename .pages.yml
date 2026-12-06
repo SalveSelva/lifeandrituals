@@ -163,6 +163,8 @@ components:
             fields:
               - { name: quote, label: "Citation", type: text }
               - { name: author, label: "Auteur", type: string }
+          - { name: carousel, label: "Carrousel animé (un témoignage à la fois, défilement automatique)", type: boolean }
+          - { name: interval, label: "Secondes par témoignage dans le carrousel (8 par défaut)", type: number }
           - { name: facebook_link_label, label: "Texte du lien vers Facebook", type: string }
       - name: bio
         label: "Biographie de Jana (réglée une fois dans Réglages)"

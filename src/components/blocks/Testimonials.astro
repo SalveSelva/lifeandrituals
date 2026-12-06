@@ -1,15 +1,85 @@
 ---
+// Témoignages : liste simple, ou carrousel qui défile tout seul (case « Carrousel animé »).
+// Carrousel : un témoignage à la fois, fondu enchaîné, flèches et points ; pause au survol ;
+// glisser du doigt sur mobile ; pas de défilement automatique si la visiteuse a demandé moins d'animations.
 import site from '../../data/site.json';
 import Section from '../Section.astro';
 const { b } = Astro.props;
+const items = (b.items ?? []).filter((t: any) => t.quote);
+const carousel = b.carousel && items.length > 1;
+const delay = Math.max(3, Number(b.interval) || 8);
 ---
 <Section b={{ ...b, background: b.background ?? 'blanc' }}>
   {b.intro && <p>{b.intro}</p>}
-  {b.items?.map((t: any) => <blockquote><p>« {t.quote} »</p><cite>{t.author}</cite></blockquote>)}
+  {carousel ? (
+    <div class="carrousel" data-delai={delay} aria-roledescription="carrousel" aria-label="Témoignages">
+      <div class="slides">
+        {items.map((t: any, i: number) => (
+          <blockquote class:list={['slide', i === 0 && 'actif']} aria-hidden={i === 0 ? undefined : 'true'}>
+            <p>« {t.quote} »</p><cite>{t.author}</cite>
+          </blockquote>
+        ))}
+      </div>
+      <div class="nav">
+        <button type="button" class="nav-fleche" data-dir="-1" aria-label="Témoignage précédent">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+        </button>
+        <div class="points">{items.map((_: any, i: number) => <button type="button" class:list={['point', i === 0 && 'actif']} data-i={i} aria-label={`Témoignage ${i + 1}`}></button>)}</div>
+        <button type="button" class="nav-fleche" data-dir="1" aria-label="Témoignage suivant">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+        </button>
+      </div>
+    </div>
+  ) : (
+    items.map((t: any) => <blockquote class="simple"><p>« {t.quote} »</p><cite>{t.author}</cite></blockquote>)
+  )}
   {b.facebook_link_label && site.socials.facebook && <p><a href={site.socials.facebook} target="_blank" rel="noopener">{b.facebook_link_label}</a></p>}
 </Section>
+<script is:inline>
+  (function () {
+    document.querySelectorAll('.carrousel:not([data-pret])').forEach(function (c) {
+      c.dataset.pret = '1';
+      var slides = [].slice.call(c.querySelectorAll('.slide')), points = [].slice.call(c.querySelectorAll('.point'));
+      var cur = 0, timer = null, pause = false, delai = (+c.dataset.delai || 8) * 1000;
+      var auto = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function aller(i) {
+        cur = (i + slides.length) % slides.length;
+        slides.forEach(function (s, k) { s.classList.toggle('actif', k === cur); if (k === cur) s.removeAttribute('aria-hidden'); else s.setAttribute('aria-hidden', 'true'); });
+        points.forEach(function (p, k) { p.classList.toggle('actif', k === cur); });
+        relancer();
+      }
+      function relancer() { clearTimeout(timer); if (auto && !pause && !document.hidden) timer = setTimeout(function () { aller(cur + 1); }, delai); }
+      c.querySelectorAll('.nav-fleche').forEach(function (b) { b.addEventListener('click', function () { aller(cur + +b.dataset.dir); }); });
+      points.forEach(function (p) { p.addEventListener('click', function () { aller(+p.dataset.i); }); });
+      c.addEventListener('mouseenter', function () { pause = true; clearTimeout(timer); });
+      c.addEventListener('mouseleave', function () { pause = false; relancer(); });
+      c.addEventListener('focusin', function () { pause = true; clearTimeout(timer); });
+      c.addEventListener('focusout', function () { pause = false; relancer(); });
+      document.addEventListener('visibilitychange', relancer);
+      var x0 = null;
+      c.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+      c.addEventListener('touchend', function (e) { if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) aller(cur + (dx < 0 ? 1 : -1)); x0 = null; });
+      // Ne démarre que lorsque le carrousel est visible à l'écran.
+      if ('IntersectionObserver' in window) {
+        new IntersectionObserver(function (es) { es.forEach(function (e) { pause = !e.isIntersecting; if (pause) clearTimeout(timer); else relancer(); }); }).observe(c);
+      } else relancer();
+    });
+  })();
+</script>
 <style>
-  blockquote { margin: 32px 0; padding: 28px 32px; background: var(--c-sable); font-family: var(--f-titre); font-size: 24px; font-style: italic; line-height: 1.45; }
+  blockquote { margin: 0; padding: 28px 32px; background: var(--c-sable); font-family: var(--f-titre); font-size: 24px; font-style: italic; line-height: 1.45; }
+  blockquote.simple { margin: 32px 0; }
   blockquote p { margin: 0 0 12px; }
   cite { font-family: var(--f-texte); font-style: normal; font-size: 15px; letter-spacing: .1em; text-transform: uppercase; color: var(--c-prune); }
+  .carrousel { margin: 32px 0; }
+  .slides { display: grid; }
+  .slide { grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity .8s ease, visibility .8s; display: flex; flex-direction: column; justify-content: center; }
+  .slide.actif { opacity: 1; visibility: visible; }
+  .nav { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 18px; }
+  .nav-fleche { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--c-sable); background: transparent; color: var(--c-prune); display: flex; align-items: center; justify-content: center; cursor: pointer; }
+  .nav-fleche:hover { background: var(--c-sable); }
+  .points { display: flex; gap: 8px; }
+  .point { width: 9px; height: 9px; padding: 0; border-radius: 50%; border: 1px solid var(--c-prune); background: transparent; cursor: pointer; transition: background .3s; }
+  .point.actif { background: var(--c-prune); }
+  @media (max-width: 600px) { blockquote { padding: 22px 20px; font-size: 20px; } }
 </style>
