@@ -194,6 +194,21 @@ components:
           - { name: carousel, label: "Carrousel animé (un témoignage à la fois, défilement automatique)", type: boolean }
           - { name: interval, label: "Secondes par témoignage dans le carrousel (8 par défaut)", type: number }
           - { name: facebook_link_label, label: "Texte du lien vers Facebook", type: string }
+      - name: captures
+        label: "Captures d'avis (Facebook…)"
+        fields:
+          - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
+          - { name: hidden, label: "Cacher ce bloc", type: boolean }
+          - { name: decor_haut, label: "Décor en haut du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_bas, label: "Décor en bas du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_taille, label: "Taille des décors", type: select, options: { values: [petite, moyenne, grande] } }
+          - { name: anchor, label: "Ancre (facultatif)", type: string }
+          - { name: eyebrow, label: "Surtitre", type: string }
+          - { name: title, label: "Titre", type: string }
+          - { name: intro, label: "Introduction", type: text }
+          - { name: images, label: "Captures d'écran (affichées entières, sans recadrage)", type: image, list: true }
+          - { name: note, label: "Petite note sous les captures", type: string }
+          - { name: background, component: fond }
       - name: bio
         label: "Biographie de Jana (réglée une fois dans Réglages)"
         fields:

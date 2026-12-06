@@ -87,6 +87,17 @@ sections:
       sensualité, humour, joie et authenticité.
     author: Jessica C.
   type: testimonials
+- bloc_nom: B · Captures Facebook (cercles)
+  hidden: false
+  eyebrow: Vu sur Facebook
+  title: Ce qu’elles écrivent après un cercle
+  images:
+  - /images/temoignages/fb-celine.webp
+  - /images/temoignages/fb-berangere.webp
+  - /images/temoignages/fb-nadine.webp
+  note: Commentaires d’origine, laissés sur Facebook juste après des cercles en ligne avec Jana.
+  background: sable
+  type: captures
 - bloc_nom: B · Concrètement
   hidden: false
   anchor: concretement
@@ -252,6 +263,20 @@ sections:
   interval: 8
   facebook_link_label: Découvrir de nombreux autres témoignages sur notre page Facebook
   type: testimonials
+- bloc_nom: B · Captures Facebook (recommandations)
+  hidden: false
+  eyebrow: Recommandations Facebook
+  title: Une année qui change une vie, en leurs mots
+  images:
+  - /images/temoignages/fb-johanna.webp
+  - /images/temoignages/fb-venus-secret.webp
+  - /images/temoignages/fb-chachou.webp
+  - /images/temoignages/fb-mayte.webp
+  - /images/temoignages/fb-julie.webp
+  - /images/temoignages/fb-veronique.webp
+  note: Avis publiés sur Facebook, captures d’écran d’origine.
+  background: sable
+  type: captures
 - bloc_nom: B · Ce que vous recevez
   hidden: false
   anchor: rejoindre

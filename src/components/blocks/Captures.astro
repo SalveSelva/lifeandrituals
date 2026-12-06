@@ -1,0 +1,32 @@
+---
+// Captures d'écran d'avis (Facebook…) affichées telles quelles, sans recadrage.
+// Ordinateur : mosaïque sur 2 ou 3 colonnes. Mobile : bande qu'on fait glisser du doigt.
+import { md } from '../../lib/md';
+import Section from '../Section.astro';
+const { b } = Astro.props;
+const images: string[] = (b.images ?? []).filter(Boolean);
+---
+<Section b={{ ...b, align: 'centre' }} wide>
+  {b.intro && <div class="etroit intro-captures" set:html={md(b.intro)} />}
+  <div class="captures" aria-label="Avis publiés">
+    {images.map((src) => <figure><img src={src} alt="Capture d'écran d'un avis publié sur Facebook" loading="lazy" decoding="async" /></figure>)}
+  </div>
+  {images.length > 1 && <p class="glisser" aria-hidden="true">Faites glisser pour lire les suivantes →</p>}
+  {b.note && <p class="note-captures">{b.note}</p>}
+</Section>
+<style>
+  .intro-captures { margin-bottom: 32px; }
+  .captures { columns: 3 300px; column-gap: 24px; max-width: 1100px; margin: 0 auto; text-align: left; }
+  figure { break-inside: avoid; margin: 0 0 24px; background: #fff; border-radius: 14px; padding: 14px 12px 10px;
+    box-shadow: 0 6px 24px rgba(60, 30, 50, .10); border: 1px solid rgba(60, 30, 50, .06); }
+  img { display: block; width: 100%; height: auto; }
+  .note-captures { margin-top: 8px; font-size: 14px; letter-spacing: .04em; opacity: .75; }
+  .glisser { display: none; }
+  @media (max-width: 700px) {
+    .glisser { display: block; margin: 0 0 4px; font-size: 14px; opacity: .7; }
+    .captures { columns: auto; display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory;
+      margin: 0 calc(-1 * var(--marge-cote)); padding: 4px var(--marge-cote) 16px; scrollbar-width: none; -webkit-overflow-scrolling: touch; align-items: flex-start; }
+    .captures::-webkit-scrollbar { display: none; }
+    figure { flex: 0 0 84%; margin: 0; scroll-snap-align: center; }
+  }
+</style>

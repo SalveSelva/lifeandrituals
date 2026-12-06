@@ -20,18 +20,20 @@ import Quotes from './blocks/Quotes.astro';
 import Events from './blocks/Events.astro';
 import Instagram from './blocks/Instagram.astro';
 import Contact from './blocks/Contact.astro';
+import Captures from './blocks/Captures.astro';
 
 const map: Record<string, any> = {
   hero: Hero, tags: Tags, text: Text, list: List, items: Items, cards: Cards, gallery: Gallery,
   stats: Stats, testimonials: Testimonials, bio: Bio, people: People, pricing: Pricing,
   schedule: Schedule, faq: Faq, quotes: Quotes, events: Events, instagram: Instagram, contact: Contact,
+  captures: Captures,
 };
 const { sections = [], event } = Astro.props;
 // Repère invisible avant chaque bloc, pour les statistiques de lecture (voir src/components/Suivi.astro).
 const noms: Record<string, string> = {
   hero: 'En-tête', tags: 'Mots-clés', text: 'Texte', list: 'Liste', items: 'Rubriques', cards: 'Cartes', gallery: 'Galerie',
   stats: 'Chiffres clés', testimonials: 'Témoignages', bio: 'Biographie', people: 'Personnes', pricing: 'Tarifs',
-  schedule: 'Calendrier', faq: 'Questions fréquentes', quotes: 'Citation', events: 'Offres à venir', instagram: 'Instagram', contact: 'Contact',
+  schedule: 'Calendrier', faq: 'Questions fréquentes', quotes: 'Citation', events: 'Offres à venir', instagram: 'Instagram', contact: 'Contact', captures: 'Captures d’avis',
 };
 const plain = (s: any) => String(s ?? '').replace(/[*_#>`\[\]]/g, '').replace(/\s+/g, ' ').trim();
 const nom = (b: any) => {

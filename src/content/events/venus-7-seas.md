@@ -366,6 +366,17 @@ sections:
       Former des femmes capables d'honorer le vivant et la lumière.
     background: clair
     type: list
+  - bloc_nom: Avis Facebook · Elles ont croisé la route de Jana
+    hidden: false
+    eyebrow: Elles en parlent
+    title: Ce que la rencontre avec Jana a changé
+    images:
+      - /images/temoignages/fb-johanna.webp
+      - /images/temoignages/fb-mayte.webp
+      - /images/temoignages/fb-julie.webp
+    note: Avis publiés sur Facebook, captures d’écran d’origine.
+    background: blanc
+    type: captures
   - bloc_nom: Le temple vénusien
     hidden: false
     title: Le Temple vénusien
@@ -834,6 +845,19 @@ sections:
     interval: 8
     facebook_link_label: Découvrir de nombreux autres témoignages sur notre page Facebook
     type: testimonials
+  - bloc_nom: Avis Facebook · Après les cercles Vénus
+    hidden: false
+    eyebrow: Au cœur des cercles
+    title: Ce que les Vénus partagent après une rencontre
+    images:
+      - /images/temoignages/fb-celine.webp
+      - /images/temoignages/fb-berangere.webp
+      - /images/temoignages/fb-nadine.webp
+      - /images/temoignages/fb-venus-secret.webp
+      - /images/temoignages/fb-chachou.webp
+    note: Commentaires laissés sur Facebook à la suite des cercles en ligne et des « vendredis des Vénus ».
+    background: sable
+    type: captures
   - bloc_nom: Bio Transmission incarnée
     hidden: false
     short: false
@@ -1217,6 +1241,20 @@ sections:
         pratique et d’intégration entre les rencontres.
     background: clair
     type: list
+  - bloc_nom: Avis Facebook · Recommandations
+    hidden: false
+    eyebrow: Recommandations
+    title: Elles recommandent Jana
+    images:
+      - /images/temoignages/fb-veronique.webp
+      - /images/temoignages/fb-aurore.webp
+      - /images/temoignages/fb-caroline.webp
+      - /images/temoignages/fb-tatiana.webp
+      - /images/temoignages/fb-alicia.webp
+      - /images/temoignages/fb-muriel.webp
+    note: Avis publiés sur Facebook, captures d’écran d’origine.
+    background: blanc
+    type: captures
   - bloc_nom: Offre
     hidden: false
     anchor: invest
