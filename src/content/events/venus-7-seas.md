@@ -1283,6 +1283,22 @@ sections:
     button_url: https://buy.stripe.com/aFa9AS5cS3iD2gvgtieIw0h
     background: blanc
     type: pricing
+  - bloc_nom: Conditions d'annulation
+    hidden: false
+    anchor: annulation
+    eyebrow: Inscription
+    title: Conditions d’annulation
+    intro: >-
+      Avant de vous engager, voici en clair ce qui s’applique si vous devez
+      annuler votre participation.
+    items:
+      - "Jusqu’à 2 semaines après votre premier paiement : vous pouvez demander l’annulation de votre inscription, avec possibilité de remboursement."
+      - "À partir du 28 janvier 2027 : plus aucun remboursement n’est possible."
+      - "Une fois Venus Odyssée commencée : l’arrêt volontaire du parcours ne donne pas droit à un remboursement."
+      - "Paiement en plusieurs fois : l’inscription engage sur l’intégralité du montant du parcours, et pas seulement sur les versements déjà effectués."
+      - "Les conditions détaillées d’annulation et d’inscription sont reprises dans les conditions acceptées au moment de l’inscription."
+    background: sable
+    type: list
   - bloc_nom: Citation Où, dans mon corps
     hidden: false
     items:

@@ -35,9 +35,10 @@
     "tiktok": "https://www.tiktok.com/@lifeandrituals"
   },
   "meta_pixel_id": "1340038148021350",
-  "footer_text": "©2026 Jana Yana Life And Rituals",
+  "footer_text": "© 2026 Life & Rituals, une marque de Salve Selva. Tous droits réservés.",
   "signature_font_file": "/images/Amalfi Coast.ttf",
   "whatsapp": "+32485748988",
   "exit_popup": true,
-  "newsletter_signup": false
+  "newsletter_signup": false,
+  "footer_legal": "Salve Selva Actividades Ltda · Av. Tancredo Neves, 1189, Edif. Guimarães Trade, sala 1603 · Caminho das Árvores, Salvador (BA) 40301-155, Brésil · CNPJ 52.371.409/0001-18"
 }

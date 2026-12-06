@@ -79,8 +79,10 @@ const fullTitle = title === 'Accueil' ? site.name : `${title} | ${site.name}`;
         {site.socials.instagram && <a href={site.socials.instagram} target="_blank" rel="noopener">Instagram</a>}
         {site.socials.tiktok && <a href={site.socials.tiktok} target="_blank" rel="noopener">TikTok</a>}
         <a href="/contact">Contact</a>
+        <a href="/mentions-legales">Mentions légales</a>
       </div>
       <p>{site.footer_text}</p>
+      {(site as any).footer_legal && <p class="mentions">{(site as any).footer_legal}</p>}
     </div>
   </footer>
   <script is:inline>

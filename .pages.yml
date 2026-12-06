@@ -463,7 +463,8 @@ content:
       - { name: tiktok_pixel_id, label: "Pixel TikTok (identifiant)", type: string }
       - { name: instagram_widget_id, label: "Identifiant du widget Instagram (Behold)", type: string }
       - { name: turnstile_site_key, label: "Clé de site Cloudflare Turnstile (anti-robots)", type: string }
-      - { name: footer_text, label: "Texte du pied de page", type: string }
+      - { name: footer_text, label: "Copyright du pied de page", type: string }
+      - { name: footer_legal, label: "Mentions de la société (pied de page)", type: text }
       - { name: signature_font_file, label: "Police de signature (fichier .woff2, .woff, .ttf ou .otf) pour les citations signées « police »", type: file }
       - { name: whatsapp, label: "Numéro WhatsApp de Jana pour le bouton « Une question ? » (format +55…, vide = bouton caché)", type: string }
       - { name: exit_popup, label: "Pages d'offre : petite fenêtre quand une visiteuse s'apprête à partir", type: boolean }

@@ -157,3 +157,5 @@ figcaption.signature { text-transform: none !important; letter-spacing: 0 !impor
   .sous-menu .panneau { grid-template-columns: 1fr 1fr; gap: 20px; padding: 20px 16px; max-height: calc(100dvh - 110px); }
   .sous-menu .une { border-right: 0; padding-right: 0; }
 }
+.pied .mentions { font-size: 13px; opacity: .65; margin-top: 8px; max-width: 760px; margin-inline: auto; line-height: 1.6; }
+.pied .reseaux { flex-wrap: wrap; row-gap: 8px; }
