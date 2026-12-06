@@ -1,6 +1,9 @@
 ---
 title: Venus Rivage
 published: true
+categorie: Transmissions
+ordre: 3
+a_la_une: false
 date_start: 2028-02-06
 date_end: 2028-03-04
 location: Cosmos Wave, Piracanga (Brésil)
@@ -9,12 +12,10 @@ duration: 13 Lunes
 card_summary: >-
   Une odyssée initiatique de 13 lunes en ligne pour traverser les sept mers de
   la lignée vénusienne.
-card_image: /images/Venus Jungle.jpeg
+card_image: /images/WhatsApp Image 2026-12-06 at 15.02.18.jpeg
 seo_description: >-
   Un voyage initiatique d'une année entière, rythmé par des cérémonies profondes
   et des rituels qui les intègrent.
-categorie: Transmissions
-ordre: 3
 sections:
   - hidden: false
     kicker: Retraite dans la jungle brésilienne
@@ -25,7 +26,7 @@ sections:
     title: Venus Rivage
     title_line2: Immersion totale
     subtitle: S’expanser, s'élever et s'alchimiser - 2028
-    image: /images/Venus Jungle.jpeg
+    image: /images/WhatsApp Image 2026-12-06 at 15.02.18.jpeg
     show_dates: true
     buttons:
       - label: Je rencontre la Mère avec vous
@@ -653,6 +654,7 @@ sections:
           sacrés et ancestraux qu'elle réinvestit dans la modernité avec beauté,
           magie et spiritualité juste.
         author: Jessica B.
+    carousel: false
     facebook_link_label: Découvrir de nombreux autres témoignages sur notre page Facebook
     type: testimonials
   - hidden: true
