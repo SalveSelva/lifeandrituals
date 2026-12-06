@@ -18,6 +18,12 @@ const meta = b.show_dates && event
     {b.buttons?.length > 0 && (
       <div class="boutons">{b.buttons.filter((x: any) => x.label && x.url).map((x: any) => <a class:list={['bouton', x.style === 'contour' && 'contour']} href={x.url}>{x.label}</a>)}</div>
     )}
+    {b.quote && (
+      <figure class="citation-hero">
+        <blockquote>{b.quote}</blockquote>
+        {b.quote_author && <figcaption>— {b.quote_author}</figcaption>}
+      </figure>
+    )}
     {b.note && <p class="note">{b.note}</p>}
   </div>
 </section>
@@ -33,6 +39,9 @@ const meta = b.show_dates && event
   .sous-titre { margin-top: 12px; }
   .meta { display: flex; flex-wrap: wrap; gap: 4px 10px; text-transform: uppercase; letter-spacing: .1em; font-size: var(--t-petit); font-weight: 600; color: var(--c-prune); margin: 0 0 26px; }
   .sep { color: var(--c-or); }
+  .citation-hero { margin: 32px 0 0; max-width: 52ch; }
+  .citation-hero blockquote { margin: 0; font-family: var(--f-titre); font-style: italic; font-size: clamp(20px, 2.2vw, 26px); line-height: 1.4; color: var(--c-prune-fonce); }
+  .citation-hero figcaption { margin-top: 10px; font-size: var(--t-petit); letter-spacing: .12em; text-transform: uppercase; color: var(--c-prune); }
   .note { font-size: 13px; opacity: .7; margin: 24px 0 0; max-width: 52ch; }
   @media (max-width: 820px) { .hero { grid-template-columns: 1fr; min-height: 0; } .hero-img img { max-height: 70vh; } }
 </style>

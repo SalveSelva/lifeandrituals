@@ -44,6 +44,8 @@ components:
               - { name: label, label: "Texte", type: string }
               - { name: url, label: "Lien (ex. #offre, /contact, lien Stripe)", type: string }
               - { name: style, label: "Style", type: select, options: { values: [plein, contour] } }
+          - { name: quote, label: "Citation (sous les boutons)", type: text }
+          - { name: quote_author, label: "Auteur de la citation", type: string }
           - { name: note, label: "Petite note en bas", type: text }
       - name: tags
         label: "Bandeau de mots-clés"
