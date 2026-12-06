@@ -1532,9 +1532,9 @@ sections:
   - hidden: false
     items:
       - text: >-
-          « Il y a tant de choses en moi au-delà de ce que je connais, tant de
-          choses toujours silencieuses. »
-        author: Clarice Lispector, Perto do coração selvagem
+          « Il existe une connaissance que l'on ne peut acquérir sans devenir
+          soi-même le lieu de son expérimentation. »
+        author: Jana Yana
     background: sable
     type: quotes
   - hidden: false
