@@ -416,6 +416,9 @@ sections:
     lettrine: true
     background: clair
     type: text
+  - bloc_nom: Gallerie 2
+    hidden: false
+    type: gallery
   - bloc_nom: Les sept mers
     hidden: false
     title: Les sept mers
@@ -564,6 +567,9 @@ sections:
         author: Clarissa Pinkola Estés, Women Who Run With the Wolves
     background: clair
     type: quotes
+  - bloc_nom: Gallerie 2b
+    hidden: false
+    type: gallery
   - bloc_nom: Les Arts de vivre
     hidden: false
     title: Les Arts de vivre du Temple vénusien
@@ -806,6 +812,9 @@ sections:
     lettrine: false
     background: clair
     type: text
+  - bloc_nom: Gallerie 3
+    hidden: false
+    type: gallery
   - bloc_nom: Les médecines & les arts de l’Odyssée
     hidden: false
     title: Les médecines & les arts de l’Odyssée
@@ -920,6 +929,9 @@ sections:
       cérémonies, certaines avec les plantes, d'autres sans.
     background: sable
     type: items
+  - bloc_nom: Gallerie 4
+    hidden: false
+    type: gallery
   - bloc_nom: Citation Lorsqu’une femme dit
     hidden: false
     items:
@@ -1006,6 +1018,9 @@ sections:
         author: Thérèse d’Ávila, Le Château intérieur
     background: clair
     type: quotes
+  - bloc_nom: Gallerie 5
+    hidden: false
+    type: gallery
   - bloc_nom: Rejoindre Venus Odyssée
     hidden: false
     anchor: rejoindre
@@ -1277,7 +1292,8 @@ sections:
     lettrine: false
     background: prune
     type: text
-  - hidden: false
+  - bloc_nom: Gallerie 6
+    hidden: false
     images:
       - /images/4f0aaeec.webp
       - /images/49c4df4b.webp
