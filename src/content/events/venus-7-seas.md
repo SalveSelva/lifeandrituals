@@ -1058,21 +1058,20 @@ sections:
     hidden: false
     images:
       - /images/galeries/gallerie-4/20261025-101901.mp4
+      - /images/galeries/gallerie-4/20261129-180305-1.webp
       - /images/galeries/gallerie-4/20261025-102009.mp4
+      - /images/galeries/gallerie-4/20261129-180305-2.webp
       - /images/galeries/gallerie-4/20261025-102009-1.mp4
+      - /images/galeries/gallerie-4/20261129-180305-3.webp
       - /images/galeries/gallerie-4/20261025-102009-2.mp4
+      - /images/galeries/gallerie-4/20261129-180313.webp
       - /images/galeries/gallerie-4/20261025-102010-1.mp4
+      - /images/galeries/gallerie-4/20261206-090135-2.webp
       - /images/galeries/gallerie-4/20261025-102010-2.mp4
+      - /images/galeries/gallerie-4/20261206-090136-1.webp
       - /images/galeries/gallerie-4/20261025-102010-4.mp4
       - /images/galeries/gallerie-4/20261025-102011.mp4
       - /images/galeries/gallerie-4/20261025-102012-1.mp4
-      - /images/galeries/gallerie-4/20261129-180304-3.webp
-      - /images/galeries/gallerie-4/20261129-180305-1.webp
-      - /images/galeries/gallerie-4/20261129-180305-2.webp
-      - /images/galeries/gallerie-4/20261129-180305-3.webp
-      - /images/galeries/gallerie-4/20261129-180313.webp
-      - /images/galeries/gallerie-4/20261206-090135-2.webp
-      - /images/galeries/gallerie-4/20261206-090136-1.webp
     type: gallery
   - bloc_nom: Citation Lorsqu’une femme dit
     hidden: false
