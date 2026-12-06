@@ -1,5 +1,6 @@
 ---
 import { dateRange } from '../../lib/dates';
+import Signature from '../Signature.astro';
 const { b, event } = Astro.props;
 const meta = b.show_dates && event
   ? [event.format, event.duration, dateRange(event.date_start, event.date_end), event.time, event.location !== 'En ligne' ? event.location : null].filter(Boolean)
@@ -21,7 +22,7 @@ const meta = b.show_dates && event
     {b.quote && (
       <figure class="citation-hero">
         <blockquote>{b.quote}</blockquote>
-        {b.quote_author && <figcaption>— {b.quote_author}</figcaption>}
+        {(b.quote_author || b.quote_signature_image) && <figcaption class:list={[(b.quote_signature === 'police' || b.quote_signature === 'image') && 'signature']}><Signature author={b.quote_author} mode={b.quote_signature} image={b.quote_signature_image} /></figcaption>}
       </figure>
     )}
     {b.note && <p class="note">{b.note}</p>}

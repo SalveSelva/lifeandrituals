@@ -46,6 +46,8 @@ components:
               - { name: style, label: "Style", type: select, options: { values: [plein, contour] } }
           - { name: quote, label: "Citation (sous les boutons)", type: text }
           - { name: quote_author, label: "Auteur de la citation", type: string }
+          - { name: quote_signature, label: "Signature de la citation", type: select, options: { values: [texte, police, image] } }
+          - { name: quote_signature_image, label: "Image de signature (PNG transparent), si Signature = image", type: image }
           - { name: note, label: "Petite note en bas", type: text }
       - name: tags
         label: "Bandeau de mots-clés"
@@ -248,6 +250,8 @@ components:
             fields:
               - { name: text, label: "Citation", type: text }
               - { name: author, label: "Auteur", type: string }
+              - { name: signature, label: "Signature", type: select, options: { values: [texte, police, image] } }
+              - { name: signature_image, label: "Image de signature (PNG transparent), si Signature = image", type: image }
           - { name: background, component: fond }
       - name: events
         label: "Liste des prochains événements (automatique)"
@@ -352,6 +356,7 @@ content:
       - { name: instagram_widget_id, label: "Identifiant du widget Instagram (Behold)", type: string }
       - { name: turnstile_site_key, label: "Clé de site Cloudflare Turnstile (anti-robots)", type: string }
       - { name: footer_text, label: "Texte du pied de page", type: string }
+      - { name: signature_font_file, label: "Police de signature (fichier .woff2, .woff, .ttf ou .otf) pour les citations signées « police »", type: file }
       - { name: whatsapp, label: "Numéro WhatsApp de Jana pour le bouton « Une question ? » (format +55…, vide = bouton caché)", type: string }
       - { name: exit_popup, label: "Pages d'événement : petite fenêtre quand une visiteuse s'apprête à partir", type: boolean }
       - { name: newsletter_signup, label: "Dans cette fenêtre, proposer l'inscription à la liste (si elle part avant les tarifs)", type: boolean }

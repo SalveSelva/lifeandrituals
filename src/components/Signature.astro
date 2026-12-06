@@ -1,0 +1,11 @@
+---
+// Signature d'une citation : texte normal, police de signature (Réglages du site) ou image (PNG).
+const { author, mode, image } = Astro.props;
+---
+{mode === 'image' && image ? (
+  <img class="signature-image" src={image} alt={author ? `Signature de ${author}` : 'Signature'} />
+) : mode === 'police' && author ? (
+  <span class="signature-texte">{author}</span>
+) : author ? (
+  <>— {author}</>
+) : null}

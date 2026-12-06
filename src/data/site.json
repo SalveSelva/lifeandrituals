@@ -34,5 +34,6 @@
   "footer_text": "©2026 Jana Yana Life And Rituals",
   "whatsapp": "+32485748988",
   "exit_popup": true,
-  "newsletter_signup": false
+  "newsletter_signup": false,
+  "signature_font_file": ""
 }

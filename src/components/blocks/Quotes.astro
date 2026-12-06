@@ -1,10 +1,11 @@
 ---
 import Section from '../Section.astro';
+import Signature from '../Signature.astro';
 const { b } = Astro.props;
 ---
 <Section b={b} wide>
   <div class="citations">
-    {b.items?.map((q: any) => <figure><blockquote>{q.text}</blockquote>{q.author && <figcaption>— {q.author}</figcaption>}</figure>)}
+    {b.items?.map((q: any) => <figure><blockquote>{q.text}</blockquote>{(q.author || q.signature_image) && <figcaption class:list={[(q.signature === 'police' || q.signature === 'image') && 'signature']}><Signature author={q.author} mode={q.signature} image={q.signature_image} /></figcaption>}</figure>)}
   </div>
 </Section>
 <style>
