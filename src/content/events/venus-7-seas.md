@@ -16,6 +16,7 @@ seo_description: >-
   et des rituels qui les intègrent.
 sections:
   - hidden: false
+    top_image: /images/19873629_1622063998x4LGold-15.png
     kicker: Cycle des Mystères du Temple Féminin
     intro: >-
       Un voyage initiatique d'une année entière, rythmé par des cérémonies
