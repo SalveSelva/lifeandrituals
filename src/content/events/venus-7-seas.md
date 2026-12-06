@@ -33,6 +33,11 @@ sections:
       - label: En savoir plus
         url: "#ecole"
         style: contour
+    note: >-
+      La souveraineté n'est pas l'art de régner sur le monde, mais celui de ne
+      plus lui abandonner son royaume intérieur.
+
+      - Jana yana -
     type: hero
   - hidden: false
     items:
