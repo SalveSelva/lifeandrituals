@@ -1273,6 +1273,10 @@ sections:
       Début de Venus Odyssée : 28 février 2027
     button_url: https://buy.stripe.com/aFa9AS5cS3iD2gvgtieIw0h
     background: blanc
+    avertissement: >-
+      **Bon à savoir :** la plupart des photos et vidéos de cette page ont été prises lors
+      des événements Venus animés par Jana Yana en présentiel. L'offre ci-dessous concerne
+      la **formation en ligne** Venus Odyssée.
     type: pricing
   - bloc_nom: Citation Où, dans mon corps
     hidden: false

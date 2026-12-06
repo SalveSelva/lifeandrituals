@@ -23,6 +23,12 @@ const tiers = (b.tiers ?? []).filter((t: any) => ext || !day(t.until) || day(t.u
     {b.eyebrow && <p class="surtitre centre">{b.eyebrow}</p>}
     {b.title && <h2 class="centre">{b.title}</h2>}
     {b.intro && <p class="centre intro">{b.intro}</p>}
+    {b.avertissement && (
+      <aside class="avertissement" role="note">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.4" /><path d="M12 10.5v6M12 7.2v.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></svg>
+        <div set:html={md(b.avertissement)} />
+      </aside>
+    )}
     <div class="tarifs">
       {tiers.map((t: any) => (
         <article class:list={[t.highlight && 'mis-en-avant']} data-until={day(t.until) || undefined} hidden={ext > 0 && !!day(t.until) && day(t.until) < today}>
@@ -71,6 +77,11 @@ const tiers = (b.tiers ?? []).filter((t: any) => ext || !day(t.until) || day(t.u
 </section>
 <style>
   .intro { max-width: var(--largeur-texte); margin-inline: auto; }
+  .avertissement { display: flex; gap: 14px; align-items: flex-start; max-width: var(--largeur-texte); margin: 32px auto 0; padding: 18px 22px;
+    background: var(--c-sable); border-left: 3px solid var(--c-or); color: var(--c-encre); font-size: 16px; line-height: 1.6; text-align: left; }
+  .avertissement svg { flex: 0 0 auto; color: var(--c-or); margin-top: 2px; }
+  .avertissement :global(p) { margin: 0; }
+  .avertissement :global(p + p) { margin-top: 8px; }
   .tarifs { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; margin: 40px 0; }
   article { background: var(--c-creme); padding: 32px 28px; text-align: center; border: 1px solid var(--c-sable); }
   .mis-en-avant { border: 2px solid var(--c-prune); }

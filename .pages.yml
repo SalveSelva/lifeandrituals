@@ -234,6 +234,7 @@ components:
           - { name: eyebrow, label: "Petite ligne dorée", type: string }
           - { name: title, label: "Titre", type: string }
           - { name: intro, label: "Introduction", type: text }
+          - { name: avertissement, label: "Avertissement juste avant les tarifs (encadré discret, facultatif)", type: text }
           - name: tiers
             label: "Tarifs"
             type: object
