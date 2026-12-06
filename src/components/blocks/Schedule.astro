@@ -2,13 +2,15 @@
 import { md } from '../../lib/md';
 import Section from '../Section.astro';
 const { b } = Astro.props;
+// Avec une icône choisie, l'emoji éventuel en début de titre n'est plus affiché.
+const sansEmoji = (t: string) => String(t ?? '').replace(/^[^\p{L}\p{N}]+/u, '');
 ---
 <Section b={b}>
   {b.intro && <div set:html={md(b.intro)} />}
   <div class="calendrier">
     {b.groups?.map((g: any) => (
       <div class="groupe">
-        <h3>{g.title}</h3>
+        <h3 class:list={[g.icon && 'avec-icone']}>{g.icon && <img class="icone" src={g.icon} alt="" loading="lazy" />}{g.icon ? sansEmoji(g.title) : g.title}</h3>
         <ul>{g.items?.map((i: string) => <li>{i}</li>)}</ul>
       </div>
     ))}
@@ -18,5 +20,7 @@ const { b } = Astro.props;
   .calendrier { display: grid; gap: 28px; margin-top: 32px; }
   .groupe { border-left: 2px solid var(--c-or); padding-left: 20px; }
   h3 { font-size: 24px; margin-bottom: 6px; }
+  .avec-icone { display: flex; align-items: center; gap: 12px; }
+  .icone { flex: 0 0 auto; width: 40px; height: 40px; object-fit: contain; }
   ul { list-style: none; padding: 0; margin: 0; font-size: 16px; display: grid; gap: 4px; }
 </style>

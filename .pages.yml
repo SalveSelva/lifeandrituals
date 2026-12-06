@@ -277,6 +277,7 @@ components:
             type: object
             list: true
             fields:
+              - { name: icon, label: "Icône (SVG ou image, remplace l'emoji du titre)", type: image }
               - { name: title, label: "Titre de l'étape", type: string }
               - { name: items, label: "Rendez-vous", type: string, list: true }
           - { name: background, component: fond }
