@@ -2,6 +2,10 @@
 title: Venus Odyssée
 title_line2: In The 7 Seas
 published: true
+categorie: Transmissions
+ordre: 2
+menu_label: Venus Odyssée
+a_la_une: true
 date_start: 2027-02-28
 date_end: 2028-01-26
 location: En ligne
@@ -14,10 +18,6 @@ card_image: /images/31c5dd1b.webp
 seo_description: >-
   Un voyage initiatique d'une année entière, rythmé par des cérémonies profondes
   et des rituels qui les intègrent.
-categorie: Transmissions
-ordre: 2
-menu_label: Venus Odyssée
-a_la_une: true
 sections:
   - bloc_nom: Header
     hidden: false
@@ -1223,6 +1223,11 @@ sections:
       Venus Odyssée est exactement la même traversée pour toutes. Les différents
       tarifs récompensent simplement celles qui choisissent de s’engager plus
       tôt.
+    avertissement: >-
+      **Bon à savoir :** la plupart des photos et vidéos de cette page ont été
+      prises lors des événements Venus créés et guidés par Jana Yana en
+      présentiel. L'offre ci-dessous concerne la **formation en ligne** Venus
+      Odyssée.
     tiers:
       - name: Super early bird
         price: 1 098 € en un paiement
@@ -1277,10 +1282,6 @@ sections:
       Début de Venus Odyssée : 28 février 2027
     button_url: https://buy.stripe.com/aFa9AS5cS3iD2gvgtieIw0h
     background: blanc
-    avertissement: >-
-      **Bon à savoir :** la plupart des photos et vidéos de cette page ont été prises lors
-      des événements Venus animés par Jana Yana en présentiel. L'offre ci-dessous concerne
-      la **formation en ligne** Venus Odyssée.
     type: pricing
   - bloc_nom: Citation Où, dans mon corps
     hidden: false
