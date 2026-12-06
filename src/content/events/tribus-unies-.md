@@ -3,7 +3,6 @@ title: Tribus Unies
 published: true
 date_start: 2028-02-04
 date_end: 2026-12-06
-card_image: /images/Venus Jungle.jpeg
 sections:
   - hidden: false
     kicker: En cours de construction
