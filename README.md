@@ -140,3 +140,9 @@ Les achats sont reliés grâce au paramètre `client_reference_id` ajouté autom
 - Champs : titre, date, catégorie (texte libre ; même nom = même filtre), image de couverture, résumé, texte (éditeur riche), offre liée (proposée en bas de l'article), auteur (vide = Jana Yana).
 - En bas de chaque article : l'offre liée puis 3 articles de la même catégorie (ou les plus récents).
 - Les anciennes adresses du blog Wix (/blog, /post/…) redirigent vers /articles.
+
+### Aperçu d'une version B avant le test
+
+- Case **« Test A/B : en test »** décochée : la version B existe à son adresse directe (ex. /events/venus-7-seas-b/?nostats) mais ne reçoit aucun trafic. Cochée : le trafic est partagé 50/50.
+- Bloc Tarifs, champ **« Reprendre les tarifs de la page »** : la B reprend automatiquement les tarifs, liens Stripe et notes de la page A. Changer les prix dans A suffit.
+- En-tête, case **« Sur mobile : image réduite »** : le texte apparaît dès le premier écran sur téléphone.

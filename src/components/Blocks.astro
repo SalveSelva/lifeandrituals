@@ -1,4 +1,5 @@
 ---
+import { getEntry } from 'astro:content';
 // Affiche la liste de blocs d'une page dans l'ordre choisi dans l'éditeur.
 // Les blocs cochés « Cacher ce bloc » ne sont pas affichés.
 import Hero from './blocks/Hero.astro';
@@ -39,7 +40,24 @@ const nom = (b: any) => {
   const base = noms[b.type] ?? b.type;
   return t ? `${base} · ${t.length > 60 ? t.slice(0, 57) + '…' : t}` : base;
 };
-const visibles = sections.filter((b: any) => b && !b.hidden && map[b.type]);
+// Bloc Tarifs « Reprendre les tarifs de » (ex. venus-7-seas) : tarifs, liens et notes repris de cette page,
+// pour qu'une version B d'un test A/B reste toujours identique côté prix. Titre et intro restent ceux du bloc.
+const sources: Record<string, any> = {};
+for (const b of sections) {
+  if (b?.type === 'pricing' && b.tarifs_de && !sources[b.tarifs_de]) {
+    const e = await getEntry('events', String(b.tarifs_de).trim());
+    sources[b.tarifs_de] = (e?.data.sections ?? []).find((x: any) => x?.type === 'pricing' && !x.hidden);
+  }
+}
+const garder = ['bloc_nom', 'hidden', 'decor_haut', 'decor_bas', 'decor_taille', 'anchor', 'eyebrow', 'title', 'intro', 'background'];
+const resolu = (b: any) => {
+  const src = b?.type === 'pricing' && b.tarifs_de ? sources[b.tarifs_de] : null;
+  if (!src) return b;
+  const out: any = { ...src };
+  for (const k of garder) if (b[k] !== undefined && b[k] !== null && b[k] !== '') out[k] = b[k];
+  return out;
+};
+const visibles = sections.map(resolu).filter((b: any) => b && !b.hidden && map[b.type]);
 ---
 {visibles.map((b: any, i: number) => {
   const C = map[b.type];

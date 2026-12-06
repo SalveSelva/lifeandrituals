@@ -27,6 +27,8 @@ const events = defineCollection({
     menu_label: z.string().optional().nullable(),
     variant_of: z.string().optional().nullable(),
     variant_name: z.string().optional().nullable(),
+    // Test A/B : décoché = version visible seulement par son adresse directe (aperçu), sans recevoir de trafic.
+    test_actif: z.boolean().optional().nullable(),
     sections,
   }).passthrough(),
 });

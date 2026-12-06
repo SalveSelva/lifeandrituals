@@ -31,6 +31,7 @@ components:
           - { name: decor_bas, label: "Décor en bas du bloc (SVG ou image, facultatif)", type: image }
           - { name: decor_taille, label: "Taille des décors", type: select, options: { values: [petite, moyenne, grande] } }
           - { name: top_image, label: "Petite image au-dessus du surtitre (logo, symbole…)", type: image }
+          - { name: mobile_compact, label: "Sur mobile : image réduite pour que le texte soit visible tout de suite", type: boolean }
           - { name: top_image_size, label: "Taille de cette image", type: select, options: { values: [petite, moyenne, grande] } }
           - { name: kicker, label: "Surtitre", type: string }
           - { name: intro, label: "Phrase d'accroche", type: text }
@@ -256,6 +257,7 @@ components:
             fields:
               - { name: label, label: "Libellé", type: string }
               - { name: value, label: "Valeur", type: text }
+          - { name: tarifs_de, label: "Reprendre les tarifs de la page (nom du fichier, ex. venus-7-seas). Vide = tarifs ci-dessus", type: string }
           - { name: extension_hours, label: "Mode dynamique : heures offertes à une visiteuse qui revient après la fin d'un tarif (ex. 48, vide = désactivé)", type: number }
           - { name: notes_title, label: "Titre des remarques", type: string }
           - { name: notes, label: "Remarques", type: text }
@@ -364,6 +366,7 @@ content:
       - { name: published, label: "Visible sur le site", type: boolean, default: true }
       - { name: variant_of, label: "Test A/B : autre version de la page (nom du fichier, ex. venus-7-seas). Vide pour une page normale.", type: string }
       - { name: variant_name, label: "Test A/B : nom de la version (B, C…)", type: string }
+      - { name: test_actif, label: "Test A/B : en test (partage le trafic avec la page principale). Décoché = aperçu seulement", type: boolean, default: true }
       - name: categorie
         label: "Catégorie (sous-menu Offres)"
         type: select

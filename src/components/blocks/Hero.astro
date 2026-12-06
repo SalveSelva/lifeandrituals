@@ -6,7 +6,7 @@ const meta = b.show_dates && event
   ? [event.format, event.duration, dateRange(event.date_start, event.date_end), event.time, event.location !== 'En ligne' ? event.location : null].filter(Boolean)
   : [];
 ---
-<section class="hero">
+<section class:list={['hero', b.mobile_compact && 'mobile-compact']}>
   {b.image && <div class="hero-img"><img src={b.image} alt="" fetchpriority="high" /></div>}
   <div class="hero-texte">
     {b.top_image && <img class:list={['image-haut', `taille-${b.top_image_size ?? 'moyenne'}`]} src={b.top_image} alt="" />}
@@ -44,5 +44,5 @@ const meta = b.show_dates && event
   .citation-hero blockquote { margin: 0; font-family: var(--f-titre); font-style: italic; font-size: clamp(20px, 2.2vw, 26px); line-height: 1.4; color: var(--c-prune-fonce); }
   .citation-hero figcaption { margin-top: 10px; font-size: var(--t-petit); letter-spacing: .12em; text-transform: uppercase; color: var(--c-prune); }
   .note { font-size: 13px; opacity: .7; margin: 24px 0 0; max-width: 52ch; }
-  @media (max-width: 820px) { .hero { grid-template-columns: 1fr; min-height: 0; } .hero-img img { max-height: 70vh; } }
+  @media (max-width: 820px) { .hero { grid-template-columns: 1fr; min-height: 0; } .hero-img img { max-height: 70vh; } .mobile-compact .hero-img img { max-height: 30vh; } .mobile-compact .hero-texte { padding-top: 32px; } }
 </style>
