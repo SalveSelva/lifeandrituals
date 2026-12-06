@@ -2,28 +2,15 @@
 title: Tribus Unies
 published: true
 date_start: 2028-02-04
+date_end: 2026-12-06
 card_image: /images/Venus Jungle.jpeg
 sections:
   - hidden: false
-    kicker: Retraite dans la jungle brésilienne
-    intro: >-
-      Un mois de travail intensif pour sortit la femme médecine qui est en nous
-      ...
-    eyebrow: A la rencontre de la Mère
-    title: Venus Rivage
-    title_line2: Immersion totale
-    subtitle: S’expanser, s'élever et s'alchimiser - 2028
-    image: /images/Venus Jungle.jpeg
-    show_dates: true
-    buttons:
-      - label: Je rencontre la Mère avec vous
-        url: "#invest"
-        style: plein
-      - label: En savoir plus
-        url: "#rivage"
-        style: contour
+    kicker: En cours de construction
+    title: Tribus Unies
+    show_dates: false
     type: hero
-  - hidden: false
+  - hidden: true
     items:
       - Féminin
       - Médecine
@@ -31,7 +18,7 @@ sections:
       - Conscience
       - Transmission
     type: tags
-  - hidden: false
+  - hidden: true
     anchor: rivage
     eyebrow: Venus Rivage
     title: Le Rivage des Origines
@@ -138,7 +125,7 @@ sections:
     lettrine: false
     background: blanc
     type: text
-  - hidden: false
+  - hidden: true
     images:
       - /images/27659e93.webp
       - /images/f60ac979.webp
@@ -981,7 +968,7 @@ sections:
         pratique et d’intégration entre les rencontres.
     background: clair
     type: list
-  - hidden: false
+  - hidden: true
     anchor: invest
     title: Investissement
     intro: L'offre arrive bientôt ...
@@ -1550,7 +1537,7 @@ sections:
         author: Clarice Lispector, Perto do coração selvagem
     background: sable
     type: quotes
-  - hidden: false
+  - hidden: true
     title: Contactez-moi
     text: >-
       Pour toute question, écrivez-moi via ce formulaire, je vous répondrai dans
