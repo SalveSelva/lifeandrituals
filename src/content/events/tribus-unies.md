@@ -4,11 +4,14 @@ published: true
 categorie: Transmissions
 ordre: 1
 a_la_une: false
+date_start: 2026-12-06
+date_end: 2026-12-06
 card_image: /images/WhatsApp Image 2026-12-06 at 14.59.33.jpeg
 sections:
   - hidden: false
     kicker: En cours de construction
     title: Tribus Unies
+    image: /images/WhatsApp Image 2026-12-06 at 14.59.33.jpeg
     show_dates: false
     type: hero
   - hidden: true
