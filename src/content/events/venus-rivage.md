@@ -8,7 +8,6 @@ date_start: 2028-02-06
 date_end: 2028-03-04
 location: Cosmos Wave, Piracanga (Brésil)
 format: Immersion
-duration: 13 Lunes
 card_summary: >-
   Une odyssée initiatique de 13 lunes en ligne pour traverser les sept mers de
   la lignée vénusienne.
@@ -20,16 +19,15 @@ sections:
   - hidden: false
     kicker: Retraite dans la jungle brésilienne
     intro: >-
-      Un mois de travail intensif pour sortit la femme médecine qui est en nous
-      ...
-    eyebrow: A la rencontre de la Mère
+      Un mois de travail intensif pour faire émerger et incarner pleinement la
+      femme médecine qui est en nous ...
     title: Venus Rivage
     title_line2: Immersion totale
     subtitle: S’expanser, s'élever et s'alchimiser - 2028
     image: /images/WhatsApp Image 2026-12-06 at 15.02.18.jpeg
     show_dates: true
     buttons:
-      - label: Je rencontre la Mère avec vous
+      - label: J'accoste avec vous
         url: "#invest"
         style: plein
       - label: En savoir plus
