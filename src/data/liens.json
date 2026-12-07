@@ -1,16 +1,53 @@
 {
+  "logo": "/images/liens/entete.svg",
   "nom": "Jana Yana",
-  "signature": "Life & Rituals",
-  "accroche": "Arts du Temple vénusien · École des Mystères Féminins",
+  "signature": "",
+  "accroche": "Ceremonies · DMT · Vision Quests · Dietas · Retreats",
   "photo": "/images/liens/jana.webp",
   "offres_a_la_une": true,
   "titre_une": "En ce moment",
   "liens": [
-    { "titre": "Toutes les offres", "sous_titre": "Transmissions, retraites, cérémonies, accompagnements", "url": "/offres", "icone": "/images/icones/icone-elements-lin.svg", "mis_en_avant": false },
-    { "titre": "Rencontrer Jana", "sous_titre": "Son chemin, sa transmission", "url": "/jana-yana", "icone": "/images/icones/icone-feminin-lin.svg", "mis_en_avant": false },
-    { "titre": "Articles", "sous_titre": "Lire, ressentir, approfondir", "url": "/articles", "icone": "/images/icones/icone-formation-lin.svg", "mis_en_avant": false },
-    { "titre": "Co-Création", "sous_titre": "Créer ensemble", "url": "/co-creation", "icone": "/images/icones/icone-rose-lin.svg", "mis_en_avant": false },
-    { "titre": "Espace Tribu", "sous_titre": "L'espace des membres", "url": "https://tribu.salveselva.org", "icone": "/images/icones/icone-sessions-lin.svg", "mis_en_avant": false },
-    { "titre": "Écrire à Jana", "sous_titre": "Une question ? Le formulaire de contact", "url": "/contact", "icone": "/images/icones/icone-temoignages-lin.svg", "mis_en_avant": false }
+    {
+      "titre": "Toutes les offres",
+      "sous_titre": "Transmissions, retraites, cérémonies, accompagnements",
+      "url": "/offres",
+      "icone": "/images/icones/icone-elements-lin.svg",
+      "mis_en_avant": false
+    },
+    {
+      "titre": "Rencontrer Jana",
+      "sous_titre": "Son chemin, sa transmission",
+      "url": "/jana-yana",
+      "icone": "/images/icones/icone-feminin-lin.svg",
+      "mis_en_avant": false
+    },
+    {
+      "titre": "Articles",
+      "sous_titre": "Lire, ressentir, approfondir",
+      "url": "/articles",
+      "icone": "/images/icones/icone-formation-lin.svg",
+      "mis_en_avant": false
+    },
+    {
+      "titre": "Co-Création",
+      "sous_titre": "Créer ensemble",
+      "url": "/co-creation",
+      "icone": "/images/icones/icone-rose-lin.svg",
+      "mis_en_avant": false
+    },
+    {
+      "titre": "Espace Tribu",
+      "sous_titre": "L'espace des membres",
+      "url": "https://tribu.salveselva.org",
+      "icone": "/images/icones/icone-sessions-lin.svg",
+      "mis_en_avant": false
+    },
+    {
+      "titre": "Écrire à Jana",
+      "sous_titre": "Une question ? Le formulaire de contact",
+      "url": "/contact",
+      "icone": "/images/icones/icone-temoignages-lin.svg",
+      "mis_en_avant": false
+    }
   ]
 }
