@@ -855,7 +855,9 @@ sections:
       - /images/temoignages/fb-nadine.webp
       - /images/temoignages/fb-venus-secret.webp
       - /images/temoignages/fb-chachou.webp
-    note: Commentaires laissés sur Facebook à la suite des cercles en ligne et des « vendredis des Vénus ».
+    note: >-
+      Commentaires laissés sur Facebook à la suite des cercles en ligne et des «
+      vendredis des Vénus ».
     background: sable
     type: captures
   - bloc_nom: Bio Transmission incarnée
@@ -1272,19 +1274,19 @@ sections:
       - name: Super early bird
         price: 1 098 € en un paiement
         details: |-
-          Jusqu’au 6 décembre 2026
+          Jusqu’au 3 janvier 2027
           ou 3 × 396 € · total : 1 188 €
         button_label: Je prends la mer
         button_url: https://buy.stripe.com/5kQ4gy5cS1avaN15OEeIw0j
-        until: 2026-12-08
+        until: 2027-01-03
         button2_label: Payer un acompte (1/3)
         button2_url: https://buy.stripe.com/7sY28q6gWbP9f3helaeIw0m
         highlight: true
       - name: Early bird
-        price: 1 347 € en un paiement
+        price: 1 497 € en un paiement
         details: |-
-          Du 7 décembre 2026 au 7 février 2027
-          ou 3 × 479 € · total : 1 437 €
+          Du 4 janvier au 7 février 2027
+          ou 3 × 529 € · total : 1 587 €
         button_label: Je prends la mer
         button_url: https://buy.stripe.com/6oUbJ0fRw4mH9IX90QeIw0i
         until: 2027-02-07
@@ -1401,6 +1403,7 @@ sections:
       pourront exceptionnellement être ajustés en fonction du fuseau horaire
       dans lequel elle se trouvera. Toute modification éventuelle sera
       communiquée suffisamment à l’avance.
+    titres_fond: true
     groups:
       - icon: /images/icones/icone-terre-gold.svg
         title: OUVERTURE & TERRE
@@ -1468,7 +1471,6 @@ sections:
             Mercredi 26 janvier 2028 · Love Integration Call & intégration
             finale · 20h00 — 22h00
     background: clair
-    titres_fond: true
     type: schedule
   - bloc_nom: Venus Rivage
     hidden: false
