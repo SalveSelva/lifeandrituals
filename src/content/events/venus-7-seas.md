@@ -1288,10 +1288,10 @@ sections:
           Du 4 janvier au 7 février 2027
           ou 3 × 529 € · total : 1 587 €
         button_label: Je prends la mer
-        button_url: https://buy.stripe.com/6oUbJ0fRw4mH9IX90QeIw0i
+        button_url: https://buy.stripe.com/00w9AS8p45qL3kz1yoeIw0o
         until: 2027-02-07
         button2_label: Payer un acompte (1/3)
-        button2_url: https://buy.stripe.com/14A4gy20G3iDbR53GweIw0l
+        button2_url: https://buy.stripe.com/28EaEW20GdXhaN16SIeIw0n
         highlight: false
       - name: Tarif plein
         price: 1 899 € en un paiement
