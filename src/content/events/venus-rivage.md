@@ -2,6 +2,7 @@
 title: Venus Rivage
 published: true
 actif: true
+test_actif: true
 categorie: Transmissions
 ordre: 3
 a_la_une: false
@@ -10,14 +11,18 @@ date_end: 2028-03-04
 location: Cosmos Wave, Piracanga (Brésil)
 format: Immersion
 card_summary: >-
-  Une odyssée initiatique de 13 lunes en ligne pour traverser les sept mers de
-  la lignée vénusienne.
+  Une immersion initiatique de 28 jours au Brésil, entre forêt tropicale et
+  océan, consacrée aux mystères du féminin, à l'incarnation des savoirs
+  vénusiens, aux arts sacrés du Temple et à l'exploration des arts initiatiques
+  des traditions indigènes et afro-brésiliennes.
 card_image: /images/WhatsApp Image 2026-12-06 at 15.02.18.jpeg
 seo_description: >-
   Un voyage initiatique d'une année entière, rythmé par des cérémonies profondes
   et des rituels qui les intègrent.
+guide_masquer: false
 sections:
   - hidden: false
+    mobile_compact: false
     kicker: Retraite dans la jungle brésilienne
     intro: >-
       Un mois de travail intensif pour faire émerger et incarner pleinement la
@@ -1042,6 +1047,7 @@ sections:
       pourront exceptionnellement être ajustés en fonction du fuseau horaire
       dans lequel elle se trouvera. Toute modification éventuelle sera
       communiquée suffisamment à l’avance.
+    titres_fond: false
     groups:
       - title: 🌿 OUVERTURE & TERRE
         items:
