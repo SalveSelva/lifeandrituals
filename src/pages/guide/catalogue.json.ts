@@ -1,11 +1,11 @@
 // Catalogue lu par le guide IA (worker/guide.js) : les offres que le guide a le droit de proposer,
 // avec leur texte. Recalculé à chaque mise à jour du site. Ne contient que des informations déjà publiques.
 //
-// Une offre est proposée par le guide si elle est visible, pas passée, pas une version B d'un test A/B,
-// pas cochée « Ne pas proposer dans le guide IA », et qu'elle a un résumé (page Offres) ou un texte « Guide IA ».
-// Les pages « En cours de construction » (sans résumé) sont donc ignorées automatiquement.
+// Une offre est proposée par le guide si elle est cochée « Active » (comme pour le menu Offres), pas passée,
+// pas cochée « Guide IA : ne pas proposer cette offre », et qui a un résumé (page Offres) ou un texte « Guide IA : pour qui ».
+// Les pages encore « En cours de construction » (sans résumé) sont donc ignorées automatiquement.
 import type { APIRoute } from 'astro';
-import { offresVisibles, nomOffre, lienOffre } from '../../lib/offres';
+import { offresActives, nomOffre, lienOffre } from '../../lib/offres';
 import { dateRange, isUpcoming, parDate } from '../../lib/dates';
 import bio from '../../data/bio.json';
 import guide from '../../data/guide.json';
@@ -29,7 +29,7 @@ function textes(v: unknown, out: string[]) {
 }
 
 export const GET: APIRoute = async () => {
-  const offres = (await offresVisibles())
+  const offres = (await offresActives())
     .filter((e) => isUpcoming(e.data) && !e.data.guide_masquer && (e.data.card_summary || e.data.guide_pour_qui))
     .sort(parDate)
     .map((e) => {
