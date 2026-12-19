@@ -1,6 +1,7 @@
 ---
 title: Master Plant Dietas
 published: true
+actif: true
 categorie: Immersions privées
 ordre: 2
 sections:

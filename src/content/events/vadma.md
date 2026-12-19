@@ -1,6 +1,7 @@
 ---
 title: Vadma
 published: true
+actif: true
 categorie: Cérémonies (privées et collectives)
 ordre: 3
 sections:

@@ -1,6 +1,7 @@
 ---
 title: Tribus Unies
 published: true
+actif: true
 categorie: Transmissions
 ordre: 1
 a_la_une: false

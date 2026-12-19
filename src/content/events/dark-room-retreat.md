@@ -1,6 +1,7 @@
 ---
 title: Dark Room Retreat
 published: true
+actif: true
 categorie: Immersions privées
 ordre: 3
 sections:

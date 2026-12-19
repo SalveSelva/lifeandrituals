@@ -1,6 +1,7 @@
 ---
 title: "Venus Art & Rituals"
 published: true
+actif: true
 categorie: Retraites collectives
 ordre: 8
 sections:

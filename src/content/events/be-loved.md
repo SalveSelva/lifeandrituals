@@ -1,6 +1,7 @@
 ---
 title: Be Loved
 published: true
+actif: true
 categorie: Accompagnements
 ordre: 2
 sections:

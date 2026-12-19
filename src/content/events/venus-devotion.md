@@ -1,6 +1,7 @@
 ---
 title: Venus Devotion
 published: true
+actif: true
 categorie: Retraites collectives
 ordre: 11
 sections:

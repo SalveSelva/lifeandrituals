@@ -1,6 +1,7 @@
 ---
 title: So Ham
 published: true
+actif: true
 categorie: Retraites collectives
 ordre: 1
 sections:

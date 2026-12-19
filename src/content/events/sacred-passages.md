@@ -1,6 +1,7 @@
 ---
 title: Sacred Passages
 published: true
+actif: true
 categorie: Cérémonies (privées et collectives)
 ordre: 4
 sections:

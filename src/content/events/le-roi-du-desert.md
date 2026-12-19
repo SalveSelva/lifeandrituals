@@ -1,6 +1,7 @@
 ---
 title: Le Roi du Désert
 published: true
+actif: true
 categorie: Cérémonies (privées et collectives)
 ordre: 2
 sections:
