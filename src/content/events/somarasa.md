@@ -1,6 +1,7 @@
 ---
 title: Somarasa
 published: true
+actif: true
 categorie: Retraites collectives
 ordre: 2
 sections:

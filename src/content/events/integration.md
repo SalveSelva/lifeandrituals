@@ -1,6 +1,7 @@
 ---
 title: Intégration
 published: true
+actif: true
 categorie: Accompagnements
 ordre: 4
 sections:

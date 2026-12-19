@@ -1,6 +1,7 @@
 ---
 title: "Venus & Mars"
 published: true
+actif: true
 categorie: Retraites collectives
 ordre: 9
 sections:

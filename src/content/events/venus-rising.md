@@ -2,6 +2,7 @@
 title: Venus
 title_line2: Rising
 published: true
+actif: true
 date_start: '2026-07-11'
 date_end: '2026-07-12'
 time: 9h00 — 18h30

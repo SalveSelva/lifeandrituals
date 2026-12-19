@@ -1,6 +1,7 @@
 ---
 title: Quête de Vision
 published: true
+actif: true
 categorie: Immersions privées
 ordre: 1
 sections:

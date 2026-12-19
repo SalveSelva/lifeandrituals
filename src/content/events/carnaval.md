@@ -1,6 +1,7 @@
 ---
 title: Carnaval
 published: true
+actif: true
 categorie: Retraites collectives
 ordre: 4
 sections:

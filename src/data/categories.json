@@ -1,0 +1,29 @@
+{
+  "categories": [
+    {
+      "nom": "Transmissions",
+      "accroche": "Cycles d'initiation aux Arts du Temple",
+      "intro": "Des cycles de formation au long cours pour recevoir, incarner puis transmettre les Arts du Temple Vénusien."
+    },
+    {
+      "nom": "Immersions privées",
+      "accroche": "Un chemin sur mesure, en tête-à-tête",
+      "intro": "Des immersions individuelles, construites autour de votre intention, au rythme de la forêt et des plantes."
+    },
+    {
+      "nom": "Retraites collectives",
+      "accroche": "Vivre le rituel en cercle",
+      "intro": "Quelques jours hors du temps, en cercle de femmes, pour vivre le rituel et la transformation ensemble."
+    },
+    {
+      "nom": "Cérémonies (privées et collectives)",
+      "accroche": "Cérémonies sacrées, seule ou en groupe",
+      "intro": "Des cérémonies tenues dans la tradition, en privé ou en groupe, pour un passage, une guérison ou une célébration."
+    },
+    {
+      "nom": "Accompagnements",
+      "accroche": "Un soutien personnel, avant et après",
+      "intro": "Un accompagnement personnel pour préparer, traverser et intégrer votre chemin, en ligne ou en présence."
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 ---
 title: Pranic Retreat
 published: true
+actif: true
 categorie: Retraites collectives
 ordre: 5
 sections:

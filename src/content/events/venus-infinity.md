@@ -1,6 +1,7 @@
 ---
 title: Venus Infinity
 published: true
+actif: true
 categorie: Retraites collectives
 ordre: 10
 sections:

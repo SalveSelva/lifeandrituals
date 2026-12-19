@@ -1,6 +1,7 @@
 ---
 title: Venus Womb
 published: true
+actif: true
 categorie: Retraites collectives
 ordre: 6
 sections:

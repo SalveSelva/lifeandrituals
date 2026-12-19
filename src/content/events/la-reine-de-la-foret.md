@@ -1,6 +1,7 @@
 ---
 title: La Reine de la Forêt
 published: true
+actif: true
 categorie: Cérémonies (privées et collectives)
 ordre: 1
 sections:

@@ -1,6 +1,7 @@
 ---
 title: New Year
 published: true
+actif: true
 categorie: Retraites collectives
 ordre: 3
 sections:

@@ -1,6 +1,7 @@
 ---
 title: Alchimia
 published: true
+actif: true
 categorie: Accompagnements
 ordre: 1
 sections:
