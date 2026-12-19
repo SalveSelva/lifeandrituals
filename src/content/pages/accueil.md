@@ -8,7 +8,7 @@ sections:
   title_line2: '& Rituals'
   subtitle: Inspirer. Expirer. Namaste.
   intro: Cérémonies, formations et traversées initiatiques autour du féminin sacré, guidées par Jana Yana.
-  image: /images/31c5dd1b.webp
+  image: /images/jana-tambour.webp
   show_dates: false
   buttons:
   - label: Trouver mon offre
