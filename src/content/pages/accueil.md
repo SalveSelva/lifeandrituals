@@ -3,11 +3,13 @@ title: Accueil
 seo_description: Jana Yana - Life And Rituals. Arts du Temple Vénusien et École des Mystères Féminins.
 sections:
 - type: hero
-  eyebrow: Arts du Temple · École des Mystères Féminins
+  eyebrow: Jana Yana
   title: Life
   title_line2: '& Rituals'
-  subtitle: Inspirer. Expirer. Namaste.
-  intro: Cérémonies, formations et traversées initiatiques autour du féminin sacré, guidées par Jana Yana.
+  subtitle: Living Gnosis & Spiritual Alchemy
+  tagline: Arts initiatiques · Sciences de la conscience · Mystères du vivant
+  description: Un univers de connaissance, d'exploration et de transmission consacré aux mystères de la conscience, aux arts de la transformation intérieure et à l'incarnation des grandes sagesses spirituelles de l'humanité.
+  closing: Formations • Retraites • Cérémonies • Accompagnements
   image: /images/jana-tambour.webp
   show_dates: false
   buttons:

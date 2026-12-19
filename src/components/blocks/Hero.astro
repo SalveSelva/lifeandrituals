@@ -15,6 +15,9 @@ const meta = b.show_dates && event
     {b.eyebrow && <p class="surtitre">{b.eyebrow}</p>}
     <h1>{b.title}{b.title_line2 && <><br /><em>{b.title_line2}</em></>}</h1>
     {b.subtitle && <p class="sous-titre">{b.subtitle}</p>}
+    {b.tagline && <p class="ligne">{b.tagline}</p>}
+    {b.description && <p class="description">{b.description}</p>}
+    {b.closing && <p class="cloture">{b.closing}</p>}
     {meta.length > 0 && <p class="meta">{meta.map((m, i) => <span>{i > 0 && <span class="sep">· </span>}{m}</span>)}</p>}
     {b.buttons?.length > 0 && (
       <div class="boutons">{b.buttons.filter((x: any) => x.label && x.url).map((x: any) => <a class:list={['bouton', x.style === 'contour' && 'contour']} href={x.url}>{x.label}</a>)}</div>
@@ -38,6 +41,9 @@ const meta = b.show_dates && event
   .intro { max-width: 46ch; margin-bottom: 24px; }
   h1 em { font-style: italic; color: var(--c-prune-fonce); }
   .sous-titre { margin-top: 12px; }
+  .ligne { text-transform: uppercase; letter-spacing: .12em; font-size: var(--t-petit); font-weight: 600; color: var(--c-prune); margin: 4px 0 22px; }
+  .description { max-width: 52ch; margin: 0 0 22px; }
+  .cloture { text-transform: uppercase; letter-spacing: .16em; font-size: 13px; font-weight: 600; color: var(--c-or); margin: 0 0 30px; }
   .meta { display: flex; flex-wrap: wrap; gap: 4px 10px; text-transform: uppercase; letter-spacing: .1em; font-size: var(--t-petit); font-weight: 600; color: var(--c-prune); margin: 0 0 26px; }
   .sep { color: var(--c-or); }
   .citation-hero { margin: 32px 0 0; max-width: 52ch; }
