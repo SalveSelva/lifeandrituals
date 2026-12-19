@@ -1,11 +1,15 @@
 ---
 title: Carnaval
-published: true
+published: false
 actif: true
+test_actif: true
 categorie: Retraites collectives
 ordre: 4
+a_la_une: false
+guide_masquer: false
 sections:
   - hidden: false
+    mobile_compact: false
     kicker: En cours de construction
     title: Carnaval
     show_dates: false
@@ -1017,6 +1021,7 @@ sections:
       pourront exceptionnellement être ajustés en fonction du fuseau horaire
       dans lequel elle se trouvera. Toute modification éventuelle sera
       communiquée suffisamment à l’avance.
+    titres_fond: false
     groups:
       - title: 🌿 OUVERTURE & TERRE
         items:
