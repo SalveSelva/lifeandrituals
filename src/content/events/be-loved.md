@@ -1,13 +1,17 @@
 ---
-title: Be Loved
+title: The Lovers
 published: true
 actif: true
+test_actif: true
 categorie: Accompagnements
 ordre: 2
+a_la_une: false
+guide_masquer: false
 sections:
   - hidden: false
+    mobile_compact: false
     kicker: En cours de construction
-    title: Be Loved
+    title: The Lovers
     show_dates: false
     type: hero
   - hidden: true
@@ -1017,6 +1021,7 @@ sections:
       pourront exceptionnellement être ajustés en fonction du fuseau horaire
       dans lequel elle se trouvera. Toute modification éventuelle sera
       communiquée suffisamment à l’avance.
+    titres_fond: false
     groups:
       - title: 🌿 OUVERTURE & TERRE
         items:
