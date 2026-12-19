@@ -20,6 +20,7 @@ card_image: /images/31c5dd1b.webp
 seo_description: >-
   Un voyage initiatique d'une année entière, rythmé par des cérémonies profondes
   et des rituels qui les intègrent.
+guide_masquer: false
 sections:
   - bloc_nom: Header
     hidden: false
@@ -972,6 +973,7 @@ sections:
       - /images/galeries/gallerie-3/20261206-101103-1.webp
       - /images/galeries/gallerie-3/20261206-101103-3.webp
       - /images/galeries/gallerie-3/20261206-101103-4.webp
+      - /images/91d61101-f9ad-4896-9f1d-48691a1bf350.jpg
       - /images/galeries/gallerie-3/20261206-101104-2.webp
       - /images/galeries/gallerie-3/20261206-102151.webp
     type: gallery
