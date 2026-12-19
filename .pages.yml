@@ -39,6 +39,9 @@ components:
           - { name: title, label: "Titre", type: string }
           - { name: title_line2, label: "Titre, 2e ligne (italique)", type: string }
           - { name: subtitle, label: "Sous-titre", type: string }
+          - { name: tagline, label: "Ligne sous le sous-titre (majuscules)", type: string }
+          - { name: description, label: "Texte de présentation", type: text }
+          - { name: closing, label: "Ligne de clôture dorée (ex. Formations • Retraites)", type: string }
           - { name: image, label: "Image", type: image }
           - { name: show_dates, label: "Afficher format, dates et lieu de l'offre", type: boolean, default: true }
           - name: buttons
