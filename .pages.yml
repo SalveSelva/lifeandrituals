@@ -78,6 +78,8 @@ components:
           - { name: body, label: "Texte (ligne vide = nouveau paragraphe)", type: text }
           - { name: image, label: "Image", type: image }
           - { name: image_position, label: "Position de l'image", type: select, options: { values: [gauche, droite] } }
+          - { name: video, label: "Vidéo YouTube (lien, ex. https://youtu.be/…) : remplace l'image si rempli", type: string }
+          - { name: video_format, label: "Format de la vidéo", type: select, options: { values: [paysage, carree, verticale] } }
           - { name: lettrine, label: "Grande première lettre", type: boolean }
           - { name: align, label: "Alignement", type: select, options: { values: [gauche, centre] } }
           - { name: button_label, label: "Texte du bouton", type: string }

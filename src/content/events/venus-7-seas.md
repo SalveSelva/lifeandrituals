@@ -82,6 +82,8 @@ sections:
       vaste, plus ancienne, plus incarnée.
     image: /images/5cc43e05.webp
     image_position: gauche
+    video: https://youtu.be/_Agq8BKHTbk
+    video_format: carree
     lettrine: false
     background: clair
     type: text
