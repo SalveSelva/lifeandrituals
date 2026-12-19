@@ -11,12 +11,26 @@ sections:
   image: /images/31c5dd1b.webp
   show_dates: false
   buttons:
+  - label: Trouver mon offre
+    url: '#guide'
+    style: plein
   - label: Voir les offres
     url: /offres
-    style: plein
+    style: contour
   - label: Découvrir Jana
     url: /jana-yana
     style: contour
+- type: guide
+  eyebrow: Guide
+  title: Quelle traversée est faite pour toi ?
+  intro: Quelques mots sur ce que tu vis, et le guide t'oriente vers l'offre qui te correspond.
+  accueil: Bienvenue. Dis-moi en quelques mots ce que tu traverses en ce moment, ou ce que tu aimerais vivre, et je t'aide à trouver l'offre qui te correspond.
+  suggestions:
+  - Je traverse une période de transition
+  - J'aimerais me reconnecter à mon féminin
+  - Je cherche une formation en ligne
+  - Je voudrais vivre une retraite en nature
+  background: blanc
 - type: events
   eyebrow: Prochainement
   title: Les prochaines traversées
