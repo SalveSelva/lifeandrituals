@@ -409,6 +409,7 @@ content:
         type: select
         options: { values: [Transmissions, "Immersions privées", "Retraites collectives", "Cérémonies (privées et collectives)", Accompagnements] }
       - { name: ordre, label: "Ordre dans la catégorie (1, 2, 3… ; vide = à la fin)", type: number }
+      - { name: ordre_accueil, label: "Ordre sur l'accueil, « Les prochaines traversées » (1, 2, 3… ; vide = après, par date)", type: number }
       - { name: menu_label, label: "Nom dans le menu (vide = titre)", type: string }
       - { name: a_la_une, label: "À la une (en tête de la page Offres et du menu)", type: boolean }
       - { name: date_start, label: "Date de début (vide = offre continue)", type: date }

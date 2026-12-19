@@ -1,17 +1,39 @@
 ---
+// Bloc « Liste des prochaines offres » (accueil) : offres actives à venir.
+// Tri : « Ordre sur l'accueil » (1, 2, 3…) d'abord, puis par date, puis par ordre alphabétique.
+// Les offres sans date ni image s'affichent en cartes compactes, sous les grandes cartes.
 import { getCollection } from 'astro:content';
 import Section from '../Section.astro';
 import EventCard from '../EventCard.astro';
 import { isUpcoming, parDate } from '../../lib/dates';
+import { lienOffre, nomOffre } from '../../lib/offres';
 const { b } = Astro.props;
+const rang = (e: any) => e.data.ordre_accueil ?? Infinity;
 const events = (await getCollection('events', (e) => e.data.published && !!e.data.actif && !e.data.variant_of && isUpcoming(e.data)))
-  .sort(parDate);
+  .sort((a, b) => (rang(a) - rang(b)) || parDate(a, b) || nomOffre(a).localeCompare(nomOffre(b), 'fr'));
+const grandes = events.filter((e) => e.data.card_image || e.data.date_start);
+const compactes = events.filter((e) => !e.data.card_image && !e.data.date_start);
 ---
 <Section b={b} wide>
-  {events.length === 0 ? <p>Aucune offre à venir pour le moment.</p> : (
-    <div class="liste">{events.map((e) => <EventCard e={e} />)}</div>
+  {events.length === 0 && <p>Aucune offre à venir pour le moment.</p>}
+  {grandes.length > 0 && <div class="liste">{grandes.map((e) => <EventCard e={e} />)}</div>}
+  {compactes.length > 0 && (
+    <div class="compactes">
+      {compactes.map((e) => (
+        <a class="compacte" href={lienOffre(e)}>
+          <span class="titre">{nomOffre(e)}</span>
+          <span class="lire" aria-hidden="true">→</span>
+        </a>
+      ))}
+    </div>
   )}
 </Section>
 <style>
   .liste { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 32px; margin-top: 32px; }
+  .compactes { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; margin-top: 32px; }
+  .compacte { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 18px; background: var(--c-blanc); border-left: 2px solid var(--c-or); text-decoration: none; transition: transform .2s; }
+  .compacte:hover { transform: translateY(-2px); }
+  .titre { font-family: 'Cormorant Garamond', serif; font-size: 20px; line-height: 1.2; color: var(--c-prune); }
+  .lire { flex-shrink: 0; color: var(--c-or); font-size: 18px; transition: transform .2s; }
+  .compacte:hover .lire { transform: translateX(3px); }
 </style>

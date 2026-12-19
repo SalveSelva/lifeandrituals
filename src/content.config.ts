@@ -25,6 +25,7 @@ const events = defineCollection({
     // Test A/B : cette page est une autre version de la page indiquée (nom de fichier, ex. venus-7-seas).
     categorie: z.string().optional().nullable(),
     ordre: z.coerce.number().optional().nullable(),
+    ordre_accueil: z.coerce.number().optional().nullable(),
     a_la_une: z.boolean().optional().nullable(),
     menu_label: z.string().optional().nullable(),
     variant_of: z.string().optional().nullable(),
