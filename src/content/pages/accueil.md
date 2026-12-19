@@ -11,16 +11,14 @@ sections:
   image: /images/jana-tambour.webp
   show_dates: false
   buttons:
-  - label: Trouver mon offre
-    url: '#guide'
-    style: plein
   - label: Voir les offres
     url: /offres
-    style: contour
+    style: plein
   - label: Découvrir Jana
     url: /jana-yana
     style: contour
 - type: guide
+  hidden: true
   eyebrow: Guide
   title: Quelle traversée est faite pour toi ?
   intro: Quelques mots sur ce que tu vis, et le guide t'oriente vers l'offre qui te correspond.
