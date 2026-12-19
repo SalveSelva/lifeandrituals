@@ -107,8 +107,28 @@ async function contact(request, env) {
   }
 }
 
+// La clé Brevo peut s'appeler BREVO_API_KEY ou BREVO_LR_API_KEY dans Cloudflare.
+function withBrevoKey(env) {
+  if (env.BREVO_API_KEY || !env.BREVO_LR_API_KEY) return env;
+  return Object.create(env, { BREVO_API_KEY: { value: env.BREVO_LR_API_KEY } });
+}
+
+// Brevo désactive une clé restée 90 jours sans appel réussi : une lecture légère par semaine la garde active.
+async function keepBrevoKeyAlive(env) {
+  if (!env.BREVO_API_KEY) return;
+  const r = await fetch('https://api.brevo.com/v3/contacts/lists?limit=1', {
+    headers: { 'api-key': env.BREVO_API_KEY, accept: 'application/json' },
+  });
+  if (!r.ok) console.error('Brevo keep-alive', r.status);
+}
+
 export default {
+  async scheduled(event, env, ctx) {
+    ctx.waitUntil(keepBrevoKeyAlive(withBrevoKey(env)));
+  },
+
   async fetch(request, env) {
+    env = withBrevoKey(env);
     const url = new URL(request.url);
     if (url.pathname === '/api/contact') return contact(request, env);
     if (url.pathname === '/api/guide') return guide(request, env);
