@@ -14,6 +14,8 @@
   // API Conversions Meta (worker/meta.js). Les secrets META_ACCESS_TOKEN et STRIPE_WEBHOOK_SECRET
   // restent uniquement dans Cloudflare → Settings → Variables and Secrets.
   // Statistiques de lecture (worker/stats.js) : base D1 gratuite, créée automatiquement au déploiement.
+  // Chaque lundi à 6 h UTC : garde la clé Brevo active (worker/index.js, keepBrevoKeyAlive).
+  "triggers": { "crons": ["0 6 * * 1"] },
   "d1_databases": [{ "binding": "STATS", "database_name": "lifeandrituals-stats" }],
   "vars": {
     "META_PIXEL_ID": "1340038148021350",
