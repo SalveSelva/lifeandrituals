@@ -29,6 +29,9 @@ const events = defineCollection({
     variant_name: z.string().optional().nullable(),
     // Test A/B : décoché = version visible seulement par son adresse directe (aperçu), sans recevoir de trafic.
     test_actif: z.boolean().optional().nullable(),
+    // Guide IA de l'accueil (worker/guide.js) : texte d'aide pour bien orienter, ou offre à ne pas proposer.
+    guide_pour_qui: z.string().optional().nullable(),
+    guide_masquer: z.boolean().optional().nullable(),
     sections,
   }).passthrough(),
 });

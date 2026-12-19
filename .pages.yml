@@ -357,6 +357,21 @@ components:
           - { name: decor_bas, label: "Décor en bas du bloc (SVG ou image, facultatif)", type: image }
           - { name: decor_taille, label: "Taille des décors", type: select, options: { values: [petite, moyenne, grande] } }
           - { name: title, label: "Petite ligne", type: string }
+      - name: guide
+        label: "Guide IA (trouver la bonne offre)"
+        fields:
+          - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
+          - { name: hidden, label: "Cacher ce bloc", type: boolean }
+          - { name: decor_haut, label: "Décor en haut du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_bas, label: "Décor en bas du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_taille, label: "Taille des décors", type: select, options: { values: [petite, moyenne, grande] } }
+          - { name: eyebrow, label: "Petite ligne dorée", type: string }
+          - { name: title, label: "Titre", type: string }
+          - { name: intro, label: "Texte sous le titre", type: text }
+          - { name: accueil, label: "Premier message du guide", type: text }
+          - { name: suggestions, label: "Idées de messages à cliquer", type: string, list: true }
+          - { name: anchor, label: "Ancre (ex. guide → lien /#guide)", type: string }
+          - { name: background, component: fond }
       - name: contact
         label: "Formulaire de contact"
         fields:
@@ -401,6 +416,8 @@ content:
       - { name: card_summary, label: "Résumé pour la page Offres", type: text }
       - { name: card_image, label: "Image pour la page Offres", type: image }
       - { name: seo_description, label: "Description pour Google", type: text }
+      - { name: guide_pour_qui, label: "Guide IA : pour qui est cette offre, quels besoins elle comble (aide le guide de l'accueil à bien orienter)", type: text }
+      - { name: guide_masquer, label: "Guide IA : ne pas proposer cette offre", type: boolean }
       - { name: sections, component: sections }
 
   - name: articles
@@ -512,6 +529,16 @@ content:
       - { name: whatsapp, label: "Numéro WhatsApp de Jana pour le bouton « Une question ? » (format +55…, vide = bouton caché)", type: string }
       - { name: exit_popup, label: "Pages d'offre : petite fenêtre quand une visiteuse s'apprête à partir", type: boolean }
       - { name: newsletter_signup, label: "Dans cette fenêtre, proposer l'inscription à la liste (si elle part avant les tarifs)", type: boolean }
+
+  - name: guide
+    label: "Guide IA (accueil)"
+    type: file
+    path: src/data/guide.json
+    format: json
+    fields:
+      - { name: actif, label: "Guide activé", type: boolean, default: true }
+      - { name: consignes, label: "Consignes en plus pour le guide (ton, informations à donner, offres à mettre en avant…)", type: text }
+      - { name: limite_jour, label: "Nombre maximum de messages par jour, tous visiteurs confondus (protège la facture)", type: number, default: 300 }
 
   - name: bio
     label: "Biographie de Jana"

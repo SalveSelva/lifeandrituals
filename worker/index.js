@@ -14,6 +14,7 @@ import { EmailMessage } from 'cloudflare:email';
 import { stripeWebhook } from './meta.js';
 import { track, dashboard, feedback } from './stats.js';
 import { abTest } from './ab.js';
+import { guide } from './guide.js';
 
 const json = (data, status = 200) =>
   new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json; charset=utf-8' } });
@@ -110,6 +111,7 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname === '/api/contact') return contact(request, env);
+    if (url.pathname === '/api/guide') return guide(request, env);
     if (url.pathname === '/api/stripe-webhook') return stripeWebhook(request, env);
     if (url.pathname === '/api/t') return track(request, env);
     if (url.pathname === '/api/feedback') return feedback(request, env);
