@@ -1,6 +1,7 @@
 ---
 title: Venus Rivage
 published: true
+actif: true
 categorie: Transmissions
 ordre: 3
 a_la_une: false

@@ -1,0 +1,29 @@
+---
+// Page d'une catégorie (ex. /offres/retraites-collectives) : courte présentation + offres cochées « Active ».
+import Base from '../../layouts/Base.astro';
+import Section from '../../components/Section.astro';
+import EventCard from '../../components/EventCard.astro';
+import CategoriesGrille from '../../components/CategoriesGrille.astro';
+import { offresParCategorie } from '../../lib/offres';
+export async function getStaticPaths() {
+  const categories = await offresParCategorie();
+  return categories.map((c) => ({ params: { categorie: c.slug }, props: { c, categories } }));
+}
+const { c, categories } = Astro.props as { c: any; categories: any[] };
+---
+<Base title={c.nom} description={c.intro}>
+  <Section b={{ eyebrow: 'Offres', title: c.nom, subtitle: c.intro, background: 'clair', align: 'centre' }} wide>
+    {c.offres.length > 0 ? (
+      <div class:list={['liste', c.offres.length === 1 && 'seule']}>{c.offres.map((e: any) => <EventCard e={e} />)}</div>
+    ) : (
+      <p class="vide">Pas de date ouverte pour le moment. <a href="/contact">Écrivez-nous</a> pour être tenue au courant des prochaines.</p>
+    )}
+  </Section>
+  <Section b={{ title: 'Les autres chemins', background: 'blanc', align: 'centre' }} wide>
+    <CategoriesGrille categories={categories} actuelle={c.nom} />
+  </Section>
+</Base>
+<style>
+  .liste { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 360px)); justify-content: center; gap: 32px; margin-top: 40px; }
+  .vide { margin-top: 32px; font-size: 18px; }
+</style>

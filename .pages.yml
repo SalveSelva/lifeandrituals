@@ -375,18 +375,19 @@ content:
     path: src/content/events
     filename: "{fields.title}.md"
     view:
-      fields: [title, title_line2, categorie, variant_name, date_start, a_la_une, published]
+      fields: [title, title_line2, categorie, actif, variant_name, date_start, a_la_une, published]
       primary: title
       sort: [date_start]
     fields:
       - { name: title, label: "Titre", type: string, required: true }
       - { name: title_line2, label: "Titre, 2e ligne", type: string }
       - { name: published, label: "Visible sur le site", type: boolean, default: true }
+      - { name: actif, label: "Active : affichée dans le menu Offres et sur la page de sa catégorie (décochée = page en ligne à son adresse, mais non listée)", type: boolean, default: false }
       - { name: variant_of, label: "Test A/B : autre version de la page (nom du fichier, ex. venus-7-seas). Vide pour une page normale.", type: string }
       - { name: variant_name, label: "Test A/B : nom de la version (B, C…)", type: string }
       - { name: test_actif, label: "Test A/B : en test (partage le trafic avec la page principale). Décoché = aperçu seulement", type: boolean, default: true }
       - name: categorie
-        label: "Catégorie (sous-menu Offres)"
+        label: "Catégorie (même nom que dans « Catégories d'offres »)"
         type: select
         options: { values: [Transmissions, "Immersions privées", "Retraites collectives", "Cérémonies (privées et collectives)", Accompagnements] }
       - { name: ordre, label: "Ordre dans la catégorie (1, 2, 3… ; vide = à la fin)", type: number }
@@ -477,6 +478,20 @@ content:
           - { name: url, label: "Lien (ex. /offres ou https://…)", type: string }
           - { name: icone, label: "Icône (SVG)", type: image }
           - { name: mis_en_avant, label: "Bouton doré (mis en avant)", type: boolean }
+  - name: categories
+    label: "Catégories d'offres"
+    type: file
+    path: src/data/categories.json
+    format: json
+    fields:
+      - name: categories
+        label: "Catégories (dans l'ordre du menu Offres)"
+        type: object
+        list: true
+        fields:
+          - { name: nom, label: "Nom (ne pas changer sans prévenir : les offres y sont rattachées par ce nom)", type: string }
+          - { name: accroche, label: "Accroche courte (menu et tuiles)", type: string }
+          - { name: intro, label: "Présentation (2 lignes, en haut de la page de la catégorie)", type: text }
   - name: site
     label: "Réglages du site"
     type: file

@@ -10,6 +10,8 @@ const events = defineCollection({
     title: z.string(),
     title_line2: z.string().optional(),
     published: z.boolean().default(true),
+    // Active : listée dans le menu Offres et sur la page de sa catégorie. Décochée = page en ligne mais non listée.
+    actif: z.boolean().optional().nullable(),
     // Facultative : une offre sans date est une offre continue.
     date_start: z.coerce.date().optional().nullable(),
     date_end: z.coerce.date().optional().nullable(),

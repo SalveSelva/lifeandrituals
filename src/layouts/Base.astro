@@ -2,7 +2,7 @@
 import Suivi from '../components/Suivi.astro';
 import '../styles/theme.css';
 import site from '../data/site.json';
-import { offresParCategorie, offresALaUne, lienOffre, nomOffre, ancre } from '../lib/offres';
+import { offresParCategorie, offresALaUne, lienOffre, nomOffre, lienCategorie } from '../lib/offres';
 interface Props { title: string; description?: string; noindex?: boolean; image?: string; version?: string; abPage?: string; nu?: boolean }
 // nu : page sans en-tête ni pied de page (ex. /liens, la page des réseaux sociaux).
 const { title, description = site.description, noindex = false, image, version, abPage, nu = false } = Astro.props;
@@ -46,21 +46,17 @@ const fullTitle = title === 'Accueil' ? site.name : `${title} | ${site.name}`;
       <nav class="menu" aria-label="Menu principal">
         {site.menu.filter((m) => m.label && m.url).map((m) => m.url === '/offres' && categories.length > 0 ? (
           <details class="sous-menu">
-            <summary aria-current={path === '/offres' || path.startsWith('/events/') ? 'page' : undefined}>{m.label}<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg></summary>
-            <div class="panneau">
-              {aLaUne.length > 0 && (
-                <div class="colonne une">
-                  <a class="categorie" href="/offres">À la une</a>
-                  {aLaUne.map((e) => <a href={lienOffre(e)} aria-current={path === lienOffre(e) ? 'page' : undefined}>{nomOffre(e)}</a>)}
-                </div>
-              )}
+            <summary aria-current={path.startsWith('/offres') || path.startsWith('/events/') ? 'page' : undefined}>{m.label}<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg></summary>
+            <div class="panneau" style={`--n: ${categories.length}`}>
               {categories.map((c) => (
-                <div class="colonne">
-                  <a class="categorie" href={`/offres#${ancre(c.nom)}`}>{c.nom}</a>
-                  {c.offres.map((e) => <a href={lienOffre(e)} aria-current={path === lienOffre(e) ? 'page' : undefined}>{nomOffre(e)}</a>)}
-                </div>
+                <a class="categorie" href={lienCategorie(c.nom)} aria-current={path === lienCategorie(c.nom) ? 'page' : undefined}>
+                  <span class="nom">{c.nom}</span>
+                  {c.accroche && <span class="accroche">{c.accroche}</span>}
+                </a>
               ))}
-              <a class="toutes" href="/offres">Voir toutes les offres →</a>
+              {aLaUne.length > 0 && (
+                <p class="une">À la une : {aLaUne.map((e, i) => <>{i > 0 && ' · '}<a href={lienOffre(e)}>{nomOffre(e)}</a></>)}</p>
+              )}
             </div>
           </details>
         ) : <a href={m.url} aria-current={path === m.url ? 'page' : undefined}>{m.label}</a>)}

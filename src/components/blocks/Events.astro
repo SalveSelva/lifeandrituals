@@ -4,7 +4,7 @@ import Section from '../Section.astro';
 import EventCard from '../EventCard.astro';
 import { isUpcoming, parDate } from '../../lib/dates';
 const { b } = Astro.props;
-const events = (await getCollection('events', (e) => e.data.published && !e.data.variant_of && isUpcoming(e.data)))
+const events = (await getCollection('events', (e) => e.data.published && !!e.data.actif && !e.data.variant_of && isUpcoming(e.data)))
   .sort(parDate);
 ---
 <Section b={b} wide>

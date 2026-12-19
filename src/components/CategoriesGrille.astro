@@ -1,0 +1,23 @@
+---
+// Tuiles des catégories d'offres (page Offres et bas des pages de catégorie).
+import { lienCategorie } from '../lib/offres';
+const { categories, actuelle } = Astro.props as { categories: { nom: string; accroche?: string; intro?: string; offres: any[] }[]; actuelle?: string };
+const liste = categories.filter((c) => c.nom !== actuelle);
+---
+<div class="grille">
+  {liste.map((c) => (
+    <a class="tuile" href={lienCategorie(c.nom)}>
+      <span class="nom">{c.nom}</span>
+      {c.accroche && <span class="accroche">{c.accroche}</span>}
+      <span class="lire">{c.offres.length === 0 ? 'Découvrir →' : c.offres.length === 1 ? '1 offre ouverte →' : `${c.offres.length} offres ouvertes →`}</span>
+    </a>
+  ))}
+</div>
+<style>
+  .grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-top: 32px; }
+  .tuile { display: flex; flex-direction: column; gap: 10px; padding: 26px 22px; background: var(--c-blanc); text-decoration: none; border-top: 2px solid var(--c-or); text-align: left; transition: transform .2s; }
+  .tuile:hover { transform: translateY(-3px); }
+  .nom { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; color: var(--c-or); }
+  .accroche { font-family: 'Cormorant Garamond', serif; font-size: 22px; line-height: 1.25; color: var(--c-encre); flex: 1; }
+  .lire { color: var(--c-prune); font-size: 15px; letter-spacing: .05em; }
+</style>
