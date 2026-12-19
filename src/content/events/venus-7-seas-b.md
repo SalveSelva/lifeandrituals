@@ -12,7 +12,7 @@ seo_description: Un voyage initiatique d'une année entière, rythmé par des c�
 duration: 12 mois
 variant_of: venus-7-seas
 variant_name: B
-test_actif: false
+test_actif: true
 sections:
 - bloc_nom: B · En-tête
   hidden: false
