@@ -1742,7 +1742,7 @@ sections:
   - bloc_nom: Article/Blog
     hidden: false
     article: src/content/articles/venus-les-abeilles-sacrees.md
-    affichage: complet
+    affichage: debut
     couverture: true
     infos: true
     eyebrow: Projet
