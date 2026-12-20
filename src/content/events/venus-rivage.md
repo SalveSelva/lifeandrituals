@@ -41,8 +41,8 @@ sections:
         url: "#rivage"
         style: contour
     type: hero
-  - hidden: false
-    bloc_nom: Chiffres clés
+  - bloc_nom: Chiffres clés
+    hidden: false
     items:
       - value: "28"
         label: jours d’immersion
@@ -58,16 +58,36 @@ sections:
     anchor: rivage
     eyebrow: Venus Rivage
     title: Vénus pose l’ancre sur le Rivage des Origines
-    body: |-
-      Quelle extraordinaire aventure que celle de consacrer treize lunes de notre existence à l’exploration des mystères de notre incarnation, de nos facultés de conscience, des grandes cosmologies sacrées et des connaissances que les peuples de cette humanité ont préservées au fil des millénaires.
+    body: >-
+      Quelle extraordinaire aventure que celle de consacrer treize lunes de
+      notre existence à l’exploration des mystères de notre incarnation, de nos
+      facultés de conscience, des grandes cosmologies sacrées et des
+      connaissances que les peuples de cette humanité ont préservées au fil des
+      millénaires.
 
-      Et quelle volupté, après avoir traversé ensemble les Sept Mers, de nous retrouver sur les terres médicinales de Bahia pour donner chair à cette connaissance !
 
-      Vingt-huit jours au cœur de l’Amazonie Atlantique, durant lesquels nous poursuivrons notre initiation aux Arts, aux Mystères et aux Sciences du Féminin, au travers des médecines visionnaires, des ancestralités indigènes et afro-brésiliennes, des arts cérémoniels et de l’expérimentation directe des enseignements du Temple Vénusien.
+      Et quelle volupté, après avoir traversé ensemble les Sept Mers, de nous
+      retrouver sur les terres médicinales de Bahia pour donner chair à cette
+      connaissance !
 
-      Venus Rivage s’adresse aux grandes aventurières de la conscience, aux femmes habitées par une soif de connaissance que les années ne sauraient assouvir, à celles qui consacrent une partie de leur existence à l’étude des mystères du vivant, au développement de leurs facultés de perception et au raffinement de leurs arts spirituels, thérapeutiques et cérémoniels.
 
-      *Sept portails, quatre jours par élément, une tribu de dix femmes réunies autour d’une même passion : la Gnose et les arts de l’alchimie spirituelle.*
+      Vingt-huit jours au cœur de l’Amazonie Atlantique, durant lesquels nous
+      poursuivrons notre initiation aux Arts, aux Mystères et aux Sciences du
+      Féminin, au travers des médecines visionnaires, des ancestralités
+      indigènes et afro-brésiliennes, des arts cérémoniels et de
+      l’expérimentation directe des enseignements du Temple Vénusien.
+
+
+      Venus Rivage s’adresse aux grandes aventurières de la conscience, aux
+      femmes habitées par une soif de connaissance que les années ne sauraient
+      assouvir, à celles qui consacrent une partie de leur existence à l’étude
+      des mystères du vivant, au développement de leurs facultés de perception
+      et au raffinement de leurs arts spirituels, thérapeutiques et cérémoniels.
+
+
+      *Sept portails, quatre jours par élément, une tribu de dix femmes réunies
+      autour d’une même passion : la Gnose et les arts de l’alchimie
+      spirituelle.*
     image: /images/586ef822.webp
     image_position: droite
     lettrine: true
@@ -76,39 +96,66 @@ sections:
   - hidden: false
     eyebrow: Médecines
     title: Les grandes médecines de l’incarnation
-    intro: |-
-      Depuis des millénaires, les femmes et les hommes de connaissance de cette humanité explorent les mystères de la conscience au travers d’une extraordinaire diversité de médecines, de disciplines corporelles, de pratiques contemplatives et d’arts cérémoniels.
+    intro: >-
+      Depuis des millénaires, les femmes et les hommes de connaissance de cette
+      humanité explorent les mystères de la conscience au travers d’une
+      extraordinaire diversité de médecines, de disciplines corporelles, de
+      pratiques contemplatives et d’arts cérémoniels.
 
-      Que de connaissances les peuples ont acquises dans leur intimité avec le règne végétal ! Que de cosmologies, de chants, de prières, de symboles et de traditions sont nés de cette relation !
 
-      Une place majeure sera consacrée à l’étude de la DMT, aux états expansés de conscience et aux grandes médecines qui accompagnent depuis des générations la quête de connaissance des peuples des Amériques.
+      Que de connaissances les peuples ont acquises dans leur intimité avec le
+      règne végétal ! Que de cosmologies, de chants, de prières, de symboles et
+      de traditions sont nés de cette relation !
+
+
+      Une place majeure sera consacrée à l’étude de la DMT, aux états expansés
+      de conscience et aux grandes médecines qui accompagnent depuis des
+      générations la quête de connaissance des peuples des Amériques.
+    numbered: false
     items:
       - title: L’Ayahuasca
         keywords: La Madre · Médecine visionnaire amazonienne
-        text: |-
-          La Madre, grande médecine visionnaire des peuples amazoniens, nous invite à explorer les profondeurs de la psyché humaine, les architectures symboliques de la conscience, les mémoires de notre incarnation et les mystères de notre relation aux mondes visibles et invisibles.
+        text: >-
+          La Madre, grande médecine visionnaire des peuples amazoniens, nous
+          invite à explorer les profondeurs de la psyché humaine, les
+          architectures symboliques de la conscience, les mémoires de notre
+          incarnation et les mystères de notre relation aux mondes visibles et
+          invisibles.
 
-          Les cérémonies seront consacrées sur les terres médicinales de Salve Selva.
+
+          Les cérémonies seront consacrées sur les terres médicinales de Salve
+          Selva.
       - title: Le Bufo Alvarius
         keywords: 5-MeO-DMT · Non-dualité
         text: >-
-          Au travers de l’étude de la 5-MeO-DMT, nous aborderons quelques-unes des
-          plus fascinantes interrogations métaphysiques de notre humanité : la
-          nature de la conscience, les frontières de l’identité, les expériences
-          d’unité, la dissolution des repères ordinaires de perception et les
-          mystères de la non-dualité.
+          Au travers de l’étude de la 5-MeO-DMT, nous aborderons quelques-unes
+          des plus fascinantes interrogations métaphysiques de notre humanité :
+          la nature de la conscience, les frontières de l’identité, les
+          expériences d’unité, la dissolution des repères ordinaires de
+          perception et les mystères de la non-dualité.
       - title: Le Tabac
         keywords: Prière · Consécration · Verticalité
-        text: |-
-          Immense médecine des peuples des Amériques, le Tabac accompagne les arts de la prière, de la consécration, de la parole et de la verticalité spirituelle.
+        text: >-
+          Immense médecine des peuples des Amériques, le Tabac accompagne les
+          arts de la prière, de la consécration, de la parole et de la
+          verticalité spirituelle.
 
-          Il occupera une place fondamentale dans l’approfondissement de nos connaissances cérémonielles et dans notre étude des traditions médicinales indigènes.
+
+          Il occupera une place fondamentale dans l’approfondissement de nos
+          connaissances cérémonielles et dans notre étude des traditions
+          médicinales indigènes.
       - title: La Rose
         keywords: Amour · Beauté · Dévotion
-        text: |-
-          Depuis les grands cultes de Vénus jusqu’aux traditions mystiques et dévotionnelles des Madeleine, la Rose traverse les siècles, les continents et les cosmologies, portant avec elle une extraordinaire richesse symbolique.
+        text: >-
+          Depuis les grands cultes de Vénus jusqu’aux traditions mystiques et
+          dévotionnelles des Madeleine, la Rose traverse les siècles, les
+          continents et les cosmologies, portant avec elle une extraordinaire
+          richesse symbolique.
 
-          Médecine emblématique du Temple Vénusien, elle nous initie aux mystères de l’amour, de la beauté, de la dévotion, de la sensorialité et de l’intelligence du cœur.
+
+          Médecine emblématique du Temple Vénusien, elle nous initie aux
+          mystères de l’amour, de la beauté, de la dévotion, de la sensorialité
+          et de l’intelligence du cœur.
     outro: >-
       À ces grandes médecines viendront s’associer les arts de la diète, les
       bains de plantes, les onctions, les chants de médecine, les pratiques
@@ -134,16 +181,30 @@ sections:
   - hidden: false
     eyebrow: Ancestralités
     title: Bahia — Au carrefour des grandes ancestralités
-    body: |-
-      Il y a des terres dont l’histoire, la richesse culturelle et la ferveur spirituelle constituent à elles seules d’immenses territoires de connaissance.
+    body: >-
+      Il y a des terres dont l’histoire, la richesse culturelle et la ferveur
+      spirituelle constituent à elles seules d’immenses territoires de
+      connaissance.
+
 
       **La Bahia est de celles-ci.**
 
-      Terre des peuples originaires du Brésil, terre sur laquelle furent déportés des peuples africains qui, au travers des siècles et malgré les violences de l’histoire, sont parvenus à préserver, à transmettre et à réinventer une partie de leurs cosmologies, de leurs cultes et de leurs arts sacrés.
 
-      Quelle fascinante rencontre que celle de ces différentes mémoires au sein d’un même territoire !
+      Terre des peuples originaires du Brésil, terre sur laquelle furent
+      déportés des peuples africains qui, au travers des siècles et malgré les
+      violences de l’histoire, sont parvenus à préserver, à transmettre et à
+      réinventer une partie de leurs cosmologies, de leurs cultes et de leurs
+      arts sacrés.
 
-      Les Orixás, les Encantados, les chants, les tambours, les arts divinatoires, les médecines de la forêt et les multiples expressions de la dévotion populaire continuent aujourd’hui d’imprégner la vie spirituelle et culturelle de Bahia.
+
+      Quelle fascinante rencontre que celle de ces différentes mémoires au sein
+      d’un même territoire !
+
+
+      Les Orixás, les Encantados, les chants, les tambours, les arts
+      divinatoires, les médecines de la forêt et les multiples expressions de la
+      dévotion populaire continuent aujourd’hui d’imprégner la vie spirituelle
+      et culturelle de Bahia.
     image: /images/WhatsApp Image 2026-12-06 at 14.59.33.jpeg
     image_position: gauche
     lettrine: false
@@ -156,6 +217,7 @@ sections:
       Au cours de Venus Rivage, nous aurons le privilège de recevoir les
       enseignements de plusieurs femmes et hommes qui consacrent leur existence
       à la préservation et à la transmission de ces héritages.
+    numbered: false
     items:
       - title: Nadia & Ramon
         keywords: Peuple Tupinambá
@@ -178,29 +240,52 @@ sections:
           différentes dimensions de l’existence humaine.
       - title: Mestra Denise
         keywords: Maracatu
-        text: |-
+        text: >-
           Les tambours portent en eux la mémoire des peuples.
 
-          Avec Mestra Denise, nous irons à la rencontre du Maracatu, de ses ancestralités africaines, de la puissance vibratoire de ses rythmes et de cette extraordinaire intelligence collective qui se manifeste lorsque les corps, les voix et les percussions s’unissent.
-    outro: |-
-      Bien d’autres thérapeutes, artistes, femmes et hommes de médecine viendront enrichir cette aventure lumineuse.
 
-      Recevoir ces transmissions constitue une merveilleuse occasion d’élargir nos horizons spirituels, de découvrir d’autres architectures de pensée, d’autres relations au sacré et de contempler les correspondances qui existent entre des ancestralités parfois séparées par des océans et des millénaires.
+          Avec Mestra Denise, nous irons à la rencontre du Maracatu, de ses
+          ancestralités africaines, de la puissance vibratoire de ses rythmes et
+          de cette extraordinaire intelligence collective qui se manifeste
+          lorsque les corps, les voix et les percussions s’unissent.
+    outro: >-
+      Bien d’autres thérapeutes, artistes, femmes et hommes de médecine
+      viendront enrichir cette aventure lumineuse.
+
+
+      Recevoir ces transmissions constitue une merveilleuse occasion d’élargir
+      nos horizons spirituels, de découvrir d’autres architectures de pensée,
+      d’autres relations au sacré et de contempler les correspondances qui
+      existent entre des ancestralités parfois séparées par des océans et des
+      millénaires.
     background: sable
     type: items
   - hidden: false
     eyebrow: Les terres vénusiennes · Cosmos Wave
     title: Piracanga, notre demeure sur la Costa do Cacau
-    body: |-
-      C’est sur la Costa do Cacau, au cœur de l’éco-village de Piracanga, que nous établirons notre demeure durant ces vingt-huit jours.
+    body: >-
+      C’est sur la Costa do Cacau, au cœur de l’éco-village de Piracanga, que
+      nous établirons notre demeure durant ces vingt-huit jours.
 
-      Un village sans alcool, habité par des femmes et des hommes venus de différentes régions du monde pour expérimenter d’autres manières de vivre, de créer, d’éduquer, de préserver les ressources naturelles et de cultiver leur relation à la conscience.
 
-      Les sentiers de sable serpentent entre les cocotiers, les colibris viennent nous rendre visite, la rivière rejoint l’océan et des kilomètres de plages sauvages s’offrent à nos promenades.
+      Un village sans alcool, habité par des femmes et des hommes venus de
+      différentes régions du monde pour expérimenter d’autres manières de vivre,
+      de créer, d’éduquer, de préserver les ressources naturelles et de cultiver
+      leur relation à la conscience.
 
-      Les journées y sont bercées par la musique des vagues, les chants des oiseaux, les mantras, les percussions et les nombreuses expressions artistiques et spirituelles de cette communauté.
 
-      L’hôtel Cosmos Wave accueillera les dix Vénusiennes en chambre individuelle ou double, selon les disponibilités.
+      Les sentiers de sable serpentent entre les cocotiers, les colibris
+      viennent nous rendre visite, la rivière rejoint l’océan et des kilomètres
+      de plages sauvages s’offrent à nos promenades.
+
+
+      Les journées y sont bercées par la musique des vagues, les chants des
+      oiseaux, les mantras, les percussions et les nombreuses expressions
+      artistiques et spirituelles de cette communauté.
+
+
+      L’hôtel Cosmos Wave accueillera les dix Vénusiennes en chambre
+      individuelle ou double, selon les disponibilités.
     image: /images/1460adf5.webp
     image_position: droite
     lettrine: false
@@ -209,29 +294,49 @@ sections:
   - hidden: false
     eyebrow: Les terres vénusiennes · Salve Selva
     title: Dix hectares d’Amazonie Atlantique
-    body: |-
-      Dix hectares de Mata Atlântica consacrés à la préservation du vivant, à la régénération de la forêt et aux arts de la médecine.
+    body: >-
+      Dix hectares de Mata Atlântica consacrés à la préservation du vivant, à la
+      régénération de la forêt et aux arts de la médecine.
 
-      Une terre médicinale abritant un lac, une rivière, des cascades et une extraordinaire diversité d’espèces végétales et animales.
 
-      C’est au cœur de cette immensité végétale que seront consacrées les cérémonies de l’Ayahuasca.
+      Une terre médicinale abritant un lac, une rivière, des cascades et une
+      extraordinaire diversité d’espèces végétales et animales.
 
-      *La forêt possède ses propres mystères, ses architectures, ses alliances, ses phénomènes de symbiose et ses innombrables opérations alchimiques. Elle porte en elle des connaissances dont notre humanité commence à peine à mesurer la complexité.*
+
+      C’est au cœur de cette immensité végétale que seront consacrées les
+      cérémonies de l’Ayahuasca.
+
+
+      *La forêt possède ses propres mystères, ses architectures, ses alliances,
+      ses phénomènes de symbiose et ses innombrables opérations alchimiques.
+      Elle porte en elle des connaissances dont notre humanité commence à peine
+      à mesurer la complexité.*
     image: /images/Venus Jungle.jpeg
     image_position: gauche
     lettrine: false
     background: blanc
     type: text
   - hidden: false
-    anchor: programme
-    eyebrow: 28 jours · 7 portails · 7 éléments
     title: Les Sept Mers — L’architecture initiatique
-    intro: |-
-      Chaque élément fera l’objet de quatre journées d’immersion durant lesquelles nous approfondirons une partie des connaissances traversées au cours des treize lunes.
+    intro: >-
+      Chaque élément fera l’objet de quatre journées d’immersion durant
+      lesquelles nous approfondirons une partie des connaissances traversées au
+      cours des treize lunes.
 
-      Les enseignements seront ponctués de cérémonies, de pratiques corporelles et énergétiques, de rencontres, de chants, de danses, de silences et de temps d’intégration.
 
-      *Ce programme est donné à titre indicatif. La répartition des enseignements, des cérémonies, des rencontres et des différentes activités pourra évoluer au fil de l’immersion, selon les dynamiques du groupe, les disponibilités des intervenants, les conditions météorologiques et les opportunités que nous offrira cette terre. Les cérémonies avec médecines visionnaires demeurent facultatives. Leur déroulement tiendra compte des contre-indications individuelles, des conditions de sécurité et des temps nécessaires à la préparation, à la récupération et à l’intégration.*
+      Les enseignements seront ponctués de cérémonies, de pratiques corporelles
+      et énergétiques, de rencontres, de chants, de danses, de silences et de
+      temps d’intégration.
+
+
+      *Ce programme est donné à titre indicatif. La répartition des
+      enseignements, des cérémonies, des rencontres et des différentes activités
+      pourra évoluer au fil de l’immersion, selon les dynamiques du groupe, les
+      disponibilités des intervenants, les conditions météorologiques et les
+      opportunités que nous offrira cette terre. Les cérémonies avec médecines
+      visionnaires demeurent facultatives. Leur déroulement tiendra compte des
+      contre-indications individuelles, des conditions de sécurité et des temps
+      nécessaires à la préparation, à la récupération et à l’intégration.*
     titres_fond: true
     groups:
       - icon: /images/icones/icone-terre-gold.svg
@@ -250,8 +355,8 @@ sections:
             Mardi 8 février · Rencontre et transmissions avec Nadia et Ramon, du
             peuple Tupinambá. Ancestralités, cosmologies indigènes et médecines.
           - >-
-            Mercredi 9 février · Lignées, mémoires ancestrales, arts de la prière
-            et de la consécration. Cérémonie du Tabac.
+            Mercredi 9 février · Lignées, mémoires ancestrales, arts de la
+            prière et de la consécration. Cérémonie du Tabac.
       - icon: /images/icones/icone-eau-gold.svg
         title: Deuxième Mer — L’Eau
         items:
@@ -262,9 +367,11 @@ sections:
             rivière.
           - >-
             Vendredi 11 février · Yoga, mystères du ventre, intelligence des
-            fluides, cycles féminins, sexualité et puissance créatrice. Pratiques
-            psychocorporelles et sensorielles.
-          - Samedi 12 février · Cérémonie du Bufo Alvarius. Bains de plantes, silence et intégration.
+            fluides, cycles féminins, sexualité et puissance créatrice.
+            Pratiques psychocorporelles et sensorielles.
+          - >-
+            Samedi 12 février · Cérémonie du Bufo Alvarius. Bains de plantes,
+            silence et intégration.
           - >-
             Dimanche 13 février · Journée de silence et d’intégration.
             Bio-résonance, rivière, océan et danses circulaires en soirée.
@@ -308,8 +415,8 @@ sections:
             Mardi 22 février · Yoga, cosmologies du son, Verbe créateur et
             enseignements du cinquième centre énergétique.
           - >-
-            Mercredi 23 février · Arts de la voix, chants de médecine, mantras et
-            traditions de transmission orale. Kirtan en soirée.
+            Mercredi 23 février · Arts de la voix, chants de médecine, mantras
+            et traditions de transmission orale. Kirtan en soirée.
           - >-
             Jeudi 24 février · Transmission avec Mestra Denise. Maracatu,
             ancestralités africaines, tambours, chants et danses.
@@ -329,18 +436,18 @@ sections:
             arts divinatoires afro-brésiliens.
           - >-
             Mardi 29 février · Carnaval. Immersion dans les célébrations, les
-            musiques, les danses et les traditions populaires de Bahia, selon les
-            festivités locales.
+            musiques, les danses et les traditions populaires de Bahia, selon
+            les festivités locales.
       - icon: /images/icones/icone-venus-gold.svg
         title: Septième Mer — La Pure Fréquence
         items:
           - Gnose · Union · Consécration · Alchimie spirituelle
           - >-
-            Mercredi 1er mars · Yoga, cosmologies de l’Union, mystères du mariage
-            sacré et enseignements du septième centre énergétique.
+            Mercredi 1er mars · Yoga, cosmologies de l’Union, mystères du
+            mariage sacré et enseignements du septième centre énergétique.
           - >-
-            Jeudi 2 mars · Gnose, sciences de la conscience et arts de l’alchimie
-            spirituelle. Pratiques contemplatives et énergétiques.
+            Jeudi 2 mars · Gnose, sciences de la conscience et arts de
+            l’alchimie spirituelle. Pratiques contemplatives et énergétiques.
           - >-
             Vendredi 3 mars · Intégration des enseignements des Sept Mers, arts
             de la transmission et de l’accompagnement. Grande célébration
@@ -353,18 +460,40 @@ sections:
   - hidden: false
     eyebrow: Et bien entendu, à la joie !
     title: L’art de jouir de l’existence
-    body: |-
-      Car il serait tout de même dommage d’étudier les mystères de Vénus et d’en oublier l’art de jouir de l’existence…
+    body: >-
+      Car il serait tout de même dommage d’étudier les mystères de Vénus et d’en
+      oublier l’art de jouir de l’existence…
 
-      S’offrir vingt-huit jours pour vivre pieds nus, pratiquer le yoga aux premières lueurs du jour, étudier ce qui nous passionne, chanter jusqu’à la nuit, danser sous les étoiles, se baigner dans les eaux de la rivière, s’émerveiller devant la beauté du monde et partager tout cela avec des femmes animées par une même ferveur.
 
-      Les arts vénusiens nous invitent aussi à cultiver notre disponibilité à la beauté, à raffiner nos sens, à éveiller notre intelligence esthétique et à retrouver cette faculté extraordinaire que nous possédons de nous laisser féconder par la vie.
+      S’offrir vingt-huit jours pour vivre pieds nus, pratiquer le yoga aux
+      premières lueurs du jour, étudier ce qui nous passionne, chanter jusqu’à
+      la nuit, danser sous les étoiles, se baigner dans les eaux de la rivière,
+      s’émerveiller devant la beauté du monde et partager tout cela avec des
+      femmes animées par une même ferveur.
 
-      Au gré des rencontres et des festivités de Piracanga, des rodas de samba, des concerts, des saunas, des bains de boue, un temazcal, des activités sportives et des excursions pourront venir ponctuer notre aventure.
 
-      Notre séjour coïncidera également avec l’un des grands moments de célébration collective du Brésil : le Carnaval. Quelle merveilleuse occasion de découvrir la puissance créatrice de ce peuple, la richesse de ses expressions musicales, l’exubérance de ses couleurs et cette générosité avec laquelle il sait célébrer la vie !
+      Les arts vénusiens nous invitent aussi à cultiver notre disponibilité à la
+      beauté, à raffiner nos sens, à éveiller notre intelligence esthétique et à
+      retrouver cette faculté extraordinaire que nous possédons de nous laisser
+      féconder par la vie.
 
-      *Puissions-nous cultiver, jusqu’à notre dernier souffle, cette curiosité dévorante, cette ferveur dans l’étude, cette sensualité dans notre relation au monde et cette joie immense d’avoir encore tant de mystères à explorer.*
+
+      Au gré des rencontres et des festivités de Piracanga, des rodas de samba,
+      des concerts, des saunas, des bains de boue, un temazcal, des activités
+      sportives et des excursions pourront venir ponctuer notre aventure.
+
+
+      Notre séjour coïncidera également avec l’un des grands moments de
+      célébration collective du Brésil : le Carnaval. Quelle merveilleuse
+      occasion de découvrir la puissance créatrice de ce peuple, la richesse de
+      ses expressions musicales, l’exubérance de ses couleurs et cette
+      générosité avec laquelle il sait célébrer la vie !
+
+
+      *Puissions-nous cultiver, jusqu’à notre dernier souffle, cette curiosité
+      dévorante, cette ferveur dans l’étude, cette sensualité dans notre
+      relation au monde et cette joie immense d’avoir encore tant de mystères à
+      explorer.*
     image: /images/e1a4474c.webp
     image_position: droite
     lettrine: false
@@ -373,32 +502,41 @@ sections:
   - hidden: false
     eyebrow: Thérapeutes, femmes de médecine, artistes, enseignantes
     title: L’expansion de vos arts
-    body: |-
-      Aux thérapeutes, aux femmes de médecine, aux enseignantes, aux artistes, aux praticiennes des arts énergétiques et corporels, aux gardiennes de cercles et aux femmes engagées dans une vocation spirituelle…
+    body: >-
+      Aux thérapeutes, aux femmes de médecine, aux enseignantes, aux artistes,
+      aux praticiennes des arts énergétiques et corporels, aux gardiennes de
+      cercles et aux femmes engagées dans une vocation spirituelle…
 
-      Venus Rivage offre vingt-huit jours pour élargir vos territoires de connaissance, découvrir de nouvelles cosmologies, affiner vos facultés de perception, approfondir vos arts cérémoniels et nourrir vos propres transmissions de la richesse des ancestralités rencontrées.
 
-      *Puissent les connaissances acquises au cours de cette immersion féconder vos vocations, vos créations, vos recherches et les œuvres auxquelles vous consacrez votre existence.*
+      Venus Rivage offre vingt-huit jours pour élargir vos territoires de
+      connaissance, découvrir de nouvelles cosmologies, affiner vos facultés de
+      perception, approfondir vos arts cérémoniels et nourrir vos propres
+      transmissions de la richesse des ancestralités rencontrées.
+
+
+      *Puissent les connaissances acquises au cours de cette immersion féconder
+      vos vocations, vos créations, vos recherches et les œuvres auxquelles vous
+      consacrez votre existence.*
     lettrine: false
     align: centre
     background: prune
     type: text
-  - hidden: false
-    bloc_nom: Article AYNI
+  - bloc_nom: Article AYNI
+    hidden: false
     anchor: ayni
     article: src/content/articles/ayni-l-art-de-la-reciprocite.md
-    affichage: complet
+    affichage: debut
     couverture: true
     infos: false
     eyebrow: Notre engagement
     lien: false
     background: clair
     type: article
-  - hidden: false
-    bloc_nom: Article Souveraineté spirituelle
+  - bloc_nom: Article Souveraineté spirituelle
+    hidden: false
     anchor: souverainete
     article: src/content/articles/la-souverainete-spirituelle.md
-    affichage: complet
+    affichage: debut
     couverture: true
     infos: false
     eyebrow: Notre éthique de la transmission
@@ -408,24 +546,66 @@ sections:
   - hidden: false
     eyebrow: Fondatrice du Temple Vénusien
     title: Jana Yana
-    body: |-
-      Voilà quinze ans que je traverse les océans, reçois les enseignements de différents maîtres et découvre d’extraordinaires correspondances entre des ancestralités séparées par des espaces-temps abyssaux.
+    body: >-
+      Voilà quinze ans que je traverse les océans, reçois les enseignements de
+      différents maîtres et découvre d’extraordinaires correspondances entre des
+      ancestralités séparées par des espaces-temps abyssaux.
 
-      Mes recherches et mes initiations m’ont conduite auprès des végétalistes du Pérou et du Brésil, des traditions médicinales incas, des peuples originaires des Amériques, des traditions cérémonielles mexicaines et des grandes ancestralités afro-brésiliennes.
 
-      À ces connaissances sont venues s’associer mes études des grandes voies mystiques de l’Orient et de l’Occident : le soufisme, le taoïsme, le bouddhisme, les différentes voies du yoga, la mystique chrétienne, les traditions gnostiques, la voie de la Rose et des Madeleine, les textes sacrés, l’astrologie et les arts de l’alchimie spirituelle.
+      Mes recherches et mes initiations m’ont conduite auprès des végétalistes
+      du Pérou et du Brésil, des traditions médicinales incas, des peuples
+      originaires des Amériques, des traditions cérémonielles mexicaines et des
+      grandes ancestralités afro-brésiliennes.
 
-      Les mystères de la conscience, les médecines visionnaires, les facultés de perception de l’être humain et les relations que nous entretenons avec les différentes dimensions du vivant constituent le cœur de mes recherches.
 
-      Depuis 2015, j’ai consacré une grande partie de mon existence à la transmission de ces connaissances au travers de formations aux Arts Chamaniques des Tribus Unies, de cycles initiatiques consacrés aux mystères du féminin, de retraites médicinales, de diètes, de quêtes de vision, de voyages initiatiques et d’accompagnements individuels. **Plus de 150 retraites et immersions initiatiques** ont ainsi vu le jour, auxquelles s’ajoutent de nombreuses cérémonies, sessions privées de soins, consultations et accompagnements spirituels.
+      À ces connaissances sont venues s’associer mes études des grandes voies
+      mystiques de l’Orient et de l’Occident : le soufisme, le taoïsme, le
+      bouddhisme, les différentes voies du yoga, la mystique chrétienne, les
+      traditions gnostiques, la voie de la Rose et des Madeleine, les textes
+      sacrés, l’astrologie et les arts de l’alchimie spirituelle.
 
-      Le Temple Vénusien est né de ma passion dévorante pour les mystères du féminin divin. Il constitue l’un des nombreux axes de mon œuvre de transmission. J’y ai développé un corpus d’enseignements spécifiquement consacré aux Arts, aux Mystères et aux Sciences du Féminin, puisant dans une partie des connaissances que mes maîtres, mes initiations et mes propres recherches m’ont permis d’incorporer au fil des années.
 
-      Fondatrice de Life & Rituals et co-fondatrice, avec Laurent, de Cosmos Wave et de Salve Selva, je poursuis aujourd’hui cette œuvre entre l’Europe et le Brésil, où nous consacrons nos terres et nos espaces cérémoniels à la transmission des médecines, aux sciences de la conscience, aux arts du rituel et à la régénération du vivant.
+      Les mystères de la conscience, les médecines visionnaires, les facultés de
+      perception de l’être humain et les relations que nous entretenons avec les
+      différentes dimensions du vivant constituent le cœur de mes recherches.
 
-      Venus Rivage réunit plusieurs des grandes passions auxquelles je consacre mon existence : l’étude des mystères de notre incarnation, la rencontre des peuples et de leurs cosmologies, la transmission des arts médicinaux et cérémoniels, ainsi que l’exploration des facultés de conscience et de création dont nous sommes dépositaires.
 
-      *Libre dans ma recherche, dévouée à mes maîtres et à mes lignées, gardienne de ce qui m’a été confié et éternellement élève devant le Grand Mystère.*
+      Depuis 2015, j’ai consacré une grande partie de mon existence à la
+      transmission de ces connaissances au travers de formations aux Arts
+      Chamaniques des Tribus Unies, de cycles initiatiques consacrés aux
+      mystères du féminin, de retraites médicinales, de diètes, de quêtes de
+      vision, de voyages initiatiques et d’accompagnements individuels. **Plus
+      de 150 retraites et immersions initiatiques** ont ainsi vu le jour,
+      auxquelles s’ajoutent de nombreuses cérémonies, sessions privées de soins,
+      consultations et accompagnements spirituels.
+
+
+      Le Temple Vénusien est né de ma passion dévorante pour les mystères du
+      féminin divin. Il constitue l’un des nombreux axes de mon œuvre de
+      transmission. J’y ai développé un corpus d’enseignements spécifiquement
+      consacré aux Arts, aux Mystères et aux Sciences du Féminin, puisant dans
+      une partie des connaissances que mes maîtres, mes initiations et mes
+      propres recherches m’ont permis d’incorporer au fil des années.
+
+
+      Fondatrice de Life & Rituals et co-fondatrice, avec Laurent, de Cosmos
+      Wave et de Salve Selva, je poursuis aujourd’hui cette œuvre entre l’Europe
+      et le Brésil, où nous consacrons nos terres et nos espaces cérémoniels à
+      la transmission des médecines, aux sciences de la conscience, aux arts du
+      rituel et à la régénération du vivant.
+
+
+      Venus Rivage réunit plusieurs des grandes passions auxquelles je consacre
+      mon existence : l’étude des mystères de notre incarnation, la rencontre
+      des peuples et de leurs cosmologies, la transmission des arts médicinaux
+      et cérémoniels, ainsi que l’exploration des facultés de conscience et de
+      création dont nous sommes dépositaires.
+
+
+      *Libre dans ma recherche, dévouée à mes maîtres et à mes lignées,
+      gardienne de ce qui m’a été confié et éternellement élève devant le Grand
+      Mystère.*
+
 
       Jana Yana · Living Gnosis & Spiritual Alchemy
     image: /images/jana-tambour.webp
@@ -436,16 +616,29 @@ sections:
   - hidden: false
     eyebrow: Une sororité de dix femmes
     title: Dix Vénusiennes sur le Rivage des Origines
-    body: |-
-      Dix femmes, dix histoires, dix univers de connaissance, dix manières singulières d’incarner les enseignements de Vénus.
+    body: >-
+      Dix femmes, dix histoires, dix univers de connaissance, dix manières
+      singulières d’incarner les enseignements de Vénus.
 
-      Quelle richesse que de réunir durant un mois des femmes qui auront consacré treize lunes à l’exploration des mêmes mystères, chacune les ayant alchimisés au travers de sa propre existence, de ses expériences, de ses arts et de sa vocation.
 
-      De ces rencontres peuvent naître des amitiés, des alliances, des collaborations, des créations et des œuvres dont nous ne soupçonnons pas encore l’existence.
+      Quelle richesse que de réunir durant un mois des femmes qui auront
+      consacré treize lunes à l’exploration des mêmes mystères, chacune les
+      ayant alchimisés au travers de sa propre existence, de ses expériences, de
+      ses arts et de sa vocation.
+
+
+      De ces rencontres peuvent naître des amitiés, des alliances, des
+      collaborations, des créations et des œuvres dont nous ne soupçonnons pas
+      encore l’existence.
+
 
       **Venus Rivage accueillera dix femmes exclusivement.**
 
-      L’admission se fera au travers d’une rencontre préalable, afin d’établir ensemble les conditions nécessaires à cette immersion et de nous assurer de la disponibilité de chacune à s’engager pleinement dans cette aventure initiatique.
+
+      L’admission se fera au travers d’une rencontre préalable, afin d’établir
+      ensemble les conditions nécessaires à cette immersion et de nous assurer
+      de la disponibilité de chacune à s’engager pleinement dans cette aventure
+      initiatique.
     image: /images/6b76b57f.webp
     image_position: droite
     lettrine: false
@@ -457,11 +650,15 @@ sections:
     title: Informations pratiques
     items:
       - "Dates : du dimanche 6 février au samedi 4 mars 2028."
-      - "Durée : 28 jours de formation initiatique et professionnelle en présentiel."
+      - >-
+        Durée : 28 jours de formation initiatique et professionnelle en
+        présentiel.
       - "Lieux : Cosmos Wave & Salve Selva · Bahia · Brésil."
       - "Architecture : sept portails de quatre jours."
       - "Groupe : 10 femmes exclusivement."
-      - "Hébergement : à l’hôtel Cosmos Wave, en chambre individuelle ou double, selon les disponibilités."
+      - >-
+        Hébergement : à l’hôtel Cosmos Wave, en chambre individuelle ou double,
+        selon les disponibilités.
       - "Admission : sur demande, après une rencontre préalable."
     outro: >-
       Venus Rivage constitue un prolongement entièrement optionnel de Venus
@@ -477,22 +674,30 @@ sections:
     intro: L'offre arrive bientôt ...
     background: blanc
     type: pricing
-  - hidden: false
-    bloc_nom: Bénédiction de Jana
-    body: |-
+  - bloc_nom: Bénédiction de Jana
+    hidden: false
+    body: >-
       *Que la connaissance féconde notre conscience.*
+
 
       *Que nos initiations nourrissent nos œuvres.*
 
+
       *Que nos œuvres participent à la beauté de ce monde.*
 
-      *Et que jamais ne s’éteigne en nous cette dévorante passion pour le Grand Mystère.*
+
+      *Et que jamais ne s’éteigne en nous cette dévorante passion pour le Grand
+      Mystère.*
+
 
       Avec amour, joie et dévotion,
 
+
       **Jana Yana**
 
+
       🌹 ☾ ⚔️ ☽ 🌹
+
 
       Living Gnosis & Spiritual Alchemy
     lettrine: false
@@ -503,14 +708,30 @@ sections:
     anchor: candidature
     eyebrow: Candidature
     title: Soumettre ma candidature
-    body: |-
-      Venus Rivage accueillera dix femmes exclusivement, réunies durant vingt-huit jours autour d’une même passion pour la connaissance, les médecines et les arts de l’alchimie spirituelle.
+    body: >-
+      Venus Rivage accueillera dix femmes exclusivement, réunies durant
+      vingt-huit jours autour d’une même passion pour la connaissance, les
+      médecines et les arts de l’alchimie spirituelle.
 
-      Chaque candidature fera l’objet d’une rencontre privée avec Jana Yana, au cours de laquelle nous prendrons le temps d’échanger autour de votre parcours initiatique, de vos aspirations personnelles et professionnelles, de votre relation aux médecines et de ce qui vous appelle aujourd’hui sur le Rivage des Origines.
 
-      Compte tenu de la durée de cette immersion, de la nature des pratiques proposées et des médecines qui y seront consacrées, un questionnaire de santé confidentiel vous sera également adressé afin d’évaluer votre aptitude physique et psychique à participer à cette aventure initiatique, d’identifier les éventuelles contre-indications et de déterminer, si nécessaire, les conditions particulières de votre accompagnement. Un avis médical pourra être requis avant la confirmation de votre participation.
+      Chaque candidature fera l’objet d’une rencontre privée avec Jana Yana, au
+      cours de laquelle nous prendrons le temps d’échanger autour de votre
+      parcours initiatique, de vos aspirations personnelles et professionnelles,
+      de votre relation aux médecines et de ce qui vous appelle aujourd’hui sur
+      le Rivage des Origines.
 
-      *Au plaisir de découvrir votre univers, vos arts, vos aspirations et les mystères qui vous animent.*
+
+      Compte tenu de la durée de cette immersion, de la nature des pratiques
+      proposées et des médecines qui y seront consacrées, un questionnaire de
+      santé confidentiel vous sera également adressé afin d’évaluer votre
+      aptitude physique et psychique à participer à cette aventure initiatique,
+      d’identifier les éventuelles contre-indications et de déterminer, si
+      nécessaire, les conditions particulières de votre accompagnement. Un avis
+      médical pourra être requis avant la confirmation de votre participation.
+
+
+      *Au plaisir de découvrir votre univers, vos arts, vos aspirations et les
+      mystères qui vous animent.*
     lettrine: false
     align: centre
     button_label: Soumettre ma candidature
@@ -518,7 +739,6 @@ sections:
     background: sable
     type: text
   - hidden: false
-    anchor: faq
     title: Questions fréquentes
     items:
       - question: Puis-je participer à Venus Rivage sans avoir suivi Venus Odyssée ?
@@ -526,15 +746,28 @@ sections:
           Venus Rivage a été conçue dans le prolongement des enseignements
           dispensés durant les treize lunes de Venus Odyssée. Les demandes de
           participation de femmes ayant suivi d’autres parcours initiatiques ou
-          formations spirituelles pourront être étudiées individuellement lors de
-          l’entretien de candidature.
-      - question: Dois-je exercer une profession thérapeutique ou spirituelle pour participer ?
-        answer: |-
-          Venus Rivage s’adresse autant aux femmes désireuses d’approfondir leurs connaissances, de poursuivre leur propre cheminement initiatique et d’œuvrer à leurs guérisons personnelles qu’à celles qui souhaitent enrichir leurs arts, leurs pratiques professionnelles et leurs transmissions.
+          formations spirituelles pourront être étudiées individuellement lors
+          de l’entretien de candidature.
+      - question: >-
+          Dois-je exercer une profession thérapeutique ou spirituelle pour
+          participer ?
+        answer: >-
+          Venus Rivage s’adresse autant aux femmes désireuses d’approfondir
+          leurs connaissances, de poursuivre leur propre cheminement initiatique
+          et d’œuvrer à leurs guérisons personnelles qu’à celles qui souhaitent
+          enrichir leurs arts, leurs pratiques professionnelles et leurs
+          transmissions.
 
-          Les mystères que nous explorerons durant cette immersion concernent les différentes dimensions de notre incarnation : notre histoire personnelle, nos mémoires, notre relation au corps, à l’amour, à la sexualité, à la création, à la conscience et au sacré.
 
-          Chacune pourra consacrer les connaissances acquises au cours de cette aventure à sa propre alchimie intérieure, à l’épanouissement de son existence et, selon sa vocation, à l’accompagnement d’autrui.
+          Les mystères que nous explorerons durant cette immersion concernent
+          les différentes dimensions de notre incarnation : notre histoire
+          personnelle, nos mémoires, notre relation au corps, à l’amour, à la
+          sexualité, à la création, à la conscience et au sacré.
+
+
+          Chacune pourra consacrer les connaissances acquises au cours de cette
+          aventure à sa propre alchimie intérieure, à l’épanouissement de son
+          existence et, selon sa vocation, à l’accompagnement d’autrui.
       - question: Dois-je avoir une expérience préalable des médecines visionnaires ?
         answer: >-
           Votre expérience des médecines, votre parcours initiatique et votre
@@ -542,53 +775,119 @@ sections:
           Une attention particulière sera accordée à la préparation et à
           l’accompagnement des femmes qui rencontreront certaines de ces
           médecines pour la première fois.
-      - question: Suis-je obligée de participer aux cérémonies avec médecines visionnaires ?
-        answer: |-
-          Dans l’idéal, nous souhaitons que les femmes qui rejoignent Venus Rivage soient disposées à rencontrer les médecines proposées, dans la mesure où leur état de santé le permet. L’étude de la DMT, des états expansés de conscience, des mystères du divin et de notre relation aux mondes visibles et invisibles constitue l’un des axes majeurs autour desquels s’articulent les enseignements de cette immersion.
+      - question: >-
+          Suis-je obligée de participer aux cérémonies avec médecines
+          visionnaires ?
+        answer: >-
+          Dans l’idéal, nous souhaitons que les femmes qui rejoignent Venus
+          Rivage soient disposées à rencontrer les médecines proposées, dans la
+          mesure où leur état de santé le permet. L’étude de la DMT, des états
+          expansés de conscience, des mystères du divin et de notre relation aux
+          mondes visibles et invisibles constitue l’un des axes majeurs autour
+          desquels s’articulent les enseignements de cette immersion.
 
-          Il est tout à fait naturel que des appréhensions, des questionnements ou des résistances se manifestent à l’approche d’une cérémonie. Nous prendrons le temps de les accueillir et d’en discuter ensemble.
 
-          Chaque femme demeure néanmoins souveraine dans sa décision de recevoir ou non une médecine, y compris au dernier moment. Aucune consécration ne sera imposée et toute participation sera soumise à une évaluation préalable des éventuelles contre-indications.
-      - question: Cette formation me permettra-t-elle de consacrer moi-même les médecines auprès d’autres personnes ?
-        answer: |-
-          Venus Rivage offre un approfondissement des connaissances médicinales, spirituelles et cérémonielles.
+          Il est tout à fait naturel que des appréhensions, des questionnements
+          ou des résistances se manifestent à l’approche d’une cérémonie. Nous
+          prendrons le temps de les accueillir et d’en discuter ensemble.
 
-          Dans les voies végétalistes amazoniennes auxquelles j’ai été initiée, l’apprentissage des médecines s’inscrit dans un parcours de longue haleine, jalonné de nombreuses diètes, d’initiations, de retraites et d’années d’étude auprès des maîtres.
 
-          Une dizaine d’années consacrées à ces apprentissages et aux diètes médicinales constitue, dans ma propre conception de cette voie, un temps de maturation nécessaire avant même d’envisager de servir certaines médecines auprès d’autrui.
+          Chaque femme demeure néanmoins souveraine dans sa décision de recevoir
+          ou non une médecine, y compris au dernier moment. Aucune consécration
+          ne sera imposée et toute participation sera soumise à une évaluation
+          préalable des éventuelles contre-indications.
+      - question: >-
+          Cette formation me permettra-t-elle de consacrer moi-même les
+          médecines auprès d’autres personnes ?
+        answer: >-
+          Venus Rivage offre un approfondissement des connaissances médicinales,
+          spirituelles et cérémonielles.
 
-          À cela viennent s’ajouter les autorisations, les responsabilités et les protocoles propres aux différentes lignées.
 
-          Les connaissances acquises durant Venus Rivage ne constituent donc en aucun cas une autorisation de consacrer ces médecines ou d’en transmettre les initiations.
+          Dans les voies végétalistes amazoniennes auxquelles j’ai été initiée,
+          l’apprentissage des médecines s’inscrit dans un parcours de longue
+          haleine, jalonné de nombreuses diètes, d’initiations, de retraites et
+          d’années d’étude auprès des maîtres.
+
+
+          Une dizaine d’années consacrées à ces apprentissages et aux diètes
+          médicinales constitue, dans ma propre conception de cette voie, un
+          temps de maturation nécessaire avant même d’envisager de servir
+          certaines médecines auprès d’autrui.
+
+
+          À cela viennent s’ajouter les autorisations, les responsabilités et
+          les protocoles propres aux différentes lignées.
+
+
+          Les connaissances acquises durant Venus Rivage ne constituent donc en
+          aucun cas une autorisation de consacrer ces médecines ou d’en
+          transmettre les initiations.
       - question: Puis-je participer si je suis enceinte ou si j’allaite ?
-        answer: |-
-          Chaque situation sera étudiée individuellement avec Jana, en tenant compte de votre état de santé, du stade de votre grossesse ou de votre allaitement, de vos besoins et de la nature des pratiques proposées.
+        answer: >-
+          Chaque situation sera étudiée individuellement avec Jana, en tenant
+          compte de votre état de santé, du stade de votre grossesse ou de votre
+          allaitement, de vos besoins et de la nature des pratiques proposées.
 
-          Un avis médical sera nécessaire afin d’évaluer les conditions dans lesquelles vous pourriez participer à cette immersion et les éventuels aménagements de votre programme. La sécurité de la mère et de l’enfant fera l’objet d’une attention particulière, notamment au regard des risques et de l’insuffisance des données de sécurité concernant les médecines visionnaires durant ces périodes.
-      - question: Puis-je venir accompagnée de mon bébé, de mon conjoint ou de ma famille ?
-        answer: |-
-          L’hôtel Cosmos Wave est un sanctuaire et un ashram exclusivement réservé aux personnes en retraite. Nous n’y accueillons donc pas les familles durant les immersions initiatiques.
 
-          Il est toutefois possible de louer un hébergement indépendant au sein de l’éco-village de Piracanga, afin que vos proches puissent également profiter de ces vingt-huit jours comme d’un temps de vacances, de découverte et de ressourcement.
+          Un avis médical sera nécessaire afin d’évaluer les conditions dans
+          lesquelles vous pourriez participer à cette immersion et les éventuels
+          aménagements de votre programme. La sécurité de la mère et de l’enfant
+          fera l’objet d’une attention particulière, notamment au regard des
+          risques et de l’insuffisance des données de sécurité concernant les
+          médecines visionnaires durant ces périodes.
+      - question: >-
+          Puis-je venir accompagnée de mon bébé, de mon conjoint ou de ma
+          famille ?
+        answer: >-
+          L’hôtel Cosmos Wave est un sanctuaire et un ashram exclusivement
+          réservé aux personnes en retraite. Nous n’y accueillons donc pas les
+          familles durant les immersions initiatiques.
 
-          Dans la mesure où votre vie familiale n’interfère ni avec votre pleine participation au programme initiatique, ni avec l’intimité et la dynamique de la sororité vénusienne, il est tout à fait envisageable d’organiser ces deux séjours en parallèle.
 
-          Cette possibilité sera à discuter directement avec Jana lors de votre entretien de candidature, afin de s’assurer que les conditions soient réunies pour le bon déroulement de votre immersion et le bien-être de chacun.
+          Il est toutefois possible de louer un hébergement indépendant au sein
+          de l’éco-village de Piracanga, afin que vos proches puissent également
+          profiter de ces vingt-huit jours comme d’un temps de vacances, de
+          découverte et de ressourcement.
+
+
+          Dans la mesure où votre vie familiale n’interfère ni avec votre pleine
+          participation au programme initiatique, ni avec l’intimité et la
+          dynamique de la sororité vénusienne, il est tout à fait envisageable
+          d’organiser ces deux séjours en parallèle.
+
+
+          Cette possibilité sera à discuter directement avec Jana lors de votre
+          entretien de candidature, afin de s’assurer que les conditions soient
+          réunies pour le bon déroulement de votre immersion et le bien-être de
+          chacun.
       - question: Puis-je continuer à travailler à distance durant mon immersion ?
-        answer: |-
-          Non. Venus Rivage implique une disponibilité totale durant vingt-huit jours.
+        answer: >-
+          Non. Venus Rivage implique une disponibilité totale durant vingt-huit
+          jours.
 
-          Nous vous invitons à organiser en amont votre vie professionnelle et vos différentes obligations afin de pouvoir vous consacrer pleinement à cette immersion.
 
-          Ces quatre semaines seront également l’occasion d’une profonde détox digitale, impliquant de nous affranchir autant que possible de nos téléphones, de nos ordinateurs, des réseaux sociaux et des sollicitations permanentes du monde extérieur.
+          Nous vous invitons à organiser en amont votre vie professionnelle et
+          vos différentes obligations afin de pouvoir vous consacrer pleinement
+          à cette immersion.
 
-          Nous consacrerons notre temps, notre attention et notre énergie aux enseignements, aux médecines, à la contemplation, à la vie cérémonielle et à la richesse des relations humaines que nous viendrons cultiver au sein du Temple Vénusien.
+
+          Ces quatre semaines seront également l’occasion d’une profonde détox
+          digitale, impliquant de nous affranchir autant que possible de nos
+          téléphones, de nos ordinateurs, des réseaux sociaux et des
+          sollicitations permanentes du monde extérieur.
+
+
+          Nous consacrerons notre temps, notre attention et notre énergie aux
+          enseignements, aux médecines, à la contemplation, à la vie
+          cérémonielle et à la richesse des relations humaines que nous
+          viendrons cultiver au sein du Temple Vénusien.
       - question: Aurons-nous du temps libre durant ces vingt-huit jours ?
         answer: >-
-          Des temps de repos, de silence, d’intégration et de liberté ponctueront
-          notre immersion. Vous pourrez notamment profiter de l’océan, de la
-          rivière, des plages sauvages et des différentes activités proposées au
-          sein de l’éco-village de Piracanga.
+          Des temps de repos, de silence, d’intégration et de liberté
+          ponctueront notre immersion. Vous pourrez notamment profiter de
+          l’océan, de la rivière, des plages sauvages et des différentes
+          activités proposées au sein de l’éco-village de Piracanga.
       - question: Dois-je parler portugais pour participer ?
         answer: >-
           La maîtrise du portugais ne constitue pas un prérequis à votre
@@ -600,10 +899,15 @@ sections:
           L’attribution des chambres se fera selon les disponibilités et les
           préférences exprimées lors de votre candidature.
       - question: Puis-je prolonger mon séjour au Brésil avant ou après Venus Rivage ?
-        answer: |-
-          Il est tout à fait possible de prolonger votre séjour afin de découvrir davantage les terres de Bahia, de profiter de l’éco-village de Piracanga ou de vous offrir un temps supplémentaire de ressourcement et d’intégration.
+        answer: >-
+          Il est tout à fait possible de prolonger votre séjour afin de
+          découvrir davantage les terres de Bahia, de profiter de l’éco-village
+          de Piracanga ou de vous offrir un temps supplémentaire de
+          ressourcement et d’intégration.
 
-          Les possibilités d’hébergement à l’hôtel Cosmos Wave seront étudiées selon les disponibilités.
+
+          Les possibilités d’hébergement à l’hôtel Cosmos Wave seront étudiées
+          selon les disponibilités.
       - question: Le programme est-il susceptible d’évoluer ?
         answer: >-
           L’architecture des Sept Mers constitue la trame initiatique de Venus
@@ -612,19 +916,27 @@ sections:
           disponibilités des intervenants, des besoins du groupe et des
           opportunités que nous offrira cette terre.
       - question: Puis-je photographier ou filmer les cérémonies et les enseignements ?
-        answer: |-
-          L’intimité des espaces cérémoniels, la confidentialité des expériences vécues et le respect des traditions auprès desquelles nous recevons nos enseignements sont essentiels.
+        answer: >-
+          L’intimité des espaces cérémoniels, la confidentialité des expériences
+          vécues et le respect des traditions auprès desquelles nous recevons
+          nos enseignements sont essentiels.
 
-          Durant les enseignements, les pratiques et les cérémonies, seuls les membres de notre équipe seront autorisés à disposer d’un téléphone ou d’un appareil photo. Les éventuelles prises de vue seront réalisées dans le respect de l’intimité de chacune et avec son consentement.
 
-          Nous souhaitons ainsi préserver la qualité de présence de chacune et l’intégrité de nos espaces initiatiques.
+          Durant les enseignements, les pratiques et les cérémonies, seuls les
+          membres de notre équipe seront autorisés à disposer d’un téléphone ou
+          d’un appareil photo. Les éventuelles prises de vue seront réalisées
+          dans le respect de l’intimité de chacune et avec son consentement.
+
+
+          Nous souhaitons ainsi préserver la qualité de présence de chacune et
+          l’intégrité de nos espaces initiatiques.
     background: blanc
     type: faq
   - hidden: false
     title: Soumettre ma candidature
     text: >-
-      Présentez-vous en quelques lignes : votre parcours, vos arts et ce qui vous
-      appelle sur le Rivage des Origines. Jana vous répondra pour convenir d’une
-      rencontre privée.
+      Présentez-vous en quelques lignes : votre parcours, vos arts et ce qui
+      vous appelle sur le Rivage des Origines. Jana vous répondra pour convenir
+      d’une rencontre privée.
     type: contact
 ---
