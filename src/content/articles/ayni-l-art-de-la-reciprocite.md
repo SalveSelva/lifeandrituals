@@ -3,11 +3,11 @@ title: AYNI — L’art de la réciprocité
 date: 2026-12-20
 brouillon: false
 categorie: Venus Rivage
-couverture: /images/Venus Jungle.jpeg
+couverture: /images/Articles/Jana - Pied tracant cercle sable.jpg
 resume: >-
-  Auprès des peuples andins, Jana a reçu l’un des plus précieux enseignements
-  de sa vie : l’Ayni, l’art de la réciprocité. Pourquoi la justice économique
-  fait partie intégrante de notre engagement spirituel.
+  Auprès des peuples andins, Jana a reçu l’un des plus précieux enseignements de
+  sa vie : l’Ayni, l’art de la réciprocité. Pourquoi la justice économique fait
+  partie intégrante de notre engagement spirituel.
 offre: src/content/events/venus-rivage.md
 auteur: Jana Yana
 seo_description: >-
