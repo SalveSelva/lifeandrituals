@@ -522,17 +522,6 @@ sections:
     align: centre
     background: prune
     type: text
-  - bloc_nom: Article AYNI
-    hidden: false
-    anchor: ayni
-    article: src/content/articles/ayni-l-art-de-la-reciprocite.md
-    affichage: debut
-    couverture: true
-    infos: false
-    eyebrow: Notre engagement
-    lien: false
-    background: clair
-    type: article
   - bloc_nom: Article Souveraineté spirituelle
     hidden: false
     anchor: souverainete
@@ -739,6 +728,17 @@ sections:
     button_url: "#contact"
     background: sable
     type: text
+  - bloc_nom: Article AYNI
+    hidden: false
+    anchor: ayni
+    article: src/content/articles/ayni-l-art-de-la-reciprocite.md
+    affichage: debut
+    couverture: true
+    infos: false
+    eyebrow: Notre engagement
+    lien: false
+    background: clair
+    type: article
   - hidden: false
     title: Questions fréquentes
     items:
