@@ -3,12 +3,12 @@ title: La souveraineté spirituelle
 date: 2026-12-20
 brouillon: false
 categorie: Venus Rivage
-couverture: /images/fd45f6c7.webp
+couverture: /images/Articles/Jana - Priere devant autel bougies.jpg
 resume: >-
   Recevoir une médecine, être initiée à ses mystères, être autorisée à la
   consacrer, puis à la transmettre : quatre étapes bien distinctes. Une
-  réflexion de Jana Yana sur la liberté et la responsabilité dans la
-  recherche spirituelle.
+  réflexion de Jana Yana sur la liberté et la responsabilité dans la recherche
+  spirituelle.
 offre: src/content/events/venus-rivage.md
 auteur: Jana Yana
 seo_description: >-
