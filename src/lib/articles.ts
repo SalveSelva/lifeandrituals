@@ -17,3 +17,6 @@ export const tempsLecture = (html?: string) => {
 
 // Offre liée : l'éditeur enregistre le chemin du fichier (src/content/events/xxx.md) → xxx
 export const slugOffre = (v?: string | null) => (v ? String(v).split('/').pop()!.replace(/\.md$/, '') : '');
+
+// Article choisi dans un bloc « Article à l'honneur » : l'éditeur enregistre le chemin du fichier → nom du fichier
+export const slugArticle = slugOffre;

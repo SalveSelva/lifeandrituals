@@ -214,6 +214,34 @@ components:
           - { name: images, label: "Captures d'écran (affichées entières, sans recadrage)", type: image, list: true }
           - { name: note, label: "Petite note sous les captures", type: string }
           - { name: background, component: fond }
+      - name: article
+        label: "Article à l'honneur (contenu repris d'un article : le modifier dans Articles le met à jour partout)"
+        fields:
+          - { name: bloc_nom, label: "Nom du bloc (pour s'y retrouver dans l'éditeur, jamais affiché sur le site)", type: string }
+          - { name: hidden, label: "Cacher ce bloc", type: boolean }
+          - { name: decor_haut, label: "Décor en haut du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_bas, label: "Décor en bas du bloc (SVG ou image, facultatif)", type: image }
+          - { name: decor_taille, label: "Taille des décors", type: select, options: { values: [petite, moyenne, grande] } }
+          - { name: anchor, label: "Ancre (facultatif)", type: string }
+          - name: article
+            label: "Article à afficher (même en brouillon)"
+            type: reference
+            options: { collection: articles, search: "title", value: "{path}", label: "{title}" }
+          - name: affichage
+            label: "Affichage"
+            type: select
+            default: complet
+            options:
+              values:
+                - { value: complet, label: "Texte complet de l'article" }
+                - { value: apercu, label: "Aperçu : résumé + bouton « Lire l'article »" }
+          - { name: couverture, label: "Afficher l'image de couverture", type: boolean, default: true }
+          - { name: infos, label: "Afficher l'auteur et la date", type: boolean, default: false }
+          - { name: eyebrow, label: "Petite ligne dorée (vide = catégorie de l'article)", type: string }
+          - { name: title, label: "Titre (vide = titre de l'article)", type: string }
+          - { name: lien, label: "Texte complet : ajouter un lien vers la page de l'article (si publié)", type: boolean, default: false }
+          - { name: button_label, label: "Texte du bouton ou du lien (facultatif)", type: string }
+          - { name: background, component: fond }
       - name: bio
         label: "Biographie de Jana (réglée une fois dans Réglages)"
         fields:
