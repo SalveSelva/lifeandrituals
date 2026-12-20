@@ -111,6 +111,7 @@ sections:
       Une place majeure sera consacrée à l’étude de la DMT, aux états expansés
       de conscience et aux grandes médecines qui accompagnent depuis des
       générations la quête de connaissance des peuples des Amériques.
+    image: /images/Venus Rivage/Jana - Mains bol foret.jpg
     numbered: false
     items:
       - title: L’Ayahuasca
@@ -205,7 +206,7 @@ sections:
       divinatoires, les médecines de la forêt et les multiples expressions de la
       dévotion populaire continuent aujourd’hui d’imprégner la vie spirituelle
       et culturelle de Bahia.
-    image: /images/WhatsApp Image 2026-12-06 at 14.59.33.jpeg
+    image: /images/Venus Rivage/Jana - Groupe autochtone coiffes plumes.jpg
     image_position: gauche
     lettrine: false
     background: prune
@@ -286,7 +287,7 @@ sections:
 
       L’hôtel Cosmos Wave accueillera les dix Vénusiennes en chambre
       individuelle ou double, selon les disponibilités.
-    image: /images/1460adf5.webp
+    image: /images/Venus Rivage/Jana - Lagune plage vue du ciel.jpg
     image_position: droite
     lettrine: false
     background: clair
@@ -311,7 +312,7 @@ sections:
       ses phénomènes de symbiose et ses innombrables opérations alchimiques.
       Elle porte en elle des connaissances dont notre humanité commence à peine
       à mesurer la complexité.*
-    image: /images/Venus Jungle.jpeg
+    image: /images/Venus Rivage/Jana - Lecture riviere foret.jpg
     image_position: gauche
     lettrine: false
     background: blanc
@@ -494,7 +495,7 @@ sections:
       dévorante, cette ferveur dans l’étude, cette sensualité dans notre
       relation au monde et cette joie immense d’avoir encore tant de mystères à
       explorer.*
-    image: /images/e1a4474c.webp
+    image: /images/Venus Rivage/Jana - Bain de feuilles femme riant 1.jpg
     image_position: droite
     lettrine: false
     background: sable
@@ -639,7 +640,7 @@ sections:
       ensemble les conditions nécessaires à cette immersion et de nous assurer
       de la disponibilité de chacune à s’engager pleinement dans cette aventure
       initiatique.
-    image: /images/6b76b57f.webp
+    image: /images/Venus Rivage/Jana - Procession en blanc riviere.jpg
     image_position: droite
     lettrine: false
     background: clair
