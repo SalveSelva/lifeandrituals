@@ -1737,6 +1737,15 @@ sections:
       - /images/d67c1566.webp
       - /images/d299f509.webp
     type: gallery
+  - bloc_nom: Article/Blog
+    hidden: false
+    affichage: complet
+    couverture: true
+    infos: true
+    eyebrow: Projet
+    lien: false
+    background: clair
+    type: article
   - bloc_nom: FAQs
     hidden: false
     title: Questions fréquentes
@@ -2095,13 +2104,4 @@ sections:
       Pour toute question, écrivez-moi via ce formulaire, je vous répondrai dans
       les meilleurs délais.
     type: contact
-  - bloc_nom: Article/Blog
-    hidden: false
-    affichage: complet
-    couverture: true
-    infos: true
-    eyebrow: Projet
-    lien: false
-    background: clair
-    type: article
 ---
