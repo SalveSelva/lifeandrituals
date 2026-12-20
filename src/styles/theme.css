@@ -163,3 +163,14 @@ figcaption.signature { text-transform: none !important; letter-spacing: 0 !impor
 }
 .pied .mentions { font-size: 13px; opacity: .65; margin-top: 8px; max-width: 760px; margin-inline: auto; line-height: 1.6; }
 .pied .reseaux { flex-wrap: wrap; row-gap: 8px; }
+
+/* Texte d'un article (page article et bloc « Article à l'honneur ») */
+.texte-article { font-size: 18px; line-height: 1.75; }
+.texte-article h2 { font-size: clamp(28px, 3.4vw, 36px); margin: 1.6em 0 .5em; }
+.texte-article h3 { font-size: 24px; margin: 1.4em 0 .4em; }
+.texte-article img { display: block; max-width: 100%; height: auto; margin: 1.6em auto; }
+.texte-article blockquote { margin: 1.6em 0; padding: 0 0 0 24px; border-left: 2px solid var(--c-or); font-family: var(--f-titre, inherit); font-style: italic; font-size: 24px; line-height: 1.5; color: var(--c-prune); }
+.texte-article a { color: var(--c-prune); text-decoration-color: var(--c-or); text-underline-offset: 3px; }
+.texte-article ul, .texte-article ol { padding-left: 1.3em; }
+.texte-article hr { border: 0; border-top: 1px solid var(--c-sable); margin: 2.4em auto; width: 40%; }
+.fond-prune .texte-article a, .fond-prune .texte-article blockquote { color: inherit; }
