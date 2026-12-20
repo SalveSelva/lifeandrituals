@@ -24,7 +24,7 @@ const couverture = b.couverture !== false && d?.couverture;
       <div class="tete">
         <p class="surtitre">{b.eyebrow || d.categorie || 'Article à l\u2019honneur'}</p>
         {titre && <h2>{titre}</h2>}
-        {b.infos && <p class="infos">{d.auteur || 'Jana Yana'} · {frDate(d.date)}</p>}
+        <p class="infos">Par {d.auteur || 'Jana Yana'}{b.infos && ` · ${frDate(d.date)}`}</p>
       </div>
       {apercu
         ? d.resume && <p class="resume">{d.resume}</p>

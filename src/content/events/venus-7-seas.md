@@ -1741,6 +1741,7 @@ sections:
     type: gallery
   - bloc_nom: Article/Blog
     hidden: false
+    article: src/content/articles/venus-les-abeilles-sacrees.md
     affichage: complet
     couverture: true
     infos: true
