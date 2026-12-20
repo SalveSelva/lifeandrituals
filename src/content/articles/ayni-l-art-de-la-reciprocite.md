@@ -1,0 +1,17 @@
+---
+title: AYNI — L’art de la réciprocité
+date: 2026-12-20
+brouillon: false
+categorie: Venus Rivage
+couverture: /images/Venus Jungle.jpeg
+resume: >-
+  Auprès des peuples andins, Jana a reçu l’un des plus précieux enseignements
+  de sa vie : l’Ayni, l’art de la réciprocité. Pourquoi la justice économique
+  fait partie intégrante de notre engagement spirituel.
+offre: src/content/events/venus-rivage.md
+auteur: Jana Yana
+seo_description: >-
+  L’Ayni, l’art de la réciprocité des peuples andins : juste rémunération des
+  intervenants et soutien aux populations natives de Bahia, par Jana Yana.
+---
+<p>Auprès des peuples andins, j’ai reçu l’un des plus précieux enseignements de ma vie : l’Ayni, l’art de la réciprocité. Un principe qui nous invite à cultiver la justesse de nos échanges avec les êtres humains, les peuples, la Pachamama et les différentes formes de vie qui participent à notre existence.</p><blockquote><p>Quelle valeur auraient nos initiations spirituelles si elles ne venaient pas transformer également notre manière de participer à l’abondance des êtres de ce monde ?</p></blockquote><p>Le Brésil souffre aujourd’hui d’une immense disparité entre le coût de la vie, qui atteint celui de l’Europe, et les salaires de sa population. Il nous tient profondément à cœur que les femmes et les hommes auprès desquels nous venons recevoir des enseignements puissent vivre dignement de leurs arts et de leurs connaissances.</p><p>Nous avons donc établi les rémunérations de l’ensemble des intervenants de Venus Rivage sur la base des standards professionnels européens, avec la volonté d’honorer pleinement la valeur de leurs connaissances, de leurs arts et de leur travail.</p><p>La prospérité à laquelle nous aspirons pour nous-mêmes, nous la souhaitons également à celles et ceux avec lesquels nous œuvrons. <strong>La justice économique fait partie intégrante de notre engagement spirituel.</strong></p><p>Au-delà de la juste rémunération des intervenants, chaque retraite, immersion et quête de vision que nous proposons, Laurent et moi, au travers de Cosmos Wave et de Salve Selva, contribue financièrement à la prospérité des populations natives, des habitants de l’éco-village de Piracanga et des nombreuses initiatives qui participent à la vie et à la préservation de ce territoire.</p><p>Parmi celles-ci figurent les projets Praia Limpa, Tartaru, l’association A.mor, l’Escola da Natureza, la communauté Formigas, ainsi que les différentes initiatives développées par les habitants des terres de Mathina (Salve Selva).</p><p>Notre engagement s’étend également à la préservation et à la régénération de la Mata Atlântica, à la sauvegarde des abeilles natives et de leur habitat, ainsi qu’au développement de projets portés par les peuples originaires du Brésil et, plus largement, par les peuples autochtones des Amériques.</p><p>Il nous tient profondément à cœur de participer à la pérennité de leurs arts, à la sauvegarde de leurs patrimoines médicinaux, à la préservation de leurs territoires et à la transmission de leurs connaissances aux générations futures.</p><p>Que chacune de nos œuvres puisse nourrir à son tour d’autres œuvres, d’autres vocations, d’autres aspirations et contribuer à la prospérité de toute une communauté humaine et vivante.</p><blockquote><p>Puissent les terres et les peuples auprès desquels nous venons nous enrichir de tant de connaissances s’enrichir à leur tour de notre présence.</p></blockquote>
