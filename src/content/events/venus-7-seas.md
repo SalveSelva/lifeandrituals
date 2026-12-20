@@ -1746,7 +1746,7 @@ sections:
     couverture: true
     infos: true
     eyebrow: Projet
-    lien: false
+    lien: true
     background: clair
     type: article
   - bloc_nom: FAQs
