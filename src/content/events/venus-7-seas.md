@@ -1722,6 +1722,8 @@ sections:
       Living Gnosis & Spiritual Alchemy
     image: /images/WhatsApp Image 2026-12-06 at 15.02.18.jpeg
     lettrine: false
+    button_label: Plus d'info sur Venus Rivage
+    button_url: https://www.lifeandrituals.com/events/venus-rivage/
     background: prune
     type: text
   - bloc_nom: Gallerie 6
