@@ -88,7 +88,7 @@ sections:
       *Sept portails, quatre jours par élément, une tribu de dix femmes réunies
       autour d’une même passion : la Gnose et les arts de l’alchimie
       spirituelle.*
-    image: /images/586ef822.webp
+    image: /images/Venus Rivage/Jana - Femme de dos reflet coucher soleil.jpg
     image_position: droite
     lettrine: true
     background: clair
