@@ -234,6 +234,7 @@ components:
             options:
               values:
                 - { value: complet, label: "Texte complet de l'article" }
+                - { value: debut, label: "Début : les 7 premières lignes + bouton « Lire la suite » vers l'article" }
                 - { value: apercu, label: "Aperçu : résumé + bouton « Lire l'article »" }
           - { name: couverture, label: "Afficher l'image de couverture", type: boolean, default: true }
           - { name: infos, label: "Afficher la date (l'auteur est toujours affiché)", type: boolean, default: false }
