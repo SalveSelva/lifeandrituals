@@ -19,10 +19,10 @@ const couverture = b.couverture !== false && d?.couverture;
 ---
 {a && (
   <Section b={{ ...b, title: undefined, eyebrow: undefined }} class="article-honneur">
-    <div class:list={['bloc-article', apercu && 'apercu']}>
+    <article class:list={['bloc-article', apercu && 'apercu']}>
+      <p class="surtitre filet"><span>{b.eyebrow || d.categorie || 'Article à l\u2019honneur'}</span></p>
       {couverture && <img class="couv" src={d.couverture} alt="" loading="lazy" />}
       <div class="tete">
-        <p class="surtitre">{b.eyebrow || d.categorie || 'Article à l\u2019honneur'}</p>
         {titre && <h2>{titre}</h2>}
         <p class="infos">Par {d.auteur || 'Jana Yana'}{b.infos && ` · ${frDate(d.date)}`}</p>
       </div>
@@ -30,16 +30,22 @@ const couverture = b.couverture !== false && d?.couverture;
         ? d.resume && <p class="resume">{d.resume}</p>
         : <div class="texte-article"><Content /></div>}
       {lien && (apercu || b.lien) && <p class="lire"><a class:list={[apercu ? 'bouton' : 'lien']} href={lien}>{b.button_label || (apercu ? 'Lire l\u2019article' : 'Ouvrir la page de l\u2019article →')}</a></p>}
-    </div>
+    </article>
   </Section>
 )}
 <style>
-  .tete { text-align: center; margin: 0 0 28px; }
-  h2 { margin: 0 0 10px; }
-  .infos { font-size: 14px; letter-spacing: .06em; color: var(--c-prune); margin: 0; }
-  .couv { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; margin: 0 0 32px; }
+  /* Encadré façon page de journal : papier clair, double filet doré, ligne dorée entre deux traits. */
+  .bloc-article { background: var(--c-blanc); color: var(--c-encre); border: 1px solid var(--c-or); outline: 1px solid var(--c-or); outline-offset: 6px;
+    margin: 6px; padding: clamp(24px, 4vw, 48px) clamp(20px, 4vw, 48px); box-shadow: 0 10px 40px rgba(60, 30, 50, .08); text-align: left; }
+  .filet { display: flex; align-items: center; gap: 16px; margin: 0 0 24px; text-align: center; }
+  .filet::before, .filet::after { content: ''; flex: 1; border-top: 1px solid var(--c-or); }
+  .couv { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; margin: 0 0 28px; }
+  .tete { text-align: center; margin: 0 0 28px; padding-bottom: 22px; border-bottom: 1px solid var(--c-sable); }
+  h2 { margin: 0 0 10px; color: var(--c-prune); }
+  .infos { font-size: 14px; letter-spacing: .06em; color: var(--c-prune); margin: 0; font-style: italic; }
   .resume { white-space: pre-line; font-size: 18px; line-height: 1.7; }
-  .apercu .tete, .apercu .lire { text-align: center; }
-  .lire { margin-top: 28px; }
+  .lire { margin: 28px 0 0; text-align: center; }
   .lien { color: var(--c-prune); text-decoration-color: var(--c-or); text-underline-offset: 3px; }
+  .bloc-article .bouton { background: var(--c-prune); color: var(--c-creme); border-color: var(--c-prune); }
+  @media (max-width: 700px) { .bloc-article { margin: 4px; outline-offset: 4px; } }
 </style>
