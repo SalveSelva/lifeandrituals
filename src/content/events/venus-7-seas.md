@@ -1535,6 +1535,72 @@ sections:
     lettrine: false
     background: prune
     type: text
+  - bloc_nom: Venus Rivage · Version fusionnée (à valider)
+    hidden: false
+    eyebrow: Module optionnel · Venus Rivage
+    title: Vénus pose l'ancre sur le rivage des origines
+    subtitle: >-
+      28 jours d’immersion et de formation professionnelle en présentiel à
+      Cosmos Wave, éco-village de Piracanga, Bahia, Brésil · Février 2028 · 12
+      femmes seulement
+    body: >-
+      Après avoir traversé les sept mers, après avoir plongé dans les
+      profondeurs de chaque portail, après avoir laissé le corps, l'âme et la
+      conscience s'ouvrir au fil des cycles de Vénus… vient un moment où le
+      voyage appelle la chair, la terre, le vent, la pluie, la sève et le sel de
+      l'océan.
+
+
+      C’est l’appel de Venus Rivage : après les treize lunes de Venus Odyssée,
+      celles qui souhaitent poursuivre l’aventure pourront vivre vingt-huit
+      jours d’immersion totale au Brésil, pour approfondir dans le corps, dans
+      la pratique et dans la relation au vivant une partie des enseignements
+      traversés pendant l’année.
+
+
+      Nous vivrons ensemble à Cosmos Wave, au cœur de Piracanga, en bord de
+      plage, entre la Forêt Atlantique, la rivière et l’océan, dans un
+      environnement où les journées pourront commencer par le yoga et se
+      poursuivre entre enseignements, cérémonies, médecines, pratiques
+      psycho-corporelles et énergétiques, diètes, bains de plantes, chants,
+      kirtans, silences, créations, intégrations, temps dans la nature et
+      rencontres avec certaines traditions vivantes de Bahia.
+
+
+      Nous travaillerons notamment avec la Rose, le Tabac, le Cacao, la
+      Bobinsana, les plantes et les bains, ainsi qu’avec des médecines
+      visionnaires dans des espaces spécifiquement préparés et accompagnés. Nous
+      irons également à la rencontre de la richesse spirituelle et culturelle de
+      cette terre, notamment à travers des enseignements liés aux Tupinambá, une
+      rencontre avec l’Umbanda, les chants, les rythmes, les traditions
+      populaires et les différentes mémoires qui habitent encore la Bahia.
+
+
+      Les Sept Mers seront reprises autrement, avec plusieurs jours consacrés à
+      chaque portail afin d’aller beaucoup plus loin dans l’incorporation des
+      pratiques, la lecture du corps et du vivant, la création et la tenue d’un
+      espace rituel, l’accompagnement, l’intégration, le discernement et la
+      maturation d’une posture de transmission.
+
+
+      Venus Rivage accueillera 12 femmes seulement. L’entrée se fera sur
+      demande, avec un temps de discernement mutuel, parce qu’un mois de cette
+      intensité demande une réelle disponibilité physique, émotionnelle et
+      intérieure, ainsi qu’une volonté profonde de s’engager dans l’expérience.
+
+
+      L’hébergement en chambre double avec salle de bain privée est prévu sur
+      place. Les repas ne sont pas inclus afin que chacune puisse rester libre
+      de suivre son rythme et ses besoins ; plusieurs restaurants de
+      l’éco-village proposent une alimentation principalement végétale, fraîche
+      et vivante.
+
+
+      Venus Rivage est entièrement optionnelle et fait l’objet d’une inscription
+      et d’un tarif séparés de Venus Odyssée.
+    lettrine: false
+    background: prune
+    type: text
   - bloc_nom: Gallerie 6
     hidden: false
     images:
