@@ -236,7 +236,7 @@ components:
                 - { value: complet, label: "Texte complet de l'article" }
                 - { value: apercu, label: "Aperçu : résumé + bouton « Lire l'article »" }
           - { name: couverture, label: "Afficher l'image de couverture", type: boolean, default: true }
-          - { name: infos, label: "Afficher l'auteur et la date", type: boolean, default: false }
+          - { name: infos, label: "Afficher la date (l'auteur est toujours affiché)", type: boolean, default: false }
           - { name: eyebrow, label: "Petite ligne dorée (vide = catégorie de l'article)", type: string }
           - { name: title, label: "Titre (vide = titre de l'article)", type: string }
           - { name: lien, label: "Texte complet : ajouter un lien vers la page de l'article (si publié)", type: boolean, default: false }
@@ -475,7 +475,7 @@ content:
         label: "Offre liée, proposée en bas de l'article (facultatif)"
         type: reference
         options: { collection: events, search: "title", value: "{path}", label: "{title}" }
-      - { name: auteur, label: "Auteur (vide = Jana Yana)", type: string }
+      - { name: auteur, label: "Auteur (vide = Jana Yana)", type: string, default: "Jana Yana" }
       - { name: seo_description, label: "Description pour Google (vide = résumé)", type: text }
 
   - name: pages
