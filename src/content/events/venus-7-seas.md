@@ -1043,23 +1043,6 @@ sections:
       auprès d’autres personnes.
     background: sable
     type: items
-  - bloc_nom: Module optionnel · Immersion au Brésil
-    hidden: false
-    anchor: immersion
-    eyebrow: Module optionnel · Immersion au Brésil
-    title: Vénus pose l'ancre sur le rivage des origines
-    subtitle: >-
-      28 jours de formation professionnelle en présentiel, en immersion totale à
-      Cosmos Wave, dans l'éco-village de Piracanga, en bord de plage.
-    body: >-
-      Après avoir traversé les sept mers, après avoir plongé dans les
-      profondeurs de chaque portail, après avoir laissé le corps, l'âme et la
-      conscience s'ouvrir au fil des cycles de Vénus… vient un moment où le
-      voyage appelle la chair, la terre, le vent, la pluie, la sève et le sel de
-      l'océan.
-    lettrine: false
-    background: prune
-    type: text
   - bloc_nom: Dates et Lieu
     hidden: false
     numbered: false
@@ -1477,127 +1460,267 @@ sections:
             finale · 20h00 — 22h00
     background: clair
     type: schedule
-  - bloc_nom: Venus Rivage
-    hidden: false
-    eyebrow: Venus Rivage
-    title: Le Rivage des Origines
-    subtitle: 28 jours d’immersion et de formation en présentiel · 12 femmes seulement
-    body: >-
-      Piracanga · Bahia · Brésil · Février 2028
-
-
-      Après les treize lunes de Venus Odyssée, celles qui souhaitent poursuivre
-      l’aventure pourront rejoindre Venus Rivage, vingt-huit jours d’immersion
-      totale au Brésil pour approfondir dans le corps, dans la pratique et dans
-      la relation au vivant une partie des enseignements traversés pendant
-      l’année.
-
-
-      Nous vivrons ensemble au cœur de Piracanga, entre la Forêt Atlantique, la
-      rivière et l’océan, dans un environnement où les journées pourront
-      commencer par le yoga et se poursuivre entre enseignements, cérémonies,
-      médecines, pratiques psycho-corporelles et énergétiques, diètes, bains de
-      plantes, chants, kirtans, silences, créations, intégrations, temps dans la
-      nature et rencontres avec certaines traditions vivantes de Bahia.
-
-
-      Nous travaillerons notamment avec la Rose, le Tabac, le Cacao, la
-      Bobinsana, les plantes et les bains, ainsi qu’avec des médecines
-      visionnaires dans des espaces spécifiquement préparés et accompagnés. Nous
-      irons également à la rencontre de la richesse spirituelle et culturelle de
-      cette terre, notamment à travers des enseignements liés aux Tupinambá, une
-      rencontre avec l’Umbanda, les chants, les rythmes, les traditions
-      populaires et les différentes mémoires qui habitent encore la Bahia.
-
-
-      Les Sept Mers seront reprises autrement, avec plusieurs jours consacrés à
-      chaque portail afin d’aller beaucoup plus loin dans l’incorporation des
-      pratiques, la lecture du corps et du vivant, la création et la tenue d’un
-      espace rituel, l’accompagnement, l’intégration, le discernement et la
-      maturation d’une posture de transmission.
-
-
-      Venus Rivage accueillera 12 femmes seulement. L’entrée se fera sur
-      demande, avec un temps de discernement mutuel, parce qu’un mois de cette
-      intensité demande une réelle disponibilité physique, émotionnelle et
-      intérieure, ainsi qu’une volonté profonde de s’engager dans l’expérience.
-
-
-      L’hébergement en chambre double avec salle de bain privée est prévu sur
-      place. Les repas ne sont pas inclus afin que chacune puisse rester libre
-      de suivre son rythme et ses besoins ; plusieurs restaurants de
-      l’éco-village proposent une alimentation principalement végétale, fraîche
-      et vivante.
-
-
-      Venus Rivage est entièrement optionnelle et fait l’objet d’une inscription
-      et d’un tarif séparés de Venus Odyssée.
-    lettrine: false
-    background: prune
-    type: text
   - bloc_nom: Venus Rivage · Version fusionnée (à valider)
     hidden: false
     eyebrow: Module optionnel · Venus Rivage
-    title: Vénus pose l'ancre sur le rivage des origines
+    title: Le Rivage des Origines
     subtitle: >-
       28 jours d’immersion et de formation professionnelle en présentiel à
       Cosmos Wave, éco-village de Piracanga, Bahia, Brésil · Février 2028 · 12
       femmes seulement
     body: >-
-      Après avoir traversé les sept mers, après avoir plongé dans les
-      profondeurs de chaque portail, après avoir laissé le corps, l'âme et la
-      conscience s'ouvrir au fil des cycles de Vénus… vient un moment où le
-      voyage appelle la chair, la terre, le vent, la pluie, la sève et le sel de
-      l'océan.
+      28 jours d’immersion totale · 10 femmes exclusivement · Du 6 février au 4
+      mars 2028
 
 
-      C’est l’appel de Venus Rivage : après les treize lunes de Venus Odyssée,
-      celles qui souhaitent poursuivre l’aventure pourront vivre vingt-huit
-      jours d’immersion totale au Brésil, pour approfondir dans le corps, dans
-      la pratique et dans la relation au vivant une partie des enseignements
-      traversés pendant l’année.
+      Cosmos Wave & Salve Selva · Piracanga · Bahia · Brésil
 
 
-      Nous vivrons ensemble à Cosmos Wave, au cœur de Piracanga, en bord de
-      plage, entre la Forêt Atlantique, la rivière et l’océan, dans un
-      environnement où les journées pourront commencer par le yoga et se
-      poursuivre entre enseignements, cérémonies, médecines, pratiques
-      psycho-corporelles et énergétiques, diètes, bains de plantes, chants,
-      kirtans, silences, créations, intégrations, temps dans la nature et
-      rencontres avec certaines traditions vivantes de Bahia.
+      Après treize lunes consacrées à la traversée des Sept Mers et à l’étude
+      des grandes dimensions de notre incarnation, l’Odyssée se poursuit sur les
+      terres médicinales de Bahia.
 
 
-      Nous travaillerons notamment avec la Rose, le Tabac, le Cacao, la
-      Bobinsana, les plantes et les bains, ainsi qu’avec des médecines
-      visionnaires dans des espaces spécifiquement préparés et accompagnés. Nous
-      irons également à la rencontre de la richesse spirituelle et culturelle de
-      cette terre, notamment à travers des enseignements liés aux Tupinambá, une
-      rencontre avec l’Umbanda, les chants, les rythmes, les traditions
-      populaires et les différentes mémoires qui habitent encore la Bahia.
+      Vénus pose l’ancre sur le Rivage des Origines.
 
 
-      Les Sept Mers seront reprises autrement, avec plusieurs jours consacrés à
-      chaque portail afin d’aller beaucoup plus loin dans l’incorporation des
-      pratiques, la lecture du corps et du vivant, la création et la tenue d’un
-      espace rituel, l’accompagnement, l’intégration, le discernement et la
-      maturation d’une posture de transmission.
+      Vingt-huit jours au cœur de l’Amazonie Atlantique, consacrés à
+      l’incarnation des Arts, des Mystères et des Sciences du Féminin, à
+      l’exploration des états expansés de conscience, à l’approfondissement des
+      pratiques cérémonielles et à la rencontre des ancestralités indigènes et
+      afro-brésiliennes.
 
 
-      Venus Rivage accueillera 12 femmes seulement. L’entrée se fera sur
-      demande, avec un temps de discernement mutuel, parce qu’un mois de cette
-      intensité demande une réelle disponibilité physique, émotionnelle et
-      intérieure, ainsi qu’une volonté profonde de s’engager dans l’expérience.
+      Une immersion initiatique au croisement des grandes traditions
+      spirituelles, des médecines visionnaires et des arts de l’alchimie.
 
 
-      L’hébergement en chambre double avec salle de bain privée est prévu sur
-      place. Les repas ne sont pas inclus afin que chacune puisse rester libre
-      de suivre son rythme et ses besoins ; plusieurs restaurants de
-      l’éco-village proposent une alimentation principalement végétale, fraîche
-      et vivante.
+      L’incarnation des Sept Mers
 
 
-      Venus Rivage est entièrement optionnelle et fait l’objet d’une inscription
-      et d’un tarif séparés de Venus Odyssée.
+      Chacun des sept portails du Temple Vénusien fera l’objet de quatre
+      journées complètes d’immersion, permettant d’approfondir, par
+      l’expérimentation directe, les enseignements reçus au cours de l’Odyssée.
+
+
+      Une place centrale sera consacrée à la DMT, aux médecines sacrées du Tabac
+      et de la Rose, à l’intelligence des plantes, aux arts de la diète et aux
+      bains rituels.
+
+
+      Nous explorerons les correspondances entre les éléments, les centres
+      énergétiques, les grandes forces archétypales et les différentes
+      dimensions de notre incarnation, au travers de cérémonies, de pratiques
+      psychocorporelles et énergétiques, d’enseignements et d’expérimentations
+      sensorielles.
+
+
+      Le développement des facultés de perception, le langage symbolique et
+      onirique, les sciences du souffle, les arts de la voix, de la prière et de
+      l’offrande occuperont également une place importante dans cette formation.
+
+
+      Une attention particulière sera portée à l’architecture cérémonielle, à la
+      création, à la tenue et à la clôture d’un espace rituel, aux arts de
+      l’accompagnement, au discernement et à l’intégration des expériences.
+
+
+      Venus Rivage constitue ainsi un approfondissement professionnel pour les
+      femmes désireuses d’élargir leur champ de connaissance, d’affiner leurs
+      instruments de perception et d’enrichir leurs arts thérapeutiques,
+      spirituels et cérémoniels.
+
+
+      Les cérémonies avec médecines seront facultatives et feront l’objet d’une
+      préparation, d’une évaluation individuelle des contre-indications et d’un
+      accompagnement spécifique.
+
+
+      Les grandes ancestralités de Bahia
+
+
+      La Bahia possède un patrimoine initiatique, médicinal, musical et
+      cérémoniel d’une richesse exceptionnelle. Les peuples indigènes et les
+      différentes lignées africaines y ont préservé des cosmologies, des arts
+      divinatoires, des pratiques spirituelles et des traditions dont la
+      transmission demeure profondément vivante.
+
+
+      Au cours de cette immersion, plusieurs gardiens et gardiennes de ces
+      héritages viendront enrichir les enseignements du Temple Vénusien.
+
+
+      Nadia et Ramon, du peuple Tupinambá, partageront une partie de leurs
+      connaissances, de leur cosmologie, de leurs médecines et de leur relation
+      à la terre.
+
+
+      Pai Santo Ogum nous permettra d’approfondir notre connaissance de
+      l’Umbanda, de son panthéon spirituel, de ses chants et de ses arts
+      cérémoniels.
+
+
+      La rencontre avec une Mãe Santa sera consacrée aux Búzios, cet art
+      divinatoire afro-brésilien au travers duquel s’expriment notamment les
+      enseignements et les orientations spirituelles des Orixás.
+
+
+      Avec Mestra Denise, nous explorerons le Maracatu, la puissance vibratoire
+      des tambours et la manière dont le rythme, le chant et la danse portent et
+      perpétuent la mémoire d’un peuple.
+
+
+      D’autres thérapeutes, artistes, praticiens, femmes et hommes de médecine
+      et facilitateurs participeront à cette aventure lumineuse.
+
+
+      La rencontre de ces différentes traditions permettra d’élargir notre
+      compréhension des grandes cosmologies, des relations entre les mondes
+      visibles et invisibles, des arts de la médecine et des multiples formes
+      que peut revêtir la connaissance initiatique.
+
+
+      Cosmos Wave & Salve Selva
+
+
+      COSMOS WAVE — Éco-village de Piracanga
+
+
+      Situé entre la rivière et l’océan, l’hôtel Cosmos Wave accueillera les
+      participantes durant les vingt-huit jours de formation.
+
+
+      Piracanga est un éco-village sans alcool, consacré depuis de nombreuses
+      années à l’expérimentation de modes de vie écologiques et communautaires,
+      au développement de la conscience et à la diversité des pratiques
+      spirituelles, thérapeutiques et artistiques.
+
+
+      La richesse culturelle de ses habitants, l’omniprésence de la nature, les
+      kilomètres de plages sauvages et la diversité des activités qui s’y
+      déploient offrent un environnement exceptionnel pour une immersion de
+      cette durée.
+
+
+      SALVE SELVA — Amazonie Atlantique
+
+
+      Une partie des cérémonies et des pratiques initiatiques se déroulera
+      également sur les terres de Salve Selva, dix hectares de forêt consacrés à
+      la préservation du vivant, à la régénération de la Mata Atlântica et aux
+      arts de la médecine.
+
+
+      La présence du lac, de la rivière et des cascades permettra d’approfondir
+      le travail avec les éléments, les plantes et les différents écosystèmes
+      qui constituent ce territoire.
+
+
+      L’observation des phénomènes de symbiose, de régénération et de
+      transformation qui gouvernent la forêt viendra nourrir notre compréhension
+      des grandes lois de l’alchimie naturelle.
+
+
+      L’art de vivre en Vénusienne
+
+
+      Quelle volupté que de consacrer un mois entier de notre existence à ce qui
+      passionne notre âme !
+
+
+      Se réveiller au son de l’océan, recevoir la visite des colibris, pratiquer
+      le yoga aux premières lueurs du jour, étudier, chanter, danser, créer,
+      célébrer, marcher pieds nus sur des kilomètres de plage, se baigner dans
+      les eaux de la rivière et contempler les constellations de l’hémisphère
+      Sud.
+
+
+      Les journées seront ponctuées d’enseignements, de cérémonies, de pratiques
+      corporelles, de chants de médecine, de kirtans, de bains de plantes, de
+      créations, de silences et de temps d’intégration.
+
+
+      Il y a des connaissances que l’on acquiert dans l’étude, d’autres dans la
+      profondeur des expériences cérémonielles, et d’autres encore dans cette
+      disponibilité sensorielle, charnelle et contemplative à la vie, que nos
+      existences modernes nous permettent si rarement de cultiver.
+
+
+      L’intelligence vénusienne se nourrit de cette faculté à recevoir la beauté
+      du monde, à jouir de l’existence et à faire de cette fécondité une matière
+      de connaissance et de création.
+
+
+      Dix femmes sur le Rivage des Origines
+
+
+      Venus Rivage accueillera dix femmes exclusivement, afin de préserver
+      l’intimité du travail initiatique, la profondeur des transmissions et la
+      qualité de l’accompagnement.
+
+
+      Chacune arrivera avec les fruits de sa propre traversée des Sept Mers, la
+      singularité de son intelligence, de ses connaissances et de ses
+      aspirations.
+
+
+      Vingt-huit jours de vie partagée permettront également de mettre en
+      circulation nos savoirs respectifs, d’explorer de nouvelles formes de
+      collaboration et de nourrir les vocations, les créations et les œuvres qui
+      émergent des enseignements vénusiens.
+
+
+      L’entrée dans cette immersion se fera au travers d’une rencontre préalable
+      et d’un temps de discernement mutuel. Une expérience de cette nature
+      requiert une réelle disponibilité physique, émotionnelle et intérieure,
+      ainsi qu’une volonté profonde de s’engager dans le travail proposé.
+
+
+      Informations pratiques
+
+
+      Dates : du 6 février au 4 mars 2028.
+
+
+      Durée : 28 jours de formation en présentiel.
+
+
+      Architecture initiatique : sept portails de quatre jours.
+
+
+      Lieux : Cosmos Wave & Salve Selva, Bahia, Brésil.
+
+
+      Groupe : 10 femmes exclusivement.
+
+
+      Hébergement : à l’hôtel Cosmos Wave, en chambre individuelle ou double,
+      selon les disponibilités.
+
+
+      Admission : sur demande, après une rencontre préalable.
+
+
+      Venus Rivage constitue un prolongement entièrement optionnel de Venus
+      Odyssée — In the Seven Seas, faisant l’objet d’une inscription et d’un
+      tarif distincts.
+
+
+      Treize lunes pour traverser les Sept Mers.
+
+      Vingt-huit jours pour en incarner les Mystères.
+
+      Toute une existence pour en faire une œuvre.
+
+
+      🌹 ☾ ⚔️ ☽ 🌹
+
+
+      Jana Yana
+
+
+      Living Gnosis & Spiritual Alchemy
+    image: /images/WhatsApp Image 2026-12-06 at 15.02.18.jpeg
     lettrine: false
     background: prune
     type: text
