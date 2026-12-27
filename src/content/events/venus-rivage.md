@@ -8,9 +8,7 @@ ordre: 3
 a_la_une: false
 date_start: 2028-02-06
 date_end: 2028-03-04
-location: Cosmos Wave & Salve Selva, Bahia (Brésil)
-format: Immersion
-duration: 28 jours
+location: Cosmos Wave & Salve Selva · Bahia, Brésil
 card_summary: >-
   Vingt-huit jours d’immersion totale à Bahia, au Brésil, pour dix femmes
   exclusivement : les Arts, les Mystères et les Sciences du Féminin, entre
@@ -25,12 +23,14 @@ guide_masquer: false
 sections:
   - hidden: false
     mobile_compact: false
-    kicker: Formation initiatique & professionnelle en présentiel · Brésil
-    intro: 28 jours d’immersion totale · 10 femmes exclusivement
     title: Venus Rivage
     title_line2: Le Rivage des Origines
-    subtitle: Les Arts, les Mystères & les Sciences du Féminin
-    tagline: ☽ Gnose · Médecines · Conscience · Alchimie ☾
+    subtitle: Gnose féminine & Arts initiatiques du vivant
+    description: >-
+      Une formation immersive consacrée aux grands mystères du féminin, aux
+      sciences de la conscience, aux arts sacrés du Temple et aux traditions
+      médicinales et initiatiques indigènes et afro-brésiliennes.
+    closing: 28 jours entre forêt tropicale et océan · 10 femmes exclusivement
     image: /images/WhatsApp Image 2026-12-06 at 15.02.18.jpeg
     show_dates: true
     buttons:
