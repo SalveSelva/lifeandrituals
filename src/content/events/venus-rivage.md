@@ -141,6 +141,10 @@ sections:
           notre humanité : la nature de la conscience, les frontières de
           l’identité, les expériences d’unité, la dissolution des repères
           ordinaires de perception et les mystères de la non-dualité.
+
+
+          Les cérémonies seront conscrées au soleil levant sur la plage face à
+          l'océan.
       - title: Le Tabac
         keywords: Prière · Consécration · Verticalité
         text: >-
