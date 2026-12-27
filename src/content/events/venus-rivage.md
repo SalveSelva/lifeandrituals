@@ -191,32 +191,16 @@ sections:
       - /images/0c80d420.webp
     type: gallery
   - hidden: false
-    eyebrow: Ancestralités
-    title: Bahia — Au carrefour des grandes ancestralités
-    body: >-
-      Il y a des terres dont l’histoire, la richesse culturelle et la ferveur
-      spirituelle constituent à elles seules d’immenses territoires de
-      connaissance.
+    eyebrow: Traditions vivantes
+    title: Bahia — Les racines entremêlées
+    body: |-
+      À Bahia, les tambours résonnent dans les terreiros, les offrandes sont confiées aux eaux de l’océan, les saints et les divinités sont célébrés dans la danse, le chant, la couleur et toute la sensualité de l’existence.
 
+      Les racines spirituelles des peuples indigènes, africains, européens et de bien d’autres horizons s’y sont entremêlées au fil des siècles, donnant naissance à une extraordinaire diversité de rites, de langages symboliques et d’arts de la relation avec l’invisible.
 
-      **La Bahia est de celles-ci.**
+      Les Orixás, les Encantados, les figures de la Mère Divine et les mémoires de la forêt habitent cette terre où la dévotion imprègne encore les gestes du quotidien.
 
-
-      Terre des peuples originaires du Brésil, terre sur laquelle furent
-      déportés des peuples africains qui, au travers des siècles et malgré les
-      violences de l’histoire, sont parvenus à préserver, à transmettre et à
-      réinventer une partie de leurs cosmologies, de leurs cultes et de leurs
-      arts sacrés.
-
-
-      Quelle fascinante rencontre que celle de ces différentes mémoires au sein
-      d’un même territoire !
-
-
-      Les Orixás, les Encantados, les chants, les tambours, les arts
-      divinatoires, les médecines de la forêt et les multiples expressions de la
-      dévotion populaire continuent aujourd’hui d’imprégner la vie spirituelle
-      et culturelle de Bahia.
+      Au contact de ces traditions vivantes, nous élargirons notre compréhension des grandes cosmologies sacrées, laissant la sagesse des peuples féconder à son tour nos propres arts de vivre.
     image: /images/Venus Rivage/Jana - Groupe autochtone coiffes plumes.jpg
     image_position: gauche
     lettrine: false
