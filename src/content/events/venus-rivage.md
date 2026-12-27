@@ -340,6 +340,9 @@ sections:
     lettrine: false
     background: blanc
     type: text
+  - bloc_nom: Gallerie 2
+    hidden: false
+    type: gallery
   - hidden: false
     title: Les Sept Mers — L’architecture initiatique
     intro: >-
@@ -655,9 +658,6 @@ sections:
     lettrine: false
     background: blanc
     type: text
-  - bloc_nom: Gallerie 2
-    hidden: false
-    type: gallery
   - hidden: false
     eyebrow: L’engagement initiatique
     title: La constitution du cercle
