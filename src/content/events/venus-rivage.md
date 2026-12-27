@@ -258,30 +258,19 @@ sections:
     type: items
   - hidden: false
     eyebrow: Les terres vénusiennes · Cosmos Wave
-    title: Piracanga, notre demeure sur la Costa do Cacau
-    body: >-
-      C’est sur la Costa do Cacau, au cœur de l’éco-village de Piracanga, que
-      nous établirons notre demeure durant ces vingt-huit jours.
+    title: Piracanga — Un territoire visionnaire de la Nouvelle Ère
+    body: |-
+      Sur la Costa do Cacau, entre forêt tropicale et océan, l’éco-village de Piracanga constitue un lieu d’expérimentation des nouveaux paradigmes de notre humanité.
 
+      Cette communauté internationale rassemble des femmes et des hommes engagés dans l’émergence de nouvelles manières de vivre, d’éduquer, de créer et de cultiver leur relation à la conscience.
 
-      Un village sans alcool, habité par des femmes et des hommes venus de
-      différentes régions du monde pour expérimenter d’autres manières de vivre,
-      de créer, d’éduquer, de préserver les ressources naturelles et de cultiver
-      leur relation à la conscience.
+      Un Eco Village végan et sans alcool, Piracanga incarne une conscience écologique jusque dans les gestes les plus ordinaires du quotidien, depuis l’alimentation jusque dans la création des produits ménagers et cosmétiques. La préservation de la pureté des eaux, de la fertilité des sols et de la biodiversité relève d’une responsabilité collective, chacun se faisant gardien de ce précieux patrimoine vivant.
 
+      Séjourner à Piracanga offre le rare privilège d’expérimenter les multiples possibilités de la Nouvelle Ère au sein d’une communauté qui place la créativité, la connaissance de soi et l’intelligence du vivant au fondement de son existence.
 
-      Les sentiers de sable serpentent entre les cocotiers, les colibris
-      viennent nous rendre visite, la rivière rejoint l’océan et des kilomètres
-      de plages sauvages s’offrent à nos promenades.
+      Les sentiers de sable serpentent entre les cocotiers, les colibris peuplent les jardins tropicaux, la rivière épouse les mouvements de l’océan et des kilomètres de plages sauvages bordent ces terres où les mantras, les percussions, les arts et la spiritualité participent à la beauté du quotidien.
 
-
-      Les journées y sont bercées par la musique des vagues, les chants des
-      oiseaux, les mantras, les percussions et les nombreuses expressions
-      artistiques et spirituelles de cette communauté.
-
-
-      L’hôtel Cosmos Wave accueillera les dix Vénusiennes en chambre
-      individuelle ou double, selon les disponibilités.
+      Le Sanctuaire de Cosmos Wave accueillera dix Vénusiennes en chambres individuelles ou doubles, selon les disponibilités. Au cœur de la végétation tropicale, à quelques minutes à pied de l’océan, ses jardins et ses espaces de transmission et de repos offrent un cadre intime et privilégié, propice à la contemplation autant qu’à la richesse de la vie collective.
     image: /images/Venus Rivage/Jana - Lagune plage vue du ciel.jpg
     image_position: droite
     lettrine: false
