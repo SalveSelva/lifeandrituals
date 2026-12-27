@@ -678,7 +678,7 @@ sections:
 
 
       Jana Yana · Living Gnosis & Spiritual Alchemy
-    image: /images/jana-tambour.webp
+    image: /images/1a7694ec-8b97-460c-b702-5ebc47e5cd32.jpg
     image_position: gauche
     lettrine: false
     background: blanc
