@@ -253,6 +253,7 @@ sections:
           ancestralités africaines, de la puissance vibratoire de ses rythmes et
           de cette extraordinaire intelligence collective qui se manifeste
           lorsque les corps, les voix et les percussions s’unissent.
+      - image: /images/Venus Rivage/Jana - Portrait turban feuille colliers.jpg
     outro: >-
       Bien d’autres thérapeutes, artistes, femmes et hommes de médecine
       viendront enrichir cette aventure lumineuse.
