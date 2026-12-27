@@ -279,23 +279,12 @@ sections:
   - hidden: false
     eyebrow: Les terres vénusiennes · Salve Selva
     title: Dix hectares d’Amazonie Atlantique
-    body: >-
-      Dix hectares de Mata Atlântica consacrés à la préservation du vivant, à la
-      régénération de la forêt et aux arts de la médecine.
+    body: |-
+      Salve Selva s’étend sur dix hectares de Mata Atlântica, un territoire consacré à la préservation du vivant, à la régénération de la forêt et à l’exploration des intelligences qui habitent le monde végétal.
 
+      Entre les eaux paisibles du lac, les courants de la rivière et le chant des cascades, une extraordinaire diversité d’espèces végétales et animales participe au grand orchestre de la nature.
 
-      Une terre médicinale abritant un lac, une rivière, des cascades et une
-      extraordinaire diversité d’espèces végétales et animales.
-
-
-      C’est au cœur de cette immensité végétale que seront consacrées les
-      cérémonies de l’Ayahuasca.
-
-
-      *La forêt possède ses propres mystères, ses architectures, ses alliances,
-      ses phénomènes de symbiose et ses innombrables opérations alchimiques.
-      Elle porte en elle des connaissances dont notre humanité commence à peine
-      à mesurer la complexité.*
+      C’est dans l’intimité de cette forêt, au milieu de ses arbres, de ses eaux, de ses présences et de ses mémoires, que nous consacrerons les cérémonies de l’Ayahuasca, au cœur même du règne végétal dont cette médecine est issue. La forêt possède ses propres mystères, ses architectures, ses alliances, ses phénomènes de symbiose et ses innombrables opérations alchimiques. Elle porte en elle des connaissances dont notre humanité commence à peine à mesurer la complexité.
     image: /images/Venus Rivage/Jana - Lecture riviere foret.jpg
     image_position: gauche
     lettrine: false
