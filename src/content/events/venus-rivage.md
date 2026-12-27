@@ -342,87 +342,211 @@ sections:
     type: text
   - hidden: false
     title: Les Sept Mers — L’architecture initiatique
-    intro: |-
-      À chacun des sept portails seront consacrées quatre journées d’immersion, durant lesquelles nous approfondirons les savoirs vénusiens transmis au fil des treize lunes, à travers l’expérimentation, la pratique et le développement de notre connaissance sensible.
+    intro: >-
+      À chacun des sept portails seront consacrées quatre journées d’immersion,
+      durant lesquelles nous approfondirons les savoirs vénusiens transmis au
+      fil des treize lunes, à travers l’expérimentation, la pratique et le
+      développement de notre connaissance sensible.
 
-      La culture énergétique occupera une place centrale dans cette formation. Le yoga, les arts du souffle, le travail de la voix, le mouvement conscient et les pratiques contemplatives nous inviteront à affiner nos facultés de perception, à approfondir la connaissance de nos corps et à cultiver une relation toujours plus subtile aux différentes dimensions de notre être.
 
-      Les enseignements prendront également corps à travers les cérémonies, les arts du rituel, les chants, les danses et les rencontres avec les traditions vivantes de Bahia. Des espaces de silence, de contemplation et d’intégration accompagneront cette immersion, laissant à chacune le temps d’assimiler les enseignements et de développer sa propre compréhension des expériences traversées.
+      La culture énergétique occupera une place centrale dans cette formation.
+      Le yoga, les arts du souffle, le travail de la voix, le mouvement
+      conscient et les pratiques contemplatives nous inviteront à affiner nos
+      facultés de perception, à approfondir la connaissance de nos corps et à
+      cultiver une relation toujours plus subtile aux différentes dimensions de
+      notre être.
 
-      *Le programme présenté constitue la trame initiatique de la formation. L’ordre et la répartition des enseignements, des cérémonies et des activités pourront être ajustés en fonction des conditions météorologiques, des disponibilités des intervenants, des dynamiques du groupe, des impératifs logistiques et du rythme d’intégration des participantes. Certaines activités pourront ainsi être adaptées ou déplacées, dans le respect de la cohérence du parcours et de la qualité des transmissions.*
+
+      Les enseignements prendront également corps à travers les cérémonies, les
+      arts du rituel, les chants, les danses et les rencontres avec les
+      traditions vivantes de Bahia. Des espaces de silence, de contemplation et
+      d’intégration accompagneront cette immersion, laissant à chacune le temps
+      d’assimiler les enseignements et de développer sa propre compréhension des
+      expériences traversées.
+
+
+      *Le programme présenté constitue la trame initiatique de la formation.
+      L’ordre et la répartition des enseignements, des cérémonies et des
+      activités pourront être ajustés en fonction des conditions
+      météorologiques, des disponibilités des intervenants, des dynamiques du
+      groupe, des impératifs logistiques et du rythme d’intégration des
+      participantes. Certaines activités pourront ainsi être adaptées ou
+      déplacées, dans le respect de la cohérence du parcours et de la qualité
+      des transmissions.*
     titres_fond: true
     groups:
       - icon: /images/icones/icone-terre-gold.svg
         title: Premier Portail — La Terre
         items:
-          - "Incarnation · Matière · Racines · Mémoires ancestrales"
-          - "Dimanche 6 février · Accueil des Vénusiennes, installation à Cosmos Wave, cérémonie d’ouverture et danses circulaires avec la communauté de Piracanga."
-          - "Lundi 7 février · Yoga et culture énergétique. Découverte de l’éco-village, cosmologies de la Terre, mystères de l’incarnation et enseignements du premier centre énergétique."
-          - "Mardi 8 février · Rencontre et transmissions avec Nadia et Ramon, du peuple Tupinambá. Exploration des cosmologies indigènes, des savoirs de la forêt et des traditions médicinales."
-          - "Mercredi 9 février · Mystères des lignées, mémoires ancestrales, arts de la prière et de la consécration. Cérémonie du Tabac."
+          - Incarnation · Matière · Racines · Mémoires ancestrales
+          - >-
+            Dimanche 6 février · Accueil des Vénusiennes, installation à Cosmos
+            Wave, cérémonie d’ouverture et danses circulaires avec la communauté
+            de Piracanga.
+          - >-
+            Lundi 7 février · Yoga et culture énergétique. Découverte de
+            l’éco-village, cosmologies de la Terre, mystères de l’incarnation et
+            enseignements du premier centre énergétique.
+          - >-
+            Mardi 8 février · Rencontre et transmissions avec Nadia et Ramon, du
+            peuple Tupinambá. Exploration des cosmologies indigènes, des savoirs
+            de la forêt et des traditions médicinales.
+          - >-
+            Mercredi 9 février · Mystères des lignées, mémoires ancestrales,
+            arts de la prière et de la consécration. Cérémonie du Tabac.
       - icon: /images/icones/icone-eau-gold.svg
         title: Deuxième Portail — L’Eau
         items:
-          - "Sensibilité · Volupté · Fécondité · Création"
-          - "Jeudi 10 février · Yoga, cosmologies aquatiques, intelligence des eaux du corps et enseignements du deuxième centre énergétique. Cérémonie des Eaux et pratiques dans la rivière."
-          - "Vendredi 11 février · Yoga et pratiques psychocorporelles. Mystères du ventre, cycles féminins, arts sacrés de l’intimité, volupté et puissance génératrice."
-          - "Samedi 12 février · Cérémonie du Bufo Alvarius. Bains de plantes, contemplation, silence et intégration."
-          - "Dimanche 13 février · Journée consacrée au silence, à l’intégration, à la biorésonance et aux bains en rivière et dans l’océan. Danses circulaires en soirée."
+          - Sensibilité · Volupté · Fécondité · Création
+          - >-
+            Jeudi 10 février · Yoga, cosmologies aquatiques, intelligence des
+            eaux du corps et enseignements du deuxième centre énergétique.
+            Cérémonie des Eaux et pratiques dans la rivière.
+          - >-
+            Vendredi 11 février · Yoga et pratiques psychocorporelles. Mystères
+            du ventre, cycles féminins, arts sacrés de l’intimité, volupté et
+            puissance génératrice.
+          - >-
+            Samedi 12 février · Cérémonie du Bufo Alvarius. Bains de plantes,
+            contemplation, silence et intégration.
+          - >-
+            Dimanche 13 février · Journée consacrée au silence, à l’intégration,
+            à la biorésonance et aux bains en rivière et dans l’océan. Danses
+            circulaires en soirée.
       - icon: /images/icones/icone-feu-gold.svg
         title: Troisième Portail — Le Feu
         items:
-          - "Force vitale · Souveraineté · Rayonnement · Transmutation"
-          - "Lundi 14 février · Yoga et culture énergétique. Cosmologies solaires, archétypes du Feu, force vitale et enseignements du troisième centre énergétique."
-          - "Mardi 15 février · Yoga, mystères du Soufre et grandes opérations de l’alchimie spirituelle. Cérémonie du Feu sur la plage."
-          - "Mercredi 16 février · Pratiques psychocorporelles et énergétiques. Souveraineté intérieure, volonté, responsabilité, rayonnement et puissance de consécration. Kirtan en soirée."
-          - "Jeudi 17 février · Médecines visionnaires, mystères de la DMT, traditions végétalistes amazoniennes et exploration des états expansés de conscience."
+          - Force vitale · Souveraineté · Rayonnement · Transmutation
+          - >-
+            Lundi 14 février · Yoga et culture énergétique. Cosmologies
+            solaires, archétypes du Feu, force vitale et enseignements du
+            troisième centre énergétique.
+          - >-
+            Mardi 15 février · Yoga, mystères du Soufre et grandes opérations de
+            l’alchimie spirituelle. Cérémonie du Feu sur la plage.
+          - >-
+            Mercredi 16 février · Pratiques psychocorporelles et énergétiques.
+            Souveraineté intérieure, volonté, responsabilité, rayonnement et
+            puissance de consécration. Kirtan en soirée.
+          - >-
+            Jeudi 17 février · Médecines visionnaires, mystères de la DMT,
+            traditions végétalistes amazoniennes et exploration des états
+            expansés de conscience.
       - icon: /images/icones/icone-air-gold.svg
         title: Quatrième Portail — L’Air
         items:
-          - "Souffle · Amour · Rose · Dévotion"
-          - "Vendredi 18 février · Yoga et arts du souffle. Mystères de la Rose, mystique de l’Amour divin, enseignements du quatrième centre énergétique et cérémonie de la Rose."
-          - "Samedi 19 février · Cérémonie de l’Ayahuasca au cœur de la forêt médicinale de Salve Selva."
-          - "Dimanche 20 février · Journée de silence et d’intégration. Biorésonance, bains en rivière et dans l’océan, danses circulaires."
-          - "Lundi 21 février · Rencontre avec Pai Santo Ogum. Transmission autour des cosmologies de l’Umbanda, de ses grandes figures spirituelles et de ses arts cérémoniels. Cérémonie au sein d’un terreiro."
+          - Souffle · Amour · Rose · Dévotion
+          - >-
+            Vendredi 18 février · Yoga et arts du souffle. Mystères de la Rose,
+            mystique de l’Amour divin, enseignements du quatrième centre
+            énergétique et cérémonie de la Rose.
+          - >-
+            Samedi 19 février · Cérémonie de l’Ayahuasca au cœur de la forêt
+            médicinale de Salve Selva.
+          - >-
+            Dimanche 20 février · Journée de silence et d’intégration.
+            Biorésonance, bains en rivière et dans l’océan, danses circulaires.
+          - >-
+            Lundi 21 février · Rencontre avec Pai Santo Ogum. Transmission
+            autour des cosmologies de l’Umbanda, de ses grandes figures
+            spirituelles et de ses arts cérémoniels. Cérémonie au sein d’un
+            terreiro.
       - icon: /images/icones/icone-elements-gold.svg
         title: Cinquième Portail — L’Éther
         items:
-          - "Verbe · Voix · Vibration · Transmission"
-          - "Mardi 22 février · Yoga et culture énergétique. Cosmologies du son, mystères du Verbe créateur et enseignements du cinquième centre énergétique."
-          - "Mercredi 23 février · Arts sacrés de la voix, chants médecine, mantras et mystères de la transmission orale. Kirtan en soirée."
-          - "Jeudi 24 février · Transmission avec Mestra Denise. Immersion dans les arts du Maracatu, les mémoires africaines, les rythmes des tambours, les chants et les danses traditionnelles."
-          - "Vendredi 25 février · Yoga, arts de la parole et de la transmission. Exploration de la résonance, de l’expression et des pratiques vibratoires et énergétiques."
+          - Verbe · Voix · Vibration · Transmission
+          - >-
+            Mardi 22 février · Yoga et culture énergétique. Cosmologies du son,
+            mystères du Verbe créateur et enseignements du cinquième centre
+            énergétique.
+          - >-
+            Mercredi 23 février · Arts sacrés de la voix, chants médecine,
+            mantras et mystères de la transmission orale. Kirtan en soirée.
+          - >-
+            Jeudi 24 février · Transmission avec Mestra Denise. Immersion dans
+            les arts du Maracatu, les mémoires africaines, les rythmes des
+            tambours, les chants et les danses traditionnelles.
+          - >-
+            Vendredi 25 février · Yoga, arts de la parole et de la transmission.
+            Exploration de la résonance, de l’expression et des pratiques
+            vibratoires et énergétiques.
       - icon: /images/icones/icone-vision-gold.svg
         title: Sixième Portail — La Lumière
         items:
-          - "Vision · Conscience · Perception · Mondes oniriques"
-          - "Samedi 26 février · Cérémonie solaire de l’Ayahuasca au cœur de Salve Selva."
-          - "Dimanche 27 février · Silence et intégration. Enseignements du sixième centre énergétique, exploration des mondes oniriques, du langage symbolique, des archétypes et des facultés de perception."
-          - "Lundi 28 février · Rencontre avec une Mãe Santa. Mystères des Orixás, Búzios et traditions divinatoires afro-brésiliennes."
-          - "Mardi 29 février · Carnaval de Bahia. Immersion dans la ferveur des célébrations populaires, la richesse des traditions musicales, des danses et des expressions culturelles, selon les festivités locales."
+          - Vision · Conscience · Perception · Mondes oniriques
+          - >-
+            Samedi 26 février · Cérémonie solaire de l’Ayahuasca au cœur de
+            Salve Selva.
+          - >-
+            Dimanche 27 février · Silence et intégration. Enseignements du
+            sixième centre énergétique, exploration des mondes oniriques, du
+            langage symbolique, des archétypes et des facultés de perception.
+          - >-
+            Lundi 28 février · Rencontre avec une Mãe Santa. Mystères des
+            Orixás, Búzios et traditions divinatoires afro-brésiliennes.
+          - >-
+            Mardi 29 février · Carnaval de Bahia. Immersion dans la ferveur des
+            célébrations populaires, la richesse des traditions musicales, des
+            danses et des expressions culturelles, selon les festivités locales.
       - icon: /images/icones/icone-venus-gold.svg
         title: Septième Portail — La Pure Fréquence
         items:
-          - "Gnose · Union · Consécration · Alchimie spirituelle"
-          - "Mercredi 1er mars · Yoga et culture énergétique. Cosmologies de l’Union, mystères du mariage sacré et enseignements du septième centre énergétique."
-          - "Jeudi 2 mars · Gnose, mystiques de l’Unité, mystères de la conscience et arts de l’alchimie spirituelle. Pratiques énergétiques et contemplatives."
-          - "Vendredi 3 mars · Intégration des enseignements des sept portails, arts de la transmission et de la consécration. Grande célébration vénusienne."
-          - "Samedi 4 mars · Rituel du lever du soleil, cérémonie du Couronnement, clôture de Venus Rivage et départ des Vénusiennes."
+          - Gnose · Union · Consécration · Alchimie spirituelle
+          - >-
+            Mercredi 1er mars · Yoga et culture énergétique. Cosmologies de
+            l’Union, mystères du mariage sacré et enseignements du septième
+            centre énergétique.
+          - >-
+            Jeudi 2 mars · Gnose, mystiques de l’Unité, mystères de la
+            conscience et arts de l’alchimie spirituelle. Pratiques énergétiques
+            et contemplatives.
+          - >-
+            Vendredi 3 mars · Intégration des enseignements des sept portails,
+            arts de la transmission et de la consécration. Grande célébration
+            vénusienne.
+          - >-
+            Samedi 4 mars · Rituel du lever du soleil, cérémonie du
+            Couronnement, clôture de Venus Rivage et départ des Vénusiennes.
     background: clair
     type: schedule
   - hidden: false
     eyebrow: Les voluptés vénusiennes
     title: L’art de jouir de l’existence
-    body: |-
-      S’offrir vingt-huit jours de cette liberté précieuse : vivre pieds nus au rythme du soleil, pratiquer le yoga dans l'or des premières lueurs du jour, consacrer nos journées aux mystères qui nous passionnent, nous abandonner à la caresse des eaux de la rivière, contempler la nuit s’illuminer de milliers de lucioles, voir l’océan scintiller sous nos mouvements, ses eaux constellées de plancton lumineux, chanter dans la lumière déclinante du jour, danser sous les astres et partager ces voluptés au sein d’une tribu de femmes éprises de connaissance et de beauté.
+    body: >-
+      S’offrir vingt-huit jours de cette liberté précieuse : vivre pieds nus au
+      rythme du soleil, pratiquer le yoga dans l'or des premières lueurs du
+      jour, consacrer nos journées aux mystères qui nous passionnent, nous
+      abandonner à la caresse des eaux de la rivière, contempler la nuit
+      s’illuminer de milliers de lucioles, voir l’océan scintiller sous nos
+      mouvements, ses eaux constellées de plancton lumineux, chanter dans la
+      lumière déclinante du jour, danser sous les astres et partager ces
+      voluptés au sein d’une tribu de femmes éprises de connaissance et de
+      beauté.
 
-      Cultiver notre disponibilité à la grâce et à l’extase, raffiner nos sens et préserver cette faculté merveilleuse de nous laisser féconder par la beauté du monde font intimement partie des arts de vivre vénusiens.
 
-      Au gré des rencontres et des réjouissances de Piracanga, les rodas de samba, les concerts, s'embraser dans la chaleur d'un temazcal, invoquer Nana dans un bain de boue, les longues promenades sur les plages sauvages et les arts du mouvement en pleine nature pourront devenir autant d’occasions de nous abandonner aux plaisirs de l’existence.
+      Cultiver notre disponibilité à la grâce et à l’extase, raffiner nos sens
+      et préserver cette faculté merveilleuse de nous laisser féconder par la
+      beauté du monde font intimement partie des arts de vivre vénusiens.
 
-      Nous aurons également le privilège de nous mêler à la grande pulsation du Carnaval brésilien, lorsque le génie créateur de ce peuple s’empare des rues et des corps, que les tambours font vibrer la terre et que les chants, la volupté des danses et l’insolence des couleurs deviennent une immense célébration de l’existence.
 
-      *Puissions-nous cultiver, jusqu’à notre dernier souffle, cette curiosité dévorante, cette ferveur dans l’étude, cette sensualité dans notre relation au monde et cette joie immense d’avoir encore tant de mystères à explorer.*
+      Au gré des rencontres et des réjouissances de Piracanga, les rodas de
+      samba, les concerts, s'embraser dans la chaleur d'un temazcal, invoquer
+      Nana dans un bain de boue, les longues promenades sur les plages sauvages
+      et les arts du mouvement en pleine nature pourront devenir autant
+      d’occasions de nous abandonner aux plaisirs de l’existence.
+
+
+      Nous aurons également le privilège de nous mêler à la grande pulsation du
+      Carnaval brésilien, lorsque le génie créateur de ce peuple s’empare des
+      rues et des corps, que les tambours font vibrer la terre et que les
+      chants, la volupté des danses et l’insolence des couleurs deviennent une
+      immense célébration de l’existence.
+
+
+      *Puissions-nous cultiver, jusqu’à notre dernier souffle, cette curiosité
+      dévorante, cette ferveur dans l’étude, cette sensualité dans notre
+      relation au monde et cette joie immense d’avoir encore tant de mystères à
+      explorer.*
     image: /images/Venus Rivage/Jana - Bain de feuilles femme riant 1.jpg
     image_position: droite
     lettrine: false
@@ -531,21 +655,42 @@ sections:
     lettrine: false
     background: blanc
     type: text
+  - bloc_nom: Gallerie 2
+    hidden: false
+    type: gallery
   - hidden: false
     eyebrow: L’engagement initiatique
     title: La constitution du cercle
-    body: |-
-      La qualité d’une immersion initiatique repose autant sur la profondeur des transmissions que sur la qualité de présence, la maturité et l’engagement des personnes qui y prennent part.
+    body: >-
+      La qualité d’une immersion initiatique repose autant sur la profondeur des
+      transmissions que sur la qualité de présence, la maturité et l’engagement
+      des personnes qui y prennent part.
 
-      **Venus Rivage accueillera exclusivement dix femmes.** Ce choix permet de consacrer à chacune une attention particulière, de préserver la profondeur du travail et d’établir les conditions propices à une transmission de cette envergure.
 
-      Vivre et cheminer ensemble durant près d’un mois requiert une véritable disponibilité intérieure, de l’autonomie, une intelligence relationnelle et une conscience de la responsabilité individuelle au sein du collectif.
+      **Venus Rivage accueillera exclusivement dix femmes.** Ce choix permet de
+      consacrer à chacune une attention particulière, de préserver la profondeur
+      du travail et d’établir les conditions propices à une transmission de
+      cette envergure.
 
-      De cette fécondation mutuelle pourront éclore des alliances, des collaborations et des œuvres communes dont les ramifications s’étendront bien au-delà du Rivage.
 
-      La constitution du cercle fera donc l’objet d’une attention particulière. Chaque candidature donnera lieu à une rencontre individuelle permettant d’échanger sur le parcours, les aspirations et la disposition de chacune à s’engager dans cette formation.
+      Vivre et cheminer ensemble durant près d’un mois requiert une véritable
+      disponibilité intérieure, de l’autonomie, une intelligence relationnelle
+      et une conscience de la responsabilité individuelle au sein du collectif.
 
-      *« Dans le silence d’une graine primordiale sommeille déjà toute la luxuriance de la forêt à venir. »*
+
+      De cette fécondation mutuelle pourront éclore des alliances, des
+      collaborations et des œuvres communes dont les ramifications s’étendront
+      bien au-delà du Rivage.
+
+
+      La constitution du cercle fera donc l’objet d’une attention particulière.
+      Chaque candidature donnera lieu à une rencontre individuelle permettant
+      d’échanger sur le parcours, les aspirations et la disposition de chacune à
+      s’engager dans cette formation.
+
+
+      *« Dans le silence d’une graine primordiale sommeille déjà toute la
+      luxuriance de la forêt à venir. »*
     image: /images/Venus Rivage/Jana - Procession en blanc riviere.jpg
     image_position: droite
     lettrine: false
