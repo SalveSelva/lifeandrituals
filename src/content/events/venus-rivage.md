@@ -177,7 +177,7 @@ sections:
     type: items
   - hidden: false
     images:
-      - /images/venus-rivage/galerie-1/jana-lecture-hamac-jungle.jpg
+      - /images/galeries/Rivage/Gal1/Jana - Sieste hamac palmes.jpg
       - /images/venus-rivage/galerie-1/jana-sentier-jungle.jpg
       - /images/venus-rivage/galerie-1/jana-soin-allongee-feuilles-mains-1.jpg
       - /images/venus-rivage/galerie-1/jana-rituel-bol-eau-foret.jpg
