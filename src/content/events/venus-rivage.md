@@ -194,6 +194,10 @@ sections:
     eyebrow: Traditions vivantes
     title: Bahia — Les racines entremêlées
     body: |-
+      Il y a des terres dont l’histoire, la richesse culturelle et la ferveur spirituelle constituent à elles seules d’immenses territoires de connaissance.
+
+      **La Bahia est de celles-ci.**
+
       À Bahia, les tambours résonnent dans les terreiros, les offrandes sont confiées aux eaux de l’océan, les saints et les divinités sont célébrés dans la danse, le chant, la couleur et toute la sensualité de l’existence.
 
       Les racines spirituelles des peuples indigènes, africains, européens et de bien d’autres horizons s’y sont entremêlées au fil des siècles, donnant naissance à une extraordinaire diversité de rites, de langages symboliques et d’arts de la relation avec l’invisible.
