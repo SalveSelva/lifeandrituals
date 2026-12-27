@@ -284,7 +284,9 @@ sections:
 
       Entre les eaux paisibles du lac, les courants de la rivière et le chant des cascades, une extraordinaire diversité d’espèces végétales et animales participe au grand orchestre de la nature.
 
-      C’est dans l’intimité de cette forêt, au milieu de ses arbres, de ses eaux, de ses présences et de ses mémoires, que nous consacrerons les cérémonies de l’Ayahuasca, au cœur même du règne végétal dont cette médecine est issue. La forêt possède ses propres mystères, ses architectures, ses alliances, ses phénomènes de symbiose et ses innombrables opérations alchimiques. Elle porte en elle des connaissances dont notre humanité commence à peine à mesurer la complexité.
+      C’est dans l’intimité de cette forêt, au milieu de ses arbres, de ses eaux, de ses présences et de ses mémoires, que nous consacrerons les cérémonies de l’Ayahuasca, au cœur même du règne végétal dont cette médecine est issue.
+
+      *La forêt possède ses propres mystères, ses architectures, ses alliances, ses phénomènes de symbiose et ses innombrables opérations alchimiques. Elle porte en elle des connaissances dont notre humanité commence à peine à mesurer la complexité.*
     image: /images/Venus Rivage/Jana - Lecture riviere foret.jpg
     image_position: gauche
     lettrine: false
