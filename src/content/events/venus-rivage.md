@@ -225,7 +225,7 @@ sections:
     numbered: false
     items:
       - image: /images/Jana - Chapelet herbes bougie.jpg
-        title: Nadia & Ramon
+      - title: Nadia & Ramon
         keywords: Peuple Tupinambá
         text: >-
           Une rencontre consacrée aux ancestralités indigènes de Bahia, aux
