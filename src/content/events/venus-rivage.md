@@ -96,21 +96,14 @@ sections:
   - hidden: false
     eyebrow: Médecines
     title: Les grandes médecines de l’incarnation
-    intro: >-
-      Depuis des millénaires, les femmes et les hommes de connaissance de cette
-      humanité explorent les mystères de la conscience au travers d’une
-      extraordinaire diversité de médecines, de disciplines corporelles, de
-      pratiques contemplatives et d’arts cérémoniels.
+    intro: |-
+      Depuis des millénaires, les femmes et les hommes de connaissance explorent les facultés de la conscience humaine à travers les médecines du vivant, les disciplines corporelles, les pratiques contemplatives et les arts cérémoniels.
 
+      De l’intimité que les peuples ont cultivée avec le règne végétal sont nés de vastes corpus de connaissances, des pharmacopées, des cosmologies, des chants médecine, des langages symboliques et des traditions initiatiques d’une immense richesse.
 
-      Que de connaissances les peuples ont acquises dans leur intimité avec le
-      règne végétal ! Que de cosmologies, de chants, de prières, de symboles et
-      de traditions sont nés de cette relation !
+      Une place centrale sera consacrée à l’étude de la DMT, aux états expansés de conscience et aux grandes médecines visionnaires des Amériques, dans leurs dimensions ancestrales, spirituelles et cérémonielles.
 
-
-      Une place majeure sera consacrée à l’étude de la DMT, aux états expansés
-      de conscience et aux grandes médecines qui accompagnent depuis des
-      générations la quête de connaissance des peuples des Amériques.
+      Nous explorerons les voies de la connaissance organique, instinctive et intuitive, les mystères de la mémoire retrouvée, l’intelligence des cadres rituels et l’intégration des expériences visionnaires au sein de notre incarnation.
     image: /images/Venus Rivage/Jana - Mains bol foret.jpg
     numbered: false
     items:
