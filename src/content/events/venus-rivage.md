@@ -193,18 +193,26 @@ sections:
   - hidden: false
     eyebrow: Traditions vivantes
     title: Bahia — Les racines entremêlées
-    body: |-
-      Il y a des terres dont l’histoire, la richesse culturelle et la ferveur spirituelle constituent à elles seules d’immenses territoires de connaissance.
+    body: >-
+      À Bahia, les tambours résonnent dans les terreiros, les offrandes sont
+      confiées aux eaux de l’océan, les saints et les divinités sont célébrés
+      dans la danse, le chant, la couleur et toute la sensualité de l’existence.
 
-      **La Bahia est de celles-ci.**
 
-      À Bahia, les tambours résonnent dans les terreiros, les offrandes sont confiées aux eaux de l’océan, les saints et les divinités sont célébrés dans la danse, le chant, la couleur et toute la sensualité de l’existence.
+      Les racines spirituelles des peuples indigènes, africains, européens et de
+      bien d’autres horizons s’y sont entremêlées au fil des siècles, donnant
+      naissance à une extraordinaire diversité de rites, de langages symboliques
+      et d’arts de la relation avec l’invisible.
 
-      Les racines spirituelles des peuples indigènes, africains, européens et de bien d’autres horizons s’y sont entremêlées au fil des siècles, donnant naissance à une extraordinaire diversité de rites, de langages symboliques et d’arts de la relation avec l’invisible.
 
-      Les Orixás, les Encantados, les figures de la Mère Divine et les mémoires de la forêt habitent cette terre où la dévotion imprègne encore les gestes du quotidien.
+      Les Orixás, les Encantados, les figures de la Mère Divine et les mémoires
+      de la forêt habitent cette terre où la dévotion imprègne encore les gestes
+      du quotidien.
 
-      Au contact de ces traditions vivantes, nous élargirons notre compréhension des grandes cosmologies sacrées, laissant la sagesse des peuples féconder à son tour nos propres arts de vivre.
+
+      Au contact de ces traditions vivantes, nous élargirons notre compréhension
+      des grandes cosmologies sacrées, laissant la sagesse des peuples féconder
+      à son tour nos propres arts de vivre.
     image: /images/Venus Rivage/Jana - Groupe autochtone coiffes plumes.jpg
     image_position: gauche
     lettrine: false
@@ -263,18 +271,44 @@ sections:
   - hidden: false
     eyebrow: Les terres vénusiennes · Cosmos Wave
     title: Piracanga — Un territoire visionnaire de la Nouvelle Ère
-    body: |-
-      Sur la Costa do Cacau, entre forêt tropicale et océan, l’éco-village de Piracanga constitue un lieu d’expérimentation des nouveaux paradigmes de notre humanité.
+    body: >-
+      Sur la Costa do Cacau, entre forêt tropicale et océan, l’éco-village de
+      Piracanga constitue un lieu d’expérimentation des nouveaux paradigmes de
+      notre humanité.
 
-      Cette communauté internationale rassemble des femmes et des hommes engagés dans l’émergence de nouvelles manières de vivre, d’éduquer, de créer et de cultiver leur relation à la conscience.
 
-      Un Eco Village végan et sans alcool, Piracanga incarne une conscience écologique jusque dans les gestes les plus ordinaires du quotidien, depuis l’alimentation jusque dans la création des produits ménagers et cosmétiques. La préservation de la pureté des eaux, de la fertilité des sols et de la biodiversité relève d’une responsabilité collective, chacun se faisant gardien de ce précieux patrimoine vivant.
+      Cette communauté internationale rassemble des femmes et des hommes engagés
+      dans l’émergence de nouvelles manières de vivre, d’éduquer, de créer et de
+      cultiver leur relation à la conscience.
 
-      Séjourner à Piracanga offre le rare privilège d’expérimenter les multiples possibilités de la Nouvelle Ère au sein d’une communauté qui place la créativité, la connaissance de soi et l’intelligence du vivant au fondement de son existence.
 
-      Les sentiers de sable serpentent entre les cocotiers, les colibris peuplent les jardins tropicaux, la rivière épouse les mouvements de l’océan et des kilomètres de plages sauvages bordent ces terres où les mantras, les percussions, les arts et la spiritualité participent à la beauté du quotidien.
+      Un Eco Village végan et sans alcool, Piracanga incarne une conscience
+      écologique jusque dans les gestes les plus ordinaires du quotidien, depuis
+      l’alimentation jusque dans la création des produits ménagers et
+      cosmétiques. La préservation de la pureté des eaux, de la fertilité des
+      sols et de la biodiversité relève d’une responsabilité collective, chacun
+      se faisant gardien de ce précieux patrimoine vivant.
 
-      Le Sanctuaire de Cosmos Wave accueillera dix Vénusiennes en chambres individuelles ou doubles, selon les disponibilités. Au cœur de la végétation tropicale, à quelques minutes à pied de l’océan, ses jardins et ses espaces de transmission et de repos offrent un cadre intime et privilégié, propice à la contemplation autant qu’à la richesse de la vie collective.
+
+      Séjourner à Piracanga offre le rare privilège d’expérimenter les multiples
+      possibilités de la Nouvelle Ère au sein d’une communauté qui place la
+      créativité, la connaissance de soi et l’intelligence du vivant au
+      fondement de son existence.
+
+
+      Les sentiers de sable serpentent entre les cocotiers, les colibris
+      peuplent les jardins tropicaux, la rivière épouse les mouvements de
+      l’océan et des kilomètres de plages sauvages bordent ces terres où les
+      mantras, les percussions, les arts et la spiritualité participent à la
+      beauté du quotidien.
+
+
+      Le Sanctuaire de Cosmos Wave accueillera dix Vénusiennes en chambres
+      individuelles ou doubles, selon les disponibilités. Au cœur de la
+      végétation tropicale, à quelques minutes à pied de l’océan, ses jardins et
+      ses espaces de transmission et de repos offrent un cadre intime et
+      privilégié, propice à la contemplation autant qu’à la richesse de la vie
+      collective.
     image: /images/Venus Rivage/Jana - Lagune plage vue du ciel.jpg
     image_position: droite
     lettrine: false
@@ -283,14 +317,27 @@ sections:
   - hidden: false
     eyebrow: Les terres vénusiennes · Salve Selva
     title: Dix hectares d’Amazonie Atlantique
-    body: |-
-      Salve Selva s’étend sur dix hectares de Mata Atlântica, un territoire consacré à la préservation du vivant, à la régénération de la forêt et à l’exploration des intelligences qui habitent le monde végétal.
+    body: >-
+      Salve Selva s’étend sur dix hectares de Mata Atlântica, un territoire
+      consacré à la préservation du vivant, à la régénération de la forêt et à
+      l’exploration des intelligences qui habitent le monde végétal.
 
-      Entre les eaux paisibles du lac, les courants de la rivière et le chant des cascades, une extraordinaire diversité d’espèces végétales et animales participe au grand orchestre de la nature.
 
-      C’est dans l’intimité de cette forêt, au milieu de ses arbres, de ses eaux, de ses présences et de ses mémoires, que nous consacrerons les cérémonies de l’Ayahuasca, au cœur même du règne végétal dont cette médecine est issue.
+      Entre les eaux paisibles du lac, les courants de la rivière et le chant
+      des cascades, une extraordinaire diversité d’espèces végétales et animales
+      participe au grand orchestre de la nature.
 
-      *La forêt possède ses propres mystères, ses architectures, ses alliances, ses phénomènes de symbiose et ses innombrables opérations alchimiques. Elle porte en elle des connaissances dont notre humanité commence à peine à mesurer la complexité.*
+
+      C’est dans l’intimité de cette forêt, au milieu de ses arbres, de ses
+      eaux, de ses présences et de ses mémoires, que nous consacrerons les
+      cérémonies de l’Ayahuasca, au cœur même du règne végétal dont cette
+      médecine est issue.
+
+
+      *La forêt possède ses propres mystères, ses architectures, ses alliances,
+      ses phénomènes de symbiose et ses innombrables opérations alchimiques.
+      Elle porte en elle des connaissances dont notre humanité commence à peine
+      à mesurer la complexité.*
     image: /images/Venus Rivage/Jana - Lecture riviere foret.jpg
     image_position: gauche
     lettrine: false
