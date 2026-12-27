@@ -356,121 +356,61 @@ sections:
     titres_fond: true
     groups:
       - icon: /images/icones/icone-terre-gold.svg
-        title: Première Mer — La Terre
+        title: Premier Portail — La Terre
         items:
-          - Incarnation · Matière · Racines · Ancestralité
-          - >-
-            Dimanche 6 février · Accueil des Vénusiennes, installation à l’hôtel
-            Cosmos Wave, cérémonie d’ouverture et danses circulaires avec la
-            communauté de Piracanga.
-          - >-
-            Lundi 7 février · Yoga, découverte de l’éco-village, cosmologies de
-            la Terre, mystères de l’incarnation et enseignements du premier
-            centre énergétique.
-          - >-
-            Mardi 8 février · Rencontre et transmissions avec Nadia et Ramon, du
-            peuple Tupinambá. Ancestralités, cosmologies indigènes et médecines.
-          - >-
-            Mercredi 9 février · Lignées, mémoires ancestrales, arts de la
-            prière et de la consécration. Cérémonie du Tabac.
+          - "Incarnation · Matière · Racines · Mémoires ancestrales"
+          - "Dimanche 6 février · Accueil des Vénusiennes, installation à Cosmos Wave, cérémonie d’ouverture et danses circulaires avec la communauté de Piracanga."
+          - "Lundi 7 février · Yoga et culture énergétique. Découverte de l’éco-village, cosmologies de la Terre, mystères de l’incarnation et enseignements du premier centre énergétique."
+          - "Mardi 8 février · Rencontre et transmissions avec Nadia et Ramon, du peuple Tupinambá. Exploration des cosmologies indigènes, des savoirs de la forêt et des traditions médicinales."
+          - "Mercredi 9 février · Mystères des lignées, mémoires ancestrales, arts de la prière et de la consécration. Cérémonie du Tabac."
       - icon: /images/icones/icone-eau-gold.svg
-        title: Deuxième Mer — L’Eau
+        title: Deuxième Portail — L’Eau
         items:
-          - Fluides · Sensualité · Sexualité · Créativité
-          - >-
-            Jeudi 10 février · Yoga, cosmologies aquatiques et enseignements du
-            deuxième centre énergétique. Cérémonie des Eaux et pratiques dans la
-            rivière.
-          - >-
-            Vendredi 11 février · Yoga, mystères du ventre, intelligence des
-            fluides, cycles féminins, sexualité et puissance créatrice.
-            Pratiques psychocorporelles et sensorielles.
-          - >-
-            Samedi 12 février · Cérémonie du Bufo Alvarius. Bains de plantes,
-            silence et intégration.
-          - >-
-            Dimanche 13 février · Journée de silence et d’intégration.
-            Bio-résonance, rivière, océan et danses circulaires en soirée.
+          - "Sensibilité · Volupté · Fécondité · Création"
+          - "Jeudi 10 février · Yoga, cosmologies aquatiques, intelligence des eaux du corps et enseignements du deuxième centre énergétique. Cérémonie des Eaux et pratiques dans la rivière."
+          - "Vendredi 11 février · Yoga et pratiques psychocorporelles. Mystères du ventre, cycles féminins, arts sacrés de l’intimité, volupté et puissance génératrice."
+          - "Samedi 12 février · Cérémonie du Bufo Alvarius. Bains de plantes, contemplation, silence et intégration."
+          - "Dimanche 13 février · Journée consacrée au silence, à l’intégration, à la biorésonance et aux bains en rivière et dans l’océan. Danses circulaires en soirée."
       - icon: /images/icones/icone-feu-gold.svg
-        title: Troisième Mer — Le Feu
+        title: Troisième Portail — Le Feu
         items:
-          - Force vitale · Souveraineté · Rayonnement · Transmutation
-          - >-
-            Lundi 14 février · Yoga, cosmologies solaires, archétypes du Feu et
-            enseignements du troisième centre énergétique.
-          - >-
-            Mardi 15 février · Yoga, grandes opérations de l’alchimie
-            spirituelle. Cérémonie du Feu sur la plage.
-          - >-
-            Mercredi 16 février · Pratiques psychocorporelles et énergétiques,
-            souveraineté, puissance créatrice et arts cérémoniels. Kirtan en
-            soirée.
-          - >-
-            Jeudi 17 février · Médecines visionnaires, DMT, traditions
-            végétalistes amazoniennes et états expansés de conscience.
+          - "Force vitale · Souveraineté · Rayonnement · Transmutation"
+          - "Lundi 14 février · Yoga et culture énergétique. Cosmologies solaires, archétypes du Feu, force vitale et enseignements du troisième centre énergétique."
+          - "Mardi 15 février · Yoga, mystères du Soufre et grandes opérations de l’alchimie spirituelle. Cérémonie du Feu sur la plage."
+          - "Mercredi 16 février · Pratiques psychocorporelles et énergétiques. Souveraineté intérieure, volonté, responsabilité, rayonnement et puissance de consécration. Kirtan en soirée."
+          - "Jeudi 17 février · Médecines visionnaires, mystères de la DMT, traditions végétalistes amazoniennes et exploration des états expansés de conscience."
       - icon: /images/icones/icone-air-gold.svg
-        title: Quatrième Mer — L’Air
+        title: Quatrième Portail — L’Air
         items:
-          - Souffle · Amour · Rose · Dévotion
-          - >-
-            Vendredi 18 février · Yoga, mystères de la Rose, voie des Madeleine
-            et enseignements du quatrième centre énergétique. Cérémonie de la
-            Rose.
-          - Samedi 19 février · Cérémonie de l’Ayahuasca à Salve Selva.
-          - >-
-            Dimanche 20 février · Journée de silence et d’intégration.
-            Bio-résonance, rivière, océan et danses circulaires.
-          - >-
-            Lundi 21 février · Rencontre avec Pai Santo Ogum. Enseignements et
-            cérémonie d’Umbanda au sein d’un terreiro.
+          - "Souffle · Amour · Rose · Dévotion"
+          - "Vendredi 18 février · Yoga et arts du souffle. Mystères de la Rose, mystique de l’Amour divin, enseignements du quatrième centre énergétique et cérémonie de la Rose."
+          - "Samedi 19 février · Cérémonie de l’Ayahuasca au cœur de la forêt médicinale de Salve Selva."
+          - "Dimanche 20 février · Journée de silence et d’intégration. Biorésonance, bains en rivière et dans l’océan, danses circulaires."
+          - "Lundi 21 février · Rencontre avec Pai Santo Ogum. Transmission autour des cosmologies de l’Umbanda, de ses grandes figures spirituelles et de ses arts cérémoniels. Cérémonie au sein d’un terreiro."
       - icon: /images/icones/icone-elements-gold.svg
-        title: Cinquième Mer — L’Éther
+        title: Cinquième Portail — L’Éther
         items:
-          - Verbe · Voix · Vibration · Transmission
-          - >-
-            Mardi 22 février · Yoga, cosmologies du son, Verbe créateur et
-            enseignements du cinquième centre énergétique.
-          - >-
-            Mercredi 23 février · Arts de la voix, chants de médecine, mantras
-            et traditions de transmission orale. Kirtan en soirée.
-          - >-
-            Jeudi 24 février · Transmission avec Mestra Denise. Maracatu,
-            ancestralités africaines, tambours, chants et danses.
-          - >-
-            Vendredi 25 février · Yoga, arts de la parole et de la transmission.
-            Pratiques vibratoires et énergétiques.
+          - "Verbe · Voix · Vibration · Transmission"
+          - "Mardi 22 février · Yoga et culture énergétique. Cosmologies du son, mystères du Verbe créateur et enseignements du cinquième centre énergétique."
+          - "Mercredi 23 février · Arts sacrés de la voix, chants médecine, mantras et mystères de la transmission orale. Kirtan en soirée."
+          - "Jeudi 24 février · Transmission avec Mestra Denise. Immersion dans les arts du Maracatu, les mémoires africaines, les rythmes des tambours, les chants et les danses traditionnelles."
+          - "Vendredi 25 février · Yoga, arts de la parole et de la transmission. Exploration de la résonance, de l’expression et des pratiques vibratoires et énergétiques."
       - icon: /images/icones/icone-vision-gold.svg
-        title: Sixième Mer — La Lumière
+        title: Sixième Portail — La Lumière
         items:
-          - Vision · Conscience · Perception · Rêves
-          - Samedi 26 février · Cérémonie solaire de l’Ayahuasca à Salve Selva.
-          - >-
-            Dimanche 27 février · Journée de silence et d’intégration.
-            Exploration des mondes oniriques, des symboles et des archétypes.
-          - >-
-            Lundi 28 février · Rencontre avec une Mãe Santa. Búzios, Orixás et
-            arts divinatoires afro-brésiliens.
-          - >-
-            Mardi 29 février · Carnaval. Immersion dans les célébrations, les
-            musiques, les danses et les traditions populaires de Bahia, selon
-            les festivités locales.
+          - "Vision · Conscience · Perception · Mondes oniriques"
+          - "Samedi 26 février · Cérémonie solaire de l’Ayahuasca au cœur de Salve Selva."
+          - "Dimanche 27 février · Silence et intégration. Enseignements du sixième centre énergétique, exploration des mondes oniriques, du langage symbolique, des archétypes et des facultés de perception."
+          - "Lundi 28 février · Rencontre avec une Mãe Santa. Mystères des Orixás, Búzios et traditions divinatoires afro-brésiliennes."
+          - "Mardi 29 février · Carnaval de Bahia. Immersion dans la ferveur des célébrations populaires, la richesse des traditions musicales, des danses et des expressions culturelles, selon les festivités locales."
       - icon: /images/icones/icone-venus-gold.svg
-        title: Septième Mer — La Pure Fréquence
+        title: Septième Portail — La Pure Fréquence
         items:
-          - Gnose · Union · Consécration · Alchimie spirituelle
-          - >-
-            Mercredi 1er mars · Yoga, cosmologies de l’Union, mystères du
-            mariage sacré et enseignements du septième centre énergétique.
-          - >-
-            Jeudi 2 mars · Gnose, sciences de la conscience et arts de
-            l’alchimie spirituelle. Pratiques contemplatives et énergétiques.
-          - >-
-            Vendredi 3 mars · Intégration des enseignements des Sept Mers, arts
-            de la transmission et de l’accompagnement. Grande célébration
-            vénusienne.
-          - >-
-            Samedi 4 mars · Rituel du lever du soleil, cérémonie du
-            Couronnement, clôture de Venus Rivage et départ des Vénusiennes.
+          - "Gnose · Union · Consécration · Alchimie spirituelle"
+          - "Mercredi 1er mars · Yoga et culture énergétique. Cosmologies de l’Union, mystères du mariage sacré et enseignements du septième centre énergétique."
+          - "Jeudi 2 mars · Gnose, mystiques de l’Unité, mystères de la conscience et arts de l’alchimie spirituelle. Pratiques énergétiques et contemplatives."
+          - "Vendredi 3 mars · Intégration des enseignements des sept portails, arts de la transmission et de la consécration. Grande célébration vénusienne."
+          - "Samedi 4 mars · Rituel du lever du soleil, cérémonie du Couronnement, clôture de Venus Rivage et départ des Vénusiennes."
     background: clair
     type: schedule
   - hidden: false
