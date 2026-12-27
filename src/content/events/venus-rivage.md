@@ -352,7 +352,7 @@ sections:
 
       Les enseignements prendront également corps à travers les cérémonies, les arts du rituel, les chants, les danses et les rencontres avec les traditions vivantes de Bahia. Des espaces de silence, de contemplation et d’intégration accompagneront cette immersion, laissant à chacune le temps d’assimiler les enseignements et de développer sa propre compréhension des expériences traversées.
 
-      *Le programme présenté constitue la trame initiatique de la formation. L’ordre et la répartition des enseignements, des cérémonies et des activités pourront être ajustés en fonction des conditions météorologiques, des disponibilités des intervenants, des dynamiques du groupe, des impératifs logistiques et du rythme d’intégration des participantes. Certaines activités pourront ainsi être adaptées ou déplacées, dans le respect de la cohérence du parcours et de la qualité des transmissions.*
+      *Le programme présenté constitue la trame initiatique de la formation. L’ordre et la répartition des enseignements, des cérémonies et des activités pourront être ajustés en fonction des conditions météorologiques, des disponibilités des intervenants, des dynamiques du groupe, des impératifs logistiques et du rythme d’intégration des participantes. Certaines activités pourront ainsi être adaptées ou déplacées, dans le respect de la cohérence du parcours et de la qualité des transmissions. Les cérémonies avec médecines visionnaires demeurent facultatives. Leur déroulement tiendra compte des contre-indications individuelles, des conditions de sécurité et des temps nécessaires à la préparation, à la récupération et à l’intégration.*
     titres_fond: true
     groups:
       - icon: /images/icones/icone-terre-gold.svg
