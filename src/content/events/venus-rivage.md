@@ -175,7 +175,8 @@ sections:
       bio-résonance et l’exploration des mondes oniriques.
     background: blanc
     type: items
-  - hidden: false
+  - bloc_nom: Gallerie 1
+    hidden: false
     images:
       - /images/galeries/Rivage/Gal1/Jana - Sieste hamac palmes.jpg
       - /images/venus-rivage/galerie-1/jana-sentier-jungle.jpg
@@ -186,10 +187,10 @@ sections:
       - /images/venus-rivage/galerie-1/jana-autel-bougies-bord-riviere.jpg
       - /images/venus-rivage/galerie-1/jana-cercle-femmes-main-dans-la-main.jpg
       - /images/venus-rivage/galerie-1/jana-cercle-de-parole-bord-riviere.jpg
-      - /images/venus-rivage/galerie-1/jana-vue-aerienne-maisons-foret.jpg
-      - /images/venus-rivage/galerie-1/jana-offrandes-encens-paniers.jpg
       - /images/venus-rivage/galerie-1/jana-mains-cheveux-dos-tatouage.jpg
+      - /images/venus-rivage/galerie-1/jana-vue-aerienne-maisons-foret.jpg
       - /images/venus-rivage/galerie-1/jana-sourire-chapeau-sentier-foret.jpg
+      - /images/venus-rivage/galerie-1/jana-offrandes-encens-paniers.jpg
     type: gallery
   - hidden: false
     eyebrow: Traditions vivantes
