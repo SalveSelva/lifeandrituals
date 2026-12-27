@@ -357,8 +357,8 @@ sections:
       - /images/venus-rivage/galerie-2/jana-tasse-sur-balustrade.jpg
       - /images/venus-rivage/galerie-2/jana-prosternation-rituel-colliers.jpg
       - /images/venus-rivage/galerie-2/jana-femme-robe-rose-arbre-geant.jpg
-      - /images/venus-rivage/galerie-2/jana-danse-femmes-sous-paillote.jpg
       - /images/venus-rivage/galerie-2/jana-collier-cauris.jpg
+      - /images/venus-rivage/galerie-2/jana-danse-femmes-sous-paillote.jpg
       - /images/venus-rivage/galerie-2/jana-embouchure-riviere-vue-du-ciel.jpg
       - /images/venus-rivage/galerie-2/jana-bain-de-plantes-sur-la-tete.jpg
       - /images/venus-rivage/galerie-2/jana-bouquet-herbes-rituel.jpg
