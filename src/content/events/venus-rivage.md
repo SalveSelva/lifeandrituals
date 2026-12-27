@@ -345,25 +345,14 @@ sections:
     type: text
   - hidden: false
     title: Les Sept Mers — L’architecture initiatique
-    intro: >-
-      Chaque élément fera l’objet de quatre journées d’immersion durant
-      lesquelles nous approfondirons une partie des connaissances traversées au
-      cours des treize lunes.
+    intro: |-
+      À chacun des sept portails seront consacrées quatre journées d’immersion, durant lesquelles nous approfondirons les savoirs vénusiens transmis au fil des treize lunes, à travers l’expérimentation, la pratique et le développement de notre connaissance sensible.
 
+      La culture énergétique occupera une place centrale dans cette formation. Le yoga, les arts du souffle, le travail de la voix, le mouvement conscient et les pratiques contemplatives nous inviteront à affiner nos facultés de perception, à approfondir la connaissance de nos corps et à cultiver une relation toujours plus subtile aux différentes dimensions de notre être.
 
-      Les enseignements seront ponctués de cérémonies, de pratiques corporelles
-      et énergétiques, de rencontres, de chants, de danses, de silences et de
-      temps d’intégration.
+      Les enseignements prendront également corps à travers les cérémonies, les arts du rituel, les chants, les danses et les rencontres avec les traditions vivantes de Bahia. Des espaces de silence, de contemplation et d’intégration accompagneront cette immersion, laissant à chacune le temps d’assimiler les enseignements et de développer sa propre compréhension des expériences traversées.
 
-
-      *Ce programme est donné à titre indicatif. La répartition des
-      enseignements, des cérémonies, des rencontres et des différentes activités
-      pourra évoluer au fil de l’immersion, selon les dynamiques du groupe, les
-      disponibilités des intervenants, les conditions météorologiques et les
-      opportunités que nous offrira cette terre. Les cérémonies avec médecines
-      visionnaires demeurent facultatives. Leur déroulement tiendra compte des
-      contre-indications individuelles, des conditions de sécurité et des temps
-      nécessaires à la préparation, à la récupération et à l’intégration.*
+      *Le programme présenté constitue la trame initiatique de la formation. L’ordre et la répartition des enseignements, des cérémonies et des activités pourront être ajustés en fonction des conditions météorologiques, des disponibilités des intervenants, des dynamiques du groupe, des impératifs logistiques et du rythme d’intégration des participantes. Certaines activités pourront ainsi être adaptées ou déplacées, dans le respect de la cohérence du parcours et de la qualité des transmissions.*
     titres_fond: true
     groups:
       - icon: /images/icones/icone-terre-gold.svg
