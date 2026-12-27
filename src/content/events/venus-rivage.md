@@ -177,18 +177,15 @@ sections:
     type: items
   - hidden: false
     images:
-      - /images/27659e93.webp
-      - /images/f60ac979.webp
-      - /images/0c90c0c5.webp
-      - /images/df6b059f.webp
-      - /images/221e7ad2.webp
-      - /images/f2079790.webp
-      - /images/bb2bc8e5.webp
-      - /images/6f1f75d0.webp
-      - /images/2e660a64.webp
-      - /images/bd523f79.webp
-      - /images/697a6198.webp
-      - /images/0c80d420.webp
+      - /images/venus-rivage/galerie-1/jana-lecture-hamac-jungle.jpg
+      - /images/venus-rivage/galerie-1/jana-sentier-jungle.jpg
+      - /images/venus-rivage/galerie-1/jana-soin-allongee-feuilles-mains-1.jpg
+      - /images/venus-rivage/galerie-1/jana-rituel-bol-eau-foret.jpg
+      - /images/venus-rivage/galerie-1/jana-riviere-foret-vue-du-ciel.jpg
+      - /images/venus-rivage/galerie-1/jana-souffle-sur-nid-de-braise.jpg
+      - /images/venus-rivage/galerie-1/jana-autel-bougies-bord-riviere.jpg
+      - /images/venus-rivage/galerie-1/jana-cercle-femmes-main-dans-la-main.jpg
+      - /images/venus-rivage/galerie-1/jana-cercle-de-parole-bord-riviere.jpg
     type: gallery
   - hidden: false
     eyebrow: Traditions vivantes
