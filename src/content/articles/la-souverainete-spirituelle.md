@@ -5,10 +5,10 @@ brouillon: false
 categorie: Venus Rivage
 couverture: /images/Articles/Jana - Priere devant autel bougies.jpg
 resume: >-
-  Recevoir une médecine, être initiée à ses mystères, être autorisée à la
-  consacrer, puis à la transmettre : quatre étapes bien distinctes. Une
-  réflexion de Jana Yana sur la liberté et la responsabilité dans la recherche
-  spirituelle.
+  Cultiver sa souveraineté spirituelle, c’est exercer sa liberté de conscience,
+  développer son discernement et assumer la responsabilité de ses arts et de
+  ses transmissions. Une réflexion de Jana Yana sur la maturité spirituelle et
+  le respect des lignées.
 offre: src/content/events/venus-rivage.md
 auteur: Jana Yana
 seo_description: >-
