@@ -225,7 +225,7 @@ sections:
     numbered: false
     items:
       - image: /images/Jana - Chapelet herbes bougie.jpg
-      - title: Nadia & Ramon
+        title: Nadia & Ramon
         keywords: Peuple Tupinambá
         text: >-
           Une rencontre consacrée aux ancestralités indigènes de Bahia, aux
@@ -344,6 +344,29 @@ sections:
     type: text
   - bloc_nom: Gallerie 2
     hidden: false
+    images:
+      - /images/venus-rivage/galerie-2/jana-femme-fleurs-pont-jungle.jpg
+      - /images/venus-rivage/galerie-2/jana-femme-flottant-dans-riviere.jpg
+      - /images/venus-rivage/galerie-2/jana-preparation-herbes-bassines.jpg
+      - /images/venus-rivage/galerie-2/jana-yoga-arbre-plage-coucher-soleil.jpg
+      - /images/venus-rivage/galerie-2/jana-trois-femmes-riviere-tissu.jpg
+      - /images/venus-rivage/galerie-2/jana-statuette-iemanja-barque.jpg
+      - /images/venus-rivage/galerie-2/jana-silhouettes-groupe-coucher-soleil.jpg
+      - /images/venus-rivage/galerie-2/jana-soin-autochtone-coiffe-plumes.jpg
+      - /images/venus-rivage/galerie-2/jana-soin-en-groupe-noir-et-blanc-1.jpg
+      - /images/venus-rivage/galerie-2/jana-tasse-sur-balustrade.jpg
+      - /images/venus-rivage/galerie-2/jana-prosternation-rituel-colliers.jpg
+      - /images/venus-rivage/galerie-2/jana-femme-robe-rose-arbre-geant.jpg
+      - /images/venus-rivage/galerie-2/jana-danse-femmes-sous-paillote.jpg
+      - /images/venus-rivage/galerie-2/jana-collier-cauris.jpg
+      - /images/venus-rivage/galerie-2/jana-embouchure-riviere-vue-du-ciel.jpg
+      - /images/venus-rivage/galerie-2/jana-bain-de-plantes-sur-la-tete.jpg
+      - /images/venus-rivage/galerie-2/jana-bouquet-herbes-rituel.jpg
+      - /images/venus-rivage/galerie-2/jana-cercle-sur-plage-ciel-dore.jpg
+      - /images/venus-rivage/galerie-2/jana-ceremonie-nocturne-femmes-assises.jpg
+      - /images/venus-rivage/galerie-2/jana-bol-eau-sur-visage.jpg
+      - /images/venus-rivage/galerie-2/jana-cercle-femmes-guitare-etreinte.jpg
+      - /images/venus-rivage/galerie-2/jana-femme-endormie-moustiquaire.jpg
     type: gallery
   - hidden: false
     title: Les Sept Mers — L’architecture initiatique
