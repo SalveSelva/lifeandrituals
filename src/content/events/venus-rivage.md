@@ -352,8 +352,8 @@ sections:
       - /images/venus-rivage/galerie-2/jana-trois-femmes-riviere-tissu.jpg
       - /images/venus-rivage/galerie-2/jana-statuette-iemanja-barque.jpg
       - /images/venus-rivage/galerie-2/jana-silhouettes-groupe-coucher-soleil.jpg
-      - /images/venus-rivage/galerie-2/jana-soin-autochtone-coiffe-plumes.jpg
       - /images/venus-rivage/galerie-2/jana-soin-en-groupe-noir-et-blanc-1.jpg
+      - /images/venus-rivage/galerie-2/jana-soin-autochtone-coiffe-plumes.jpg
       - /images/venus-rivage/galerie-2/jana-tasse-sur-balustrade.jpg
       - /images/venus-rivage/galerie-2/jana-prosternation-rituel-colliers.jpg
       - /images/venus-rivage/galerie-2/jana-femme-robe-rose-arbre-geant.jpg
