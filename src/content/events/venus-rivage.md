@@ -359,7 +359,8 @@ sections:
       - /images/venus-rivage/galerie-2/jana-silhouettes-groupe-coucher-soleil.jpg
       - /images/venus-rivage/galerie-2/jana-soin-en-groupe-noir-et-blanc-1.jpg
       - /images/venus-rivage/galerie-2/jana-soin-autochtone-coiffe-plumes.jpg
-      - /images/venus-rivage/galerie-2/jana-tasse-sur-balustrade.jpg
+      - /images/Jana - Ronde mer coucher soleil.jpg
+      - /images/Jana - Femme assise rideaux blancs.jpg
       - /images/venus-rivage/galerie-2/jana-prosternation-rituel-colliers.jpg
       - /images/venus-rivage/galerie-2/jana-femme-robe-rose-arbre-geant.jpg
       - /images/venus-rivage/galerie-2/jana-collier-cauris.jpg
@@ -372,6 +373,9 @@ sections:
       - /images/venus-rivage/galerie-2/jana-bol-eau-sur-visage.jpg
       - /images/venus-rivage/galerie-2/jana-cercle-femmes-guitare-etreinte.jpg
       - /images/venus-rivage/galerie-2/jana-femme-endormie-moustiquaire.jpg
+      - /images/Jana - Etirement shala jungle.jpg
+      - /images/Jana - Feu de camp plage nuit.jpg
+      - /images/Jana - Groupe en file dans riviere.jpg
     type: gallery
   - hidden: false
     title: Les Sept Mers — L’architecture initiatique
