@@ -414,42 +414,18 @@ sections:
     background: clair
     type: schedule
   - hidden: false
-    eyebrow: Et bien entendu, à la joie !
+    eyebrow: Les voluptés vénusiennes
     title: L’art de jouir de l’existence
-    body: >-
-      Car il serait tout de même dommage d’étudier les mystères de Vénus et d’en
-      oublier l’art de jouir de l’existence…
+    body: |-
+      S’offrir vingt-huit jours de cette liberté précieuse : vivre pieds nus au rythme du soleil, pratiquer le yoga dans l'or des premières lueurs du jour, consacrer nos journées aux mystères qui nous passionnent, nous abandonner à la caresse des eaux de la rivière, contempler la nuit s’illuminer de milliers de lucioles, voir l’océan scintiller sous nos mouvements, ses eaux constellées de plancton lumineux, chanter dans la lumière déclinante du jour, danser sous les astres et partager ces voluptés au sein d’une tribu de femmes éprises de connaissance et de beauté.
 
+      Cultiver notre disponibilité à la grâce et à l’extase, raffiner nos sens et préserver cette faculté merveilleuse de nous laisser féconder par la beauté du monde font intimement partie des arts de vivre vénusiens.
 
-      S’offrir vingt-huit jours pour vivre pieds nus, pratiquer le yoga aux
-      premières lueurs du jour, étudier ce qui nous passionne, chanter jusqu’à
-      la nuit, danser sous les étoiles, se baigner dans les eaux de la rivière,
-      s’émerveiller devant la beauté du monde et partager tout cela avec des
-      femmes animées par une même ferveur.
+      Au gré des rencontres et des réjouissances de Piracanga, les rodas de samba, les concerts, s'embraser dans la chaleur d'un temazcal, invoquer Nana dans un bain de boue, les longues promenades sur les plages sauvages et les arts du mouvement en pleine nature pourront devenir autant d’occasions de nous abandonner aux plaisirs de l’existence.
 
+      Nous aurons également le privilège de nous mêler à la grande pulsation du Carnaval brésilien, lorsque le génie créateur de ce peuple s’empare des rues et des corps, que les tambours font vibrer la terre et que les chants, la volupté des danses et l’insolence des couleurs deviennent une immense célébration de l’existence.
 
-      Les arts vénusiens nous invitent aussi à cultiver notre disponibilité à la
-      beauté, à raffiner nos sens, à éveiller notre intelligence esthétique et à
-      retrouver cette faculté extraordinaire que nous possédons de nous laisser
-      féconder par la vie.
-
-
-      Au gré des rencontres et des festivités de Piracanga, des rodas de samba,
-      des concerts, des saunas, des bains de boue, un temazcal, des activités
-      sportives et des excursions pourront venir ponctuer notre aventure.
-
-
-      Notre séjour coïncidera également avec l’un des grands moments de
-      célébration collective du Brésil : le Carnaval. Quelle merveilleuse
-      occasion de découvrir la puissance créatrice de ce peuple, la richesse de
-      ses expressions musicales, l’exubérance de ses couleurs et cette
-      générosité avec laquelle il sait célébrer la vie !
-
-
-      *Puissions-nous cultiver, jusqu’à notre dernier souffle, cette curiosité
-      dévorante, cette ferveur dans l’étude, cette sensualité dans notre
-      relation au monde et cette joie immense d’avoir encore tant de mystères à
-      explorer.*
+      *Puissions-nous cultiver, jusqu’à notre dernier souffle, cette curiosité dévorante, cette ferveur dans l’étude, cette sensualité dans notre relation au monde et cette joie immense d’avoir encore tant de mystères à explorer.*
     image: /images/Venus Rivage/Jana - Bain de feuilles femme riant 1.jpg
     image_position: droite
     lettrine: false
