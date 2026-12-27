@@ -125,6 +125,7 @@ components:
             type: object
             list: true
             fields:
+              - { name: image, label: "Photo (facultative, format portrait 4:5 conseillé)", type: image }
               - { name: title, label: "Titre", type: string }
               - { name: keywords, label: "Mots-clés", type: string }
               - { name: text, label: "Texte", type: text }

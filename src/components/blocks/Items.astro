@@ -10,7 +10,8 @@ const { b } = Astro.props;
     {b.image && <img class="illus" src={b.image} alt="" loading="lazy" />}
     <ol class:list={['grille', b.numbered && 'numerotee']}>
       {b.items?.map((x: any) => (
-        <li>
+        <li class:list={[x.image && 'avec-photo']}>
+          {x.image && <img class="photo" src={x.image} alt={x.title ?? ''} loading="lazy" />}
           <h3>{x.title}</h3>
           {x.keywords && <p class="mots">{x.keywords}</p>}
           <div set:html={md(x.text)} />
@@ -28,5 +29,8 @@ const { b } = Astro.props;
   .grille li { counter-increment: n; border-top: 1px solid color-mix(in srgb, var(--c-or) 45%, transparent); padding-top: 18px; }
   .numerotee li::before { content: counter(n); display: block; font-family: var(--f-titre); font-size: 52px; color: var(--c-or); line-height: 1; margin-bottom: 8px; }
   h3 { margin-bottom: 6px; }
+  /* Photo facultative d'une rubrique : portrait 4:5 au-dessus du titre. */
+  .photo { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; margin-bottom: 18px; }
+  .grille li.avec-photo { border-top: 0; padding-top: 0; }
   .mots { font-size: var(--t-petit); letter-spacing: .1em; text-transform: uppercase; color: var(--c-or); margin-bottom: 10px; }
 </style>
