@@ -51,7 +51,6 @@ const fullTitle = title === 'Accueil' ? site.name : `${title} | ${site.name}`;
               {categories.map((c) => (
                 <a class="categorie" href={lienCategorie(c.nom)} aria-current={path === lienCategorie(c.nom) ? 'page' : undefined}>
                   <span class="nom">{c.nom}</span>
-                  {c.accroche && <span class="accroche">{c.accroche}</span>}
                 </a>
               ))}
               {aLaUne.length > 0 && (
