@@ -535,31 +535,20 @@ sections:
     background: blanc
     type: text
   - hidden: false
-    eyebrow: Une sororité de dix femmes
-    title: Dix Vénusiennes sur le Rivage des Origines
-    body: >-
-      Dix femmes, dix histoires, dix univers de connaissance, dix manières
-      singulières d’incarner les enseignements de Vénus.
+    eyebrow: L’engagement initiatique
+    title: La constitution du cercle
+    body: |-
+      La qualité d’une immersion initiatique repose autant sur la profondeur des transmissions que sur la qualité de présence, la maturité et l’engagement des personnes qui y prennent part.
 
+      **Venus Rivage accueillera exclusivement dix femmes.** Ce choix permet de consacrer à chacune une attention particulière, de préserver la profondeur du travail et d’établir les conditions propices à une transmission de cette envergure.
 
-      Quelle richesse que de réunir durant un mois des femmes qui auront
-      consacré treize lunes à l’exploration des mêmes mystères, chacune les
-      ayant alchimisés au travers de sa propre existence, de ses expériences, de
-      ses arts et de sa vocation.
+      Vivre et cheminer ensemble durant près d’un mois requiert une véritable disponibilité intérieure, de l’autonomie, une intelligence relationnelle et une conscience de la responsabilité individuelle au sein du collectif.
 
+      De cette fécondation mutuelle pourront éclore des alliances, des collaborations et des œuvres communes dont les ramifications s’étendront bien au-delà du Rivage.
 
-      De ces rencontres peuvent naître des amitiés, des alliances, des
-      collaborations, des créations et des œuvres dont nous ne soupçonnons pas
-      encore l’existence.
+      La constitution du cercle fera donc l’objet d’une attention particulière. Chaque candidature donnera lieu à une rencontre individuelle permettant d’échanger sur le parcours, les aspirations et la disposition de chacune à s’engager dans cette formation.
 
-
-      **Venus Rivage accueillera dix femmes exclusivement.**
-
-
-      L’admission se fera au travers d’une rencontre préalable, afin d’établir
-      ensemble les conditions nécessaires à cette immersion et de nous assurer
-      de la disponibilité de chacune à s’engager pleinement dans cette aventure
-      initiatique.
+      *« Dans le silence d’une graine primordiale sommeille déjà toute la luxuriance de la forêt à venir. »*
     image: /images/Venus Rivage/Jana - Procession en blanc riviere.jpg
     image_position: droite
     lettrine: false
