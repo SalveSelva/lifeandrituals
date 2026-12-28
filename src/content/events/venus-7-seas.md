@@ -216,18 +216,26 @@ sections:
     hidden: false
     title: Vénus, un principe d'intelligence du vivant
     intro: >-
-      La lignée vénusienne est une voie de connaissance du féminin qui traverse
-      les cultures, les civilisations et les médecines. Elle reconnaît Vénus
-      comme un principe d'intelligence du vivant, une force d'harmonisation, de
-      cohésion, de dévotion, de création et de relation. Dans cette école, Vénus
-      est étudiée et incarnée comme :
+      La lignée vénusienne puise ses connaissances dans les grandes cosmologies,
+      les traditions médicinales et les voies initiatiques qui, à travers les
+      millénaires, ont exploré les mystères du Féminin divin. Vénus y incarne
+      une intelligence primordiale, une puissance d’attraction, de cohésion, de
+      génération et de transmutation à l’œuvre dans la matière et la conscience.
+
+
+      Au sein du Temple Vénusien, nous étudions Vénus à travers ses grandes
+      expressions :
     items:
-      - Principe de régulation émotionnelle
-      - Intelligence du corps sensible
-      - Axe de relation juste
-      - Force de création et de guérison
-      - Archétype de souveraineté incarnée
-      - Matrice de beauté fonctionnelle et structurante
+      - L’intelligence matricielle du vivant et les mystères de l’incarnation
+      - La puissance érotique et les forces de création et de manifestation.
+      - L’alchimie des polarités et les mystères de l’Union sacrée.
+      - Les facultés de perception, de guérison et de transmutation.
+      - La maîtrise des forces instinctives, émotionnelles et énergétiques.
+      - La souveraineté spirituelle et les arts du pouvoir créateur.
+      - Les mystères de la Mère Divine et de l’Épouse de Dieu.
+      - >-
+        La beauté comme expression de l’intelligence et de l’architecture du
+        vivant.
     button_label: Je prends la mer avec vous
     button_url: "#invest"
     background: clair
