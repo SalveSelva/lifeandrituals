@@ -3,8 +3,12 @@
 // et réutilisée partout où ce bloc est placé.
 import bio from '../../data/bio.json';
 import { md } from '../../lib/md';
+import Signature from '../Signature.astro';
 const { b = {} } = Astro.props;
 const short = b.short === true;
+// Signature sous le texte : réglée une fois dans « Biographie de Jana », masquable bloc par bloc.
+const { signature, signature_image } = bio as any;
+const signee = !b.signature_hidden && (signature === 'police' || (signature === 'image' && signature_image));
 ---
 <section class="section fond-blanc">
   <div class="conteneur grille">
@@ -13,7 +17,9 @@ const short = b.short === true;
       <p class="surtitre">{bio.eyebrow}</p>
       <h2>{bio.title}</h2>
       <p class="signature">{bio.name} <span>· {bio.role}</span></p>
-      {short ? <><p>{bio.short}</p><p><a class="bouton contour" href="/jana-yana">Lire la suite</a></p></> : <div set:html={md(bio.body)} />}
+      {short ? <p>{bio.short}</p> : <div set:html={md(bio.body)} />}
+      {signee && <p class="signature-bio"><Signature author={bio.name} mode={signature} image={signature_image} /></p>}
+      {short && <p><a class="bouton contour" href="/jana-yana">Lire la suite</a></p>}
     </div>
   </div>
 </section>
@@ -22,5 +28,7 @@ const short = b.short === true;
   img { width: 100%; position: sticky; top: 100px; }
   .signature { font-family: var(--f-titre); font-size: 28px; color: var(--c-prune); }
   .signature span { font-size: 18px; font-style: italic; }
+  .signature-bio { margin: 32px 0; line-height: 1; }
+  .signature-bio + p { margin-top: 48px; }
   @media (max-width: 820px) { .grille { grid-template-columns: 1fr; } img { position: static; max-width: 420px; } }
 </style>
