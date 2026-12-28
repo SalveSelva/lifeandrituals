@@ -107,24 +107,26 @@ sections:
     type: quotes
   - bloc_nom: Une vie d'études
     hidden: false
-    title: Une vie d’études et de manifestations du grand mystère
+    title: Une vie d’études et de manifestations du Grand Mystère
     body: >-
-      Venus in the Seven Seas est née d'un corpus de vie, de traversées réelles,
-      de recherches approfondies et de transmissions reçues sur plusieurs
-      continents.
+      Venus Odyssée — In the Seven Seas est née de quinze années de traversées
+      initiatiques, de recherches passionnées et de transmissions reçues sur
+      plusieurs continents, au cœur de traditions millénaires.
 
 
-      Elle est le fruit de plus de 15 années de pratique, d'étude, d'immersions,
-      de cercles, de rituels, de travail clinique, de guidance et de formation
-      auprès de femmes, de thérapeutes, de médecins traditionnels, de curanderas
-      et curanderos, de chamanes, et de communautés vivantes.
+      Elle est le fruit d’années d’études, d’immersions médicinales, de cercles,
+      de rituels, d’accompagnements thérapeutiques et d’initiations auprès de
+      maîtres spirituels, de femmes et d’hommes de médecine, de thérapeutes, de
+      médecins traditionnels, de végétalistes, de curanderas et curanderos, de
+      chamanes et de communautés gardiennes de savoirs ancestraux.
 
 
-      C'est une école structurée, progressive, exigeante, conçue pour former des
-      femmes capables de tenir un espace thérapeutique, lire un corps,
-      accompagner un processus, reconnaître les dynamiques psychiques et
-      énergétiques, respecter les rythmes du vivant et incarner une posture
-      professionnelle juste et mature.
+      Les enseignements du Temple Vénusien puisent dans cette immensité de
+      connaissances pour approfondir l’intelligence du corps, la compréhension
+      des dynamiques psychiques et énergétiques, la lecture des mondes subtils,
+      la maîtrise des arts cérémoniels et thérapeutiques, ainsi que l’art
+      d’accompagner l’être humain dans les différentes dimensions de son
+      existence et les grands passages de son incarnation.
     lettrine: false
     background: blanc
     type: text
