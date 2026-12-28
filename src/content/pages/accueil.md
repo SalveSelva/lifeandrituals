@@ -36,7 +36,13 @@ sections:
   title: Les prochaines traversées
   background: clair
 - type: bio
+  bloc_nom: Biographie
   short: true
+  eyebrow: "Transmission incarnée"
+  title: "Je transmets depuis l'expérience directe"
+  image: /images/0dbda75f.webp
+  body: |-
+    Praticienne chamanique et thérapeute transpersonnelle, Jana accompagne les passages de vie, les mues et les quêtes de vision avec une grande sensibilité. Une présence incarnée, une écoute fine du visible et de l'invisible.
 - type: instagram
   title: Sur Instagram
 - type: contact
