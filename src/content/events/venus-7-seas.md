@@ -919,7 +919,7 @@ sections:
         author: Clarissa Pinkola Estés
     background: clair
     type: quotes
-  - bloc_nom: De l’étude à la manifestation
+  - bloc_nom: De l’étude à l'incarnation
     hidden: false
     anchor: manifestation
     title: De l’étude à la manifestation
@@ -931,7 +931,7 @@ sections:
       d’incorporer.
 
 
-      L’école prend aujourd’hui racine en Bahia, entre l’océan de Piracanga et
+      Le temple prend aujourd’hui racine en Bahia, entre l’océan de Piracanga et
       les terres médicinales de Salve Selva, au cœur de la Forêt Atlantique.
       Elle se déploie en ligne sur treize lunes et se prolonge, pour celles qui
       le souhaitent, par un mois d’immersion initiatique au Brésil, où les
