@@ -1212,48 +1212,8 @@ sections:
         author: Adrienne Rich
     background: clair
     type: quotes
-  - bloc_nom: Chaque journée
+  - bloc_nom: Bouton
     hidden: false
-    title: Chaque journée, rythmée par le corps et la respiration
-    items:
-      - Yoga quotidien
-      - Chants
-      - Kirtan
-      - Cercles de transmission
-      - Travail énergétique & bio-résonance
-      - Cérémonies
-      - Intégration & silence
-    outro: >-
-      Les participantes seront hébergées en chambre double avec salle de bain
-      privée, dans un espace simple et confortable ouvert sur la nature,
-      permettant de vivre l'immersion dans de bonnes conditions tout en restant
-      proche de la terre.
-
-
-      Pendant un mois, la vie devient elle-même la formation.
-
-
-      On apprend à écouter les plantes.
-
-      À préparer les espaces cérémoniels.
-
-      À guider les rituels.
-
-      À travailler avec les éléments.
-
-      À reconnaître les mouvements subtils de l'énergie et de la conscience.
-
-
-      Et puis, comme souvent au Brésil, la fin du voyage ne se termine pas dans
-      la fermeture… Elle s'ouvre dans la célébration. Car cette immersion se
-      conclura au moment où le pays entier entre dans une grande explosion de
-      couleurs, de musique et de vie. Le Carnaval.
-
-
-      Après les diètes, les silences, les cérémonies et les profondeurs
-      traversées… le corps retrouve la danse, le rire et la célébration de la
-      vie. Comme un rappel puissant que la spiritualité n'est pas une fuite du
-      monde. Elle est une manière d'habiter la vie pleinement.
     button_label: Réserver ma place dans l'Odyssée
     button_url: "#invest"
     background: blanc
