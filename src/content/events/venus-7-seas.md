@@ -67,21 +67,23 @@ sections:
       L’étude des sagesses anciennes, l’incarnation des connaissances, la
       maîtrise des arts du féminin.
     body: >-
-      Venus in the Seven Seas est une école de formation longue dédiée à la
-      lignée vénusienne. Une école pensée pour former des femmes solides,
-      incarnées, cultivées, capables de travailler avec l'humain dans toutes ses
-      dimensions : corporelle, émotionnelle, énergétique, symbolique,
-      relationnelle et spirituelle.
+      Venus Odyssée — In the Seven Seas est une formation initiatique de treize
+      lunes consacrée aux Arts, aux Mystères et aux Sciences du Féminin, à
+      l’expansion de la conscience et à l’incarnation de la Gnose.
 
 
-      Elle s'adresse à toutes les femmes qui souhaitent étudier et pratiquer
-      pour leur vie personnelle, ainsi que se mettre au service. Elle s'adresse
-      également aux thérapeutes, psychologues, médecins, nutritionnistes,
-      artistes, accompagnantes, soignantes, chercheuses, femmes engagées dans
-      les métiers du soin, de la relation, de la transformation et de l'art du
-      mieux-vivre, ainsi qu'à toutes celles qui sentent que leur pratique
-      actuelle demande à être approfondie, enrichie, reliée à une sagesse plus
-      vaste, plus ancienne, plus incarnée.
+      Cette transmission s’adresse aux femmes habitées par la soif de
+      connaissance, désireuses d’approfondir les mystères de leur propre
+      incarnation, d’œuvrer à leurs guérisons personnelles, de développer leurs
+      facultés de perception et de création et d’explorer les multiples
+      dimensions de leur nature féminine. Elle s'adresse à toutes les femmes qui
+      souhaitent étudier et pratiquer pour leur vie personnelle, ainsi que se
+      mettre au service. Elle s'adresse également aux thérapeutes, psychologues,
+      médecins, nutritionnistes, artistes, accompagnantes, soignantes,
+      chercheuses, femmes engagées dans les métiers du soin, de la relation, de
+      la transformation et de l'art du mieux-vivre, ainsi qu'à toutes celles qui
+      sentent que leur pratique actuelle demande à être approfondie, enrichie,
+      reliée à une sagesse plus vaste, plus ancienne, plus incarnée.
     image: /images/5cc43e05.webp
     image_position: gauche
     video: https://youtu.be/_Agq8BKHTbk
