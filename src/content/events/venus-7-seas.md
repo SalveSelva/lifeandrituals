@@ -402,7 +402,6 @@ sections:
   - bloc_nom: Avis Facebook · Elles ont croisé la route de Jana
     hidden: false
     eyebrow: Elles en parlent
-    title: Ce que la rencontre avec Jana a changé
     images:
       - /images/temoignages/fb-johanna.webp
       - /images/temoignages/fb-mayte.webp
