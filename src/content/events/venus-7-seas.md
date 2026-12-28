@@ -1184,37 +1184,6 @@ sections:
       de pouvoir être transmises ou pratiquées auprès d’autrui.
     background: sable
     type: items
-  - bloc_nom: Dates et Lieu
-    hidden: false
-    numbered: false
-    items:
-      - title: Dates
-        keywords: 6 février — 4 mars 2028
-        text: Du dimanche au samedi, 28 jours en présentiel
-      - title: Lieu
-        keywords: Cosmos Wave
-        text: Éco-village de Piracanga, Bahia, Brésil
-      - title: Groupe
-        keywords: 12 femmes
-        text: Accueillies via un processus d'alignement et de rencontre préalable
-      - title: Rythme
-        keywords: 4 jours par portail
-        text: >-
-          Chaque portail de la formation est traversé pendant quatre jours
-          complets
-    outro: >-
-      Un mois entier pour sortir du rythme ordinaire du monde et entrer dans une
-      autre cadence, celle des éléments, des rituels et de la présence. L'accès
-      à cette expérience est volontairement limité à 12 femmes, afin de
-      préserver la profondeur du travail et la qualité du groupe.
-
-
-      Durant ces quatre semaines, chaque portail de la formation sera traversé
-      pendant quatre jours complets, permettant d'explorer les enseignements de
-      manière lente, incarnée et intégrée. Chaque portail ouvrira plusieurs
-      cérémonies, certaines avec les plantes, d'autres sans.
-    background: sable
-    type: items
   - bloc_nom: Gallerie 4
     hidden: false
     images:
@@ -1243,28 +1212,6 @@ sections:
         author: Adrienne Rich
     background: clair
     type: quotes
-  - bloc_nom: Les plantes, des alliées vivantes
-    hidden: false
-    title: Les plantes, des alliées vivantes
-    items:
-      - Tabac
-      - Rose
-      - Ruda
-      - Incilius Alvarius
-      - Ayahuasca
-    outro: >-
-      Les plantes ne seront pas abordées comme des substances, mais comme des
-      alliées vivantes, des intelligences végétales avec lesquelles nous
-      apprenons à entrer en relation. Il y aura des diètes avec la rose et
-      d'autres plantes maîtresses, des bains de plantes, des cueillettes dans la
-      forêt, des préparations rituelles.
-
-
-      Les traditions rencontrées dans cette terre — Tupinambá, Umbanda et
-      d'autres lignées vivantes du Brésil — viendront nourrir certains rites
-      initiatiques.
-    background: clair
-    type: list
   - bloc_nom: Chaque journée
     hidden: false
     title: Chaque journée, rythmée par le corps et la respiration
