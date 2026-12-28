@@ -411,117 +411,129 @@ sections:
     type: captures
   - bloc_nom: Le temple vénusien
     hidden: false
-    title: Le Temple vénusien
+    title: Le Temple Vénusien
     subtitle: 13 lunes · 7 mers · Une année de transmission
     body: >-
       Il est temps de reprendre la mer et de partir à la rencontre de cet
-      immense héritage féminin dispersé à travers les siècles, les continents,
-      les temples, les mythologies, les traditions populaires, les lignées
-      spirituelles et les gestes les plus simples de la vie quotidienne.
+      immense héritage féminin disséminé à travers les millénaires, les
+      continents, les temples, les mythologies, les traditions populaires, les
+      lignées spirituelles et jusque dans les gestes les plus intimes de nos
+      existences.
 
 
-      Tout ce que les femmes ont observé, inventé, célébré, protégé, transmis,
-      parfois caché, parfois oublié, et dont nous pouvons aujourd’hui encore
-      retrouver les traces dans nos corps, dans nos cycles, dans notre manière
-      d’aimer, de créer, de prendre soin, de jouir, de prier, de donner
-      naissance, de traverser la mort et de nous tenir en relation avec le
-      vivant.
+      Tout ce que les femmes ont observé, découvert, inventé, célébré, protégé
+      et transmis, parfois tenu secret, parfois tombé dans l’oubli, et dont nous
+      pouvons aujourd’hui encore retrouver les empreintes dans nos corps, dans
+      nos cycles, dans nos manières d’aimer, de créer, de guérir, de jouir, de
+      prier, de donner naissance, de traverser la mort et d’entretenir notre
+      alliance avec le vivant.
 
 
-      Venus Odyssée est née de cette fascination et de quinze années passées à
-      chercher, voyager, étudier, expérimenter et rassembler des fragments venus
-      de mondes qui ne se rencontrent pas toujours : les anciennes cosmologies
-      et les connaissances contemporaines, les pratiques énergétiques et
-      somatiques, les mythes et les archétypes, les plantes et les éléments, les
-      arts du rituel, le travail du corps, de la voix, du souffle et du
-      mouvement, la psychologie, les cycles féminins, les traditions
-      initiatiques et les innombrables manières dont les êtres humains ont
-      tenté, partout sur cette Terre, de donner une forme au Mystère.
+      Venus Odyssée est née de cette fascination dévorante et de quinze années
+      passées à voyager, à étudier, à recevoir des initiations et à rassembler
+      les fragments d’un savoir dispersé aux quatre coins du monde : les
+      cosmologies ancestrales et les sciences contemporaines, les pratiques
+      énergétiques et somatiques, les mythes et les archétypes, les plantes et
+      les éléments, les arts du rituel, du corps, de la voix, du souffle et du
+      mouvement, les sciences de la psyché, les cycles féminins et les
+      innombrables manières dont les êtres humains, depuis la nuit des temps,
+      interrogent l’origine, la nature et les mystères de leur existence.
 
 
-      Je n’ai jamais eu envie d’en faire un enseignement figé, encore moins une
-      nouvelle manière de dire aux femmes ce qu’elles devraient être. J’ai voulu
-      créer un Temple suffisamment vaste pour que toutes ces connaissances
-      puissent se rencontrer, être étudiées avec curiosité et discernement, mais
-      aussi traversées, pratiquées, goûtées, chantées, dansées, ritualisées,
-      laissées entrer dans le corps, bouleverser nos anciennes cartes et devenir
-      matière vivante.
+      J’ai voulu créer un Temple suffisamment vaste pour que toutes ces
+      connaissances puissent se rencontrer, être étudiées avec passion,
+      curiosité et discernement, mais aussi traversées, pratiquées, goûtées,
+      chantées, dansées et ritualisées. Un Temple au sein duquel chaque femme
+      demeure libre d’interroger les représentations du féminin dont elle a
+      hérité, de s’aventurer au-delà de ses propres croyances, de découvrir des
+      facultés insoupçonnées et de donner à ses initiations une expression
+      profondément singulière.
 
 
       C’est ainsi qu’est née cette Odyssée : treize lunes pour naviguer à
-      travers sept grands territoires de l’expérience féminine, en suivant le
-      mouvement des éléments, du corps énergétique et de ses centres, des
-      archétypes, des mythes et des passages qui jalonnent une vie de femme.
+      travers sept grands territoires de l’expérience féminine, en suivant les
+      correspondances entre les éléments, les centres énergétiques, les
+      puissances archétypales, les grandes mythologies et les métamorphoses qui
+      jalonnent une vie de femme.
 
 
-      Nous partirons de la Terre, des racines, des ancêtres et de ce qui nous
-      donne un corps et une place dans le monde ; nous entrerons dans les Eaux
-      du désir, de la créativité, du plaisir et du mouvement ; nous
-      rencontrerons le Feu, la volonté, la puissance et les forces de
-      transformation ; puis le cœur, le souffle, la voix, la vision et, peu à
-      peu, ces territoires plus vastes où l’expérience intime rejoint quelque
-      chose de beaucoup plus ancien que nous.
+      Nous partirons de la Terre, des racines, des ancêtres et des forces qui
+      nous donnent un corps et une place dans le monde ; nous plongerons dans
+      les Eaux matricielles du désir, de la volupté, de la sexualité et de la
+      création ; nous rencontrerons le Feu, la volonté, la puissance et les
+      forces de transmutation ; puis viendront les mystères du cœur, du souffle,
+      du Verbe, de la vision, de la Lumière et de la Pure Fréquence, jusqu’aux
+      confins de ce que nos sens ordinaires nous permettent d’appréhender.
 
 
-      Chaque mer ouvre un monde et chacune demande du temps, parce qu’il ne
-      s’agit pas de collectionner des concepts ni de survoler des traditions
-      magnifiques en quelques heures. Pendant une année, nous allons pouvoir
-      lire et étudier, pratiquer ensemble, recevoir des transmissions, chanter,
-      bouger, méditer, créer des rituels, observer ce qui se transforme dans
-      notre quotidien, revenir sur ce qui résiste, partager ce qui s’ouvre et
-      laisser chaque enseignement trouver sa propre profondeur dans la réalité
-      de nos vies.
+      Chaque Mer ouvre un monde dont l’exploration requiert du temps, de la
+      discipline et de la profondeur. Durant une année, nous aurons le privilège
+      de consacrer une partie de notre existence à l’étude, de recevoir des
+      transmissions, de pratiquer ensemble, de chanter, de méditer, de composer
+      nos rituels, d’observer ce qui se transforme dans notre quotidien, de
+      revenir sur ce qui résiste et d’explorer ce qui s’ouvre. Nous pourrons
+      ainsi éprouver la portée des enseignements au-delà des heures que nous
+      leur consacrons, dans les circonstances les plus diverses de nos vies.
 
 
-      Au fil des années, des centaines de femmes sont entrées dans cet univers
-      et l’ont transformé avec moi. Certaines étaient au commencement d’un
-      chemin intérieur, d’autres étaient déjà thérapeutes, artistes, médecins,
-      enseignantes, mères, chercheuses, praticiennes ou femmes de médecine.
+      Au fil des années, des centaines de femmes ont franchi les portes du
+      Temple et participé, par la singularité de leurs parcours, à son
+      évolution. Certaines venaient recevoir leurs premières initiations,
+      d’autres étaient déjà thérapeutes, artistes, médecins, enseignantes,
+      mères, chercheuses, praticiennes ou femmes de médecine.
 
 
-      C’est aussi ce mélange que j’aime profondément dans le Temple : nous
-      n’avons pas besoin d’avoir la même histoire, le même âge, la même culture,
-      les mêmes croyances ni la même manière d’habiter notre féminité pour nous
-      asseoir ensemble autour d’un savoir, l’éprouver depuis l’endroit où nous
-      sommes et nous laisser surprendre par ce qu’une autre femme peut nous
-      apprendre du monde.
+      Toute la richesse de cette assemblée vénusienne réside aussi dans la
+      diversité de nos âges, de nos cultures, de nos histoires, de nos croyances
+      et de nos manières d’habiter notre féminité. Quelle extraordinaire
+      aventure humaine que de nous réunir autour d’un même savoir, de l’éprouver
+      depuis des expériences radicalement différentes et de découvrir tout ce
+      qu’une autre femme peut nous apprendre du monde auquel nous appartenons !
 
 
       Venus Odyssée — In the Seven Seas est aujourd’hui la grande traversée des
-      Arts du Temple Vénusien, une année pour aller beaucoup plus loin dans ce
-      que nous croyons déjà connaître du féminin et retrouver l’immense plaisir
-      d’étudier le Mystère sans avoir besoin de le réduire.
+      Arts du Temple Vénusien, une année pour aller infiniment plus loin dans ce
+      que nous croyons déjà connaître du féminin et renouer avec cette immense
+      volupté de l’étude, cette ivresse de la découverte qui, à mesure que nous
+      pénétrons les secrets d’un univers, nous en révèle de nouveaux.
 
 
-      Les Sept Mers de Venus Odyssée suivent une cartographie du corps et de la
-      conscience que nous allons parcourir pendant treize lunes, depuis les
-      territoires les plus terrestres de notre incarnation jusqu’aux espaces les
-      plus subtils de la perception.
+      Les Sept Mers dessinent une cartographie du corps et de la conscience,
+      depuis les fondements telluriques de notre incarnation jusqu’aux
+      manifestations les plus subtiles de la perception.
 
 
-      Elles rencontrent les sept grands centres énergétiques sans les réduire à
-      une lecture simplifiée des chakras, parce qu’autour de chacun d’eux
-      viennent se rassembler des mythes, des archétypes, des déesses, des
-      éléments, des organes, des âges de la vie, des mémoires, des savoirs
-      traditionnels, des pratiques corporelles et énergétiques, des questions
-      psychologiques, des rituels et des expériences humaines qui se répondent
-      parfois à des milliers de kilomètres et de siècles de distance.
+      Bien au-delà des lectures conventionnelles des chakras, chacun des sept
+      grands centres énergétiques ouvre sur une véritable constellation de
+      savoirs, où se rencontrent des mythes, des archétypes, des divinités
+      féminines, des éléments, des organes, des âges de la vie, des mémoires,
+      des pratiques corporelles et énergétiques, des dynamiques psychiques, des
+      rituels et des phénomènes de conscience dont les correspondances défient
+      parfois les distances géographiques et les chronologies de notre histoire.
 
 
-      Nous naviguerons dans cette immense matière sans chercher à faire entrer
-      toutes les traditions dans une seule vérité. J’aime au contraire leurs
-      différences, leurs contradictions, les endroits où elles se rencontrent
-      mystérieusement et ceux où elles racontent le monde d’une manière
-      absolument singulière. Nous irons regarder, étudier, expérimenter,
-      comparer, pratiquer et laisser chacune de ces cartes agrandir la nôtre.
+      Nous explorerons cette immensité en préservant la singularité des
+      traditions rencontrées, en étudiant leurs différences, leurs
+      contradictions, les endroits où elles se rejoignent mystérieusement et
+      ceux où elles nous livrent des interprétations radicalement différentes du
+      monde. Chacune possède son propre génie, ses langages, ses symboles, ses
+      manières d’interroger l’invisible et d’appréhender les lois de
+      l’existence. Quelle liberté que de pouvoir étudier cette pluralité de
+      sagesses, confronter leurs enseignements, expérimenter leurs pratiques et
+      laisser ces découvertes renouveler notre compréhension du réel !
 
 
-      Chaque mer deviendra ainsi un territoire d’étude autant qu’un territoire
-      d’expérience, dans l’incarnation de nos vies quotidiennes, que notre œuvre
-      de tisserande continue à travailler dans les jours qui suivent, entrer
-      dans nos relations, nos choix, nos rêves, notre créativité, notre manière
-      d’habiter le corps et, certainement, déplacer quelque chose que nous
-      pensions immuable et figé.
+      Chaque Mer deviendra ainsi un espace de recherche et d’expérimentation
+      dont les enseignements continueront à œuvrer dans nos relations, nos
+      choix, nos rêves, notre créativité, nos vocations et notre manière
+      d’habiter le corps, venant parfois bouleverser ce que nous pensions
+      immuable.
+
+
+      Et c’est peut-être là l’une des plus fascinantes dimensions de notre œuvre
+      de tisserandes : découvrir qu’à mesure que nous renouons les fils de cet
+      immense héritage féminin, nous participons nous-mêmes à son évolution, à
+      sa transmission et à l’écriture de son histoire.
     lettrine: true
     background: clair
     type: text
