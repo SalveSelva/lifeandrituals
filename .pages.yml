@@ -253,6 +253,7 @@ components:
           - { name: decor_bas, label: "Décor en bas du bloc (SVG ou image, facultatif)", type: image }
           - { name: decor_taille, label: "Taille des décors", type: select, options: { values: [petite, moyenne, grande] } }
           - { name: short, label: "Version courte avec « Lire la suite »", type: boolean }
+          - { name: signature_hidden, label: "Cacher la signature dans ce bloc (elle se règle dans « Biographie de Jana »)", type: boolean }
       - name: people
         label: "Personnes (intervenantes)"
         fields:
@@ -602,3 +603,5 @@ content:
       - { name: image, label: "Portrait", type: image }
       - { name: short, label: "Version courte (accueil)", type: text }
       - { name: body, label: "Version complète", type: text }
+      - { name: signature, label: "Signature sous le texte (aucune, police manuscrite ou image)", type: select, options: { values: [aucune, police, image] } }
+      - { name: signature_image, label: "Image de signature (PNG transparent), si Signature = image", type: image }
