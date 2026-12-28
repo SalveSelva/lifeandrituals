@@ -189,23 +189,26 @@ sections:
     eyebrow: Une formation de treize lunes
     title: Au rythme des lunes, des cycles et des métamorphoses
     body: >-
-      La formation se déploie sur treize lunes, un cycle complet respectant les
-      rythmes biologiques, émotionnels et neurologiques de l'intégration
-      profonde.
+      La formation se déploie sur treize lunes, au rythme des cycles de la
+      nature et des grandes métamorphoses du vivant, dans le respect des rythmes
+      biologiques, émotionnels et neurologiques de l’intégration profonde.
 
 
-      Treize lunes pour traverser, assimiler, incarner, transformer, affiner.
-      Treize lunes pour former non seulement des compétences, mais une présence
-      souveraine.
+      Treize lunes pour étudier, expérimenter et alchimiser les connaissances,
+      en éprouver la sagesse au creuset de notre propre existence et les
+      incorporer progressivement à nos arts.
 
 
-      Le temps long permet une transformation réelle, stable, intégrée dans la
-      vie quotidienne, la pratique professionnelle, les relations, le corps et
-      la conscience.
+      Le temps long offre à chaque enseignement l’espace nécessaire pour prendre
+      racine, féconder notre conscience, transformer notre relation au monde et
+      trouver son expression dans notre vie personnelle, nos relations, nos
+      créations et nos pratiques professionnelles.
 
 
-      Chaque lune ouvre un axe précis de la lignée vénusienne, articulé autour
-      de la médecine du corps, de la conscience, du féminin et de la relation.
+      Chaque lune nous ouvre un nouveau territoire de connaissance au sein du
+      Temple Vénusien, dont les enseignements s’articulent autour des sept
+      éléments, des sept centres de conscience et des grands mystères du féminin
+      incarné.
     lettrine: false
     background: blanc
     type: text
