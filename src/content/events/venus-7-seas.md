@@ -280,49 +280,63 @@ sections:
     eyebrow: Les médecines transmises
     title: Une médecine vénusienne intégrée, archétypale, transversale
     intro: >-
-      *« Ce travail ne sépare pas les médecines. Il les relie, les incarne, les
-      fait dialoguer dans le corps et la conscience, comme une seule
-      intelligence du vivant. »*
+      *« Ce travail relie les médecines de différentes traditions entre elles,
+      les incarne, les fait dialoguer dans le corps et la conscience, comme une
+      seule intelligence du vivant. »*
 
 
-      La formation transmet une médecine vénusienne telle qu'elle se retrouve
-      dans toutes les traditions du monde, au-delà des cultures, des noms et des
-      formes. La transmission s'appuie notamment sur :
+      La formation explore les différentes expressions de la médecine vénusienne
+      à travers les grandes traditions du monde, au-delà des cultures, des noms
+      et des formes. La transmission s’appuie notamment sur :
     items:
       - >-
-        la médecine de la Rose, sous toutes ses formes : plante, élixir, parfum,
-        symbole, fréquence, cœur
+        La médecine de la Rose sous toutes ses formes : plante, élixir, parfum,
+        symbole, fréquence et mystères du cœur.
       - >-
-        la médecine du Tabac : axe, prière, parole, protection, tenue des
-        espaces
+        La médecine du Tabac : axe, prière, parole, protection et tenue des
+        espaces cérémoniels.
       - >-
-        la médecine végétale : plantes, fleurs, racines, résines, huiles,
-        élixirs
-      - le miel comme médecine de régénération, de lien et de douceur vivante
+        Les médecines végétales : plantes, fleurs, racines, résines, huiles et
+        élixirs.
+      - Les médecines du miel et les mystères des abeilles sacrées.
       - >-
-        les fleurs comme enseignement de la cyclicité, de l'ouverture et du
-        retrait
-      - les rituels vivants et cérémonies
-      - les mudras, gestes symboliques et langages du corps
-      - le travail des chakras et de la circulation énergétique
-      - le yoga comme voie d'incarnation et de présence
-      - le tantra comme médecine de relation, de conscience et de maturité
-      - la sexualité consciente comme force de vie et de création
-      - le corps sensible, le souffle, la voix et le mouvement
-      - la psychologie profonde, la psyché et les dynamiques émotionnelles
-      - la mémoire des lignées, transgénérationnelle et cellulaire
-      - le monde invisible, les champs subtils et les plans de conscience
-      - les éléments et les élémentaux
-      - la roue de médecine et les grandes matrices du vivant
-      - les géométries sacrées comme langage d'organisation du réel
-      - "les cycles : lunaires, menstruels, saisonniers, vitaux, initiatiques"
-      - la relation à la Terre, au vivant, aux eaux, au feu, à l'air
-      - la présence, l'axe et la souveraineté incarnée
+        Les fleurs comme enseignement de la cyclicité, de l’ouverture, du
+        retrait et des métamorphoses du vivant.
+      - Les arts du rituel, de la cérémonie et de la consécration.
+      - Les mudras, les gestes sacrés et les langages symboliques du corps.
+      - L’architecture des chakras et les arts de la circulation énergétique.
+      - Le yoga comme voie d’incarnation et de présence.
+      - Le tantra comme médecine de relation, de conscience et de dévotion.
+      - >-
+        La sexualité consciente, la puissance érotique et les forces de
+        création.
+      - >-
+        L’intelligence du corps sensible, les arts du souffle, de la voix et du
+        mouvement.
+      - >-
+        La psychologie profonde, les mystères de la psyché et les dynamiques
+        émotionnelles
+      - >-
+        Les mémoires des lignées, les héritages transgénérationnels et les
+        empreintes corporelles.
+      - >-
+        Les mondes invisibles, les champs subtils et les différents plans de
+        conscience.
+      - Les éléments et les élémentaux.
+      - La roue de médecine et les grandes matrices du vivant.
+      - >-
+        Les géométries sacrées comme langage symbolique de l’architecture du
+        réel.
+      - Les cycles lunaires, menstruels, saisonniers, vitaux et initiatiques.
+      - La relation à la Terre, au vivant et aux forces de la nature.
+      - La maîtrise de la présence, de l’axe et de la souveraineté incarnée.
     outro: >-
-      Toutes ces médecines sont transmises dans une approche unifiée, incarnée,
-      non folklorique, destinée aux femmes engagées dans les métiers du soin, de
-      la psychologie, de la médecine, de la nutrition, de l'art, de
-      l'accompagnement et de la transmission.
+      Toutes ces médecines sont transmises dans une approche unifiée, incarnée
+      et non folklorique, destinée à toutes les femmes désireuses d’œuvrer à
+      leurs guérisons personnelles, d’approfondir leurs connaissances et
+      d’enrichir leurs arts, ainsi qu’aux femmes engagées dans les métiers du
+      soin, de la psychologie, de la médecine, de la nutrition, de l’art, de
+      l’accompagnement et de la transmission.
     background: blanc
     type: list
   - bloc_nom: Axes de formation
