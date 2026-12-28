@@ -1,23 +1,24 @@
 ---
-// Biographie de Jana : écrite une seule fois dans « Réglages → Biographie »
-// et réutilisée partout où ce bloc est placé.
+// Biographie de Jana : chaque bloc a son propre texte, sans effet sur les autres pages.
+// Un champ laissé vide reprend le texte commun de « Biographie de Jana » (bio.json).
 import bio from '../../data/bio.json';
 import { md } from '../../lib/md';
 import Signature from '../Signature.astro';
 const { b = {} } = Astro.props;
 const short = b.short === true;
+const texte = b.body || (short ? bio.short : bio.body);
 // Signature sous le texte : réglée une fois dans « Biographie de Jana », masquable bloc par bloc.
 const { signature, signature_image } = bio as any;
 const signee = !b.signature_hidden && (signature === 'police' || (signature === 'image' && signature_image));
 ---
 <section class="section fond-blanc">
   <div class="conteneur grille">
-    <img src={bio.image} alt={bio.name} loading="lazy" />
+    <img src={b.image || bio.image} alt={bio.name} loading="lazy" />
     <div>
-      <p class="surtitre">{bio.eyebrow}</p>
-      <h2>{bio.title}</h2>
+      <p class="surtitre">{b.eyebrow || bio.eyebrow}</p>
+      <h2>{b.title || bio.title}</h2>
       <p class="signature">{bio.name} <span>· {bio.role}</span></p>
-      {short ? <p>{bio.short}</p> : <div set:html={md(bio.body)} />}
+      <div set:html={md(texte)} />
       {signee && <p class="signature-bio"><Signature author={bio.name} mode={signature} image={signature_image} /></p>}
       {short && <p><a class="bouton contour" href="/jana-yana">Lire la suite</a></p>}
     </div>
