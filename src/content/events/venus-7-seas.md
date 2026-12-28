@@ -937,13 +937,6 @@ sections:
       le souhaitent, par un mois d’immersion initiatique au Brésil, où les
       enseignements prennent toute leur dimension charnelle, rituelle et
       vivante.
-
-
-      Libre dans ma recherche, dévouée à mes maîtres et à mes lignées, gardienne
-      de ce qui m’a été confié et éternellement élève devant le grand Mystère.
-
-
-      Jana Yana
     lettrine: false
     background: clair
     type: text
