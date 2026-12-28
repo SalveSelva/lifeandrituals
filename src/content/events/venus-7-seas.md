@@ -1212,12 +1212,6 @@ sections:
         author: Adrienne Rich
     background: clair
     type: quotes
-  - bloc_nom: Bouton
-    hidden: false
-    button_label: Réserver ma place dans l'Odyssée
-    button_url: "#invest"
-    background: blanc
-    type: list
   - bloc_nom: Gallerie 5
     hidden: false
     images:
@@ -1268,6 +1262,8 @@ sections:
       - >-
         Un cercle vivant pendant treize lunes, avec des espaces de partage, de
         pratique et d’intégration entre les rencontres.
+    button_label: Réserver ma place dans l'Odyssée
+    button_url: "#invest"
     background: clair
     type: list
   - bloc_nom: Citation L’âme est comme un château
