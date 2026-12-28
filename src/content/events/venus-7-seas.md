@@ -1218,15 +1218,6 @@ sections:
     button_url: "#invest"
     background: blanc
     type: list
-  - bloc_nom: Citation L’âme est comme un château
-    hidden: false
-    items:
-      - text: >-
-          « L’âme est comme un château tout entier fait de diamant ou de cristal
-          très clair, dans lequel il y a de nombreuses demeures. »
-        author: Thérèse d’Ávila, Le Château intérieur
-    background: clair
-    type: quotes
   - bloc_nom: Gallerie 5
     hidden: false
     images:
@@ -1279,6 +1270,15 @@ sections:
         pratique et d’intégration entre les rencontres.
     background: clair
     type: list
+  - bloc_nom: Citation L’âme est comme un château
+    hidden: false
+    items:
+      - text: >-
+          « L’âme est comme un château tout entier fait de diamant ou de cristal
+          très clair, dans lequel il y a de nombreuses demeures. »
+        author: Thérèse d’Ávila, Le Château intérieur
+    background: clair
+    type: quotes
   - bloc_nom: Avis Facebook · Recommandations
     hidden: false
     eyebrow: Recommandations
