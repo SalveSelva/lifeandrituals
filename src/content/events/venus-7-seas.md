@@ -388,7 +388,7 @@ sections:
       - transmettre à leur tour depuis un axe solide
       - vivre de manière totalement gnostique
     outro: >-
-      **Ce que l'école demande, ce qu'elle offre**
+      **La discipline initiatique du Temple Vénusien**
 
       Elle demande engagement, responsabilité, présence.
 
