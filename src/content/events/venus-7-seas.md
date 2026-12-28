@@ -687,6 +687,8 @@ sections:
   - bloc_nom: KPIs
     hidden: false
     items:
+      - value: "1"
+        label: plateforme en ligne de bibliothèque de savoir
       - value: "13"
         label: lunes, un cycle complet
       - value: 77h+
