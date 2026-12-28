@@ -938,7 +938,7 @@ sections:
       enseignements prennent toute leur dimension charnelle, rituelle et
       vivante.
     lettrine: false
-    background: clair
+    background: sable
     type: text
   - bloc_nom: Qui prend la mer ?
     hidden: false
