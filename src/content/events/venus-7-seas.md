@@ -373,10 +373,10 @@ sections:
         l’accompagnement initiatique
     background: sable
     type: list
-  - bloc_nom: A qui s'adresse cette école
+  - bloc_nom: A qui s'adresse cette formation
     hidden: false
     anchor: a-qui
-    eyebrow: À qui s'adresse cette école
+    eyebrow: À qui s'adresse cette formation
     title: >-
       Aux femmes habitées par la soif de connaissance et le désir d’incarner les
       sagesses du vivant
